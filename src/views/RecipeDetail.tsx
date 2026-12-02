@@ -1,0 +1,197 @@
+import { useLiveQuery } from 'dexie-react-hooks';
+import { useEffect, useState } from 'react';
+import { go, Icon, Stepper, useRecipeImage, useToast } from '../components';
+import { db } from '../db';
+import { copyText } from '../export';
+import { scaleAmount } from '../ingredients';
+import type { IngredientRow, Recipe } from '../types';
+import AddToPlan from './AddToPlan';
+
+export function groupRows(rows: IngredientRow[]): { group: string | null; rows: IngredientRow[] }[] {
+  const out: { group: string | null; rows: IngredientRow[] }[] = [];
+  for (const r of rows) {
+    const last = out[out.length - 1];
+    if (last && last.group === r.group) last.rows.push(r);
+    else out.push({ group: r.group, rows: [r] });
+  }
+  return out;
+}
+
+export function ingredientsText(r: Recipe, factor: number, servings: number): string {
+  const lines = [`Zutaten ${r.title} (${servings} ${r.servingsUnit})`];
+  for (const g of groupRows(r.ingredients)) {
+    if (g.group) lines.push('', g.group + ':');
+    for (const row of g.rows) lines.push([scaleAmount(row.amount, factor), row.name].filter(Boolean).join(' '));
+  }
+  return lines.join('\n');
+}
+
+export default function RecipeDetail({ id }: { id: string }) {
+  const recipe = useLiveQuery(() => db.recipes.get(id), [id]);
+  if (recipe === undefined) return <div className="page" />;
+  if (!recipe) {
+    return (
+      <div className="page empty">
+        <p>Rezept nicht gefunden.</p>
+        <a className="btn" href="#/">Zur Übersicht</a>
+      </div>
+    );
+  }
+  return <Detail key={recipe.id} r={recipe} />;
+}
+
+function Detail({ r }: { r: Recipe }) {
+  const [servings, setServings] = useState(r.servings);
+  const [checked, setChecked] = useState<Set<number>>(new Set());
+  const [planOpen, setPlanOpen] = useState(false);
+  const [awake, setAwake] = useState(false);
+  const img = useRecipeImage(r);
+  const toast = useToast();
+  const factor = servings / r.servings;
+
+  useEffect(() => {
+    if (!awake || !('wakeLock' in navigator)) return;
+    let lock: WakeLockSentinel | null = null;
+    navigator.wakeLock.request('screen').then((l) => (lock = l)).catch(() => setAwake(false));
+    return () => {
+      lock?.release();
+    };
+  }, [awake]);
+
+  const toggle = (i: number) => {
+    const n = new Set(checked);
+    n.has(i) ? n.delete(i) : n.add(i);
+    setChecked(n);
+  };
+
+  const copy = async () => {
+    await copyText(ingredientsText(r, factor, servings));
+    toast('Zutaten kopiert');
+  };
+
+  const remove = async () => {
+    if (!confirm(`„${r.title}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) return;
+    await db.transaction('rw', db.recipes, db.plan, async () => {
+      await db.recipes.delete(r.id);
+      await db.plan.where('recipeId').equals(r.id).delete();
+    });
+    toast('Rezept gelöscht');
+    go('');
+  };
+
+  let idx = -1;
+  return (
+    <article className="page detail">
+      <div className="detail-top">
+        <button className="btn ghost" onClick={() => history.length > 1 ? history.back() : go('')}>
+          <Icon name="back" size={18} /> Zurück
+        </button>
+        <div className="row gap">
+          <button
+            className={'icon-btn' + (r.favorite ? ' fav' : '')}
+            onClick={() => db.recipes.update(r.id, { favorite: !r.favorite })}
+            title={r.favorite ? 'Aus Favoriten entfernen' : 'Als Favorit merken'}
+          >
+            <Icon name="heart" filled={r.favorite} />
+          </button>
+          <a className="icon-btn" href={`#/rezept/${encodeURIComponent(r.id)}/bearbeiten`} title="Bearbeiten">
+            <Icon name="edit" />
+          </a>
+          <button className="icon-btn" onClick={remove} title="Löschen">
+            <Icon name="trash" />
+          </button>
+        </div>
+      </div>
+
+      <div className="detail-hero">
+        {img ? <img src={img} alt={r.title} /> : <div className="placeholder"><Icon name="chef" size={48} /></div>}
+      </div>
+
+      <header className="detail-head">
+        <div className="tags">
+          {r.tags.map((t) => (
+            <span key={t} className="tag">{t}</span>
+          ))}
+        </div>
+        <h1>{r.title}</h1>
+        {r.subtitle && <p className="lede">{r.subtitle}</p>}
+        <div className="facts">
+          {r.time && (
+            <div><small>Zeit</small><strong>{r.time}</strong></div>
+          )}
+          {r.difficulty && (
+            <div><small>Schwierigkeit</small><strong>{r.difficulty}</strong></div>
+          )}
+          <div><small>{r.servingsUnit === 'Portionen' ? 'Portionen' : 'Ergibt'}</small><strong>{r.servings} {r.servingsUnit === 'Portionen' ? '' : r.servingsUnit}</strong></div>
+        </div>
+        <div className="row gap wrap">
+          <button className="btn primary" onClick={() => setPlanOpen(true)}>
+            <Icon name="calendar" size={18} /> Zum Wochenplan
+          </button>
+          {'wakeLock' in navigator && (
+            <button className={'btn' + (awake ? ' on' : '')} onClick={() => setAwake(!awake)}>
+              <Icon name="sun" size={18} /> {awake ? 'Bildschirm bleibt an' : 'Kochmodus'}
+            </button>
+          )}
+        </div>
+      </header>
+
+      <div className="detail-cols">
+        <section className="ingredients">
+          <div className="row between">
+            <h2>Zutaten</h2>
+            <button className="btn sm" onClick={copy}>
+              <Icon name="copy" size={16} /> Kopieren
+            </button>
+          </div>
+          <div className="row between serv">
+            <span className="muted">für</span>
+            <Stepper value={servings} onChange={setServings} label={r.servingsUnit} />
+          </div>
+          {groupRows(r.ingredients).map((g, gi) => (
+            <div key={gi} className="ing-group">
+              {g.group && <h3>{g.group}</h3>}
+              <ul>
+                {g.rows.map((row) => {
+                  idx++;
+                  const i = idx;
+                  return (
+                    <li key={i} className={checked.has(i) ? 'done' : ''} onClick={() => toggle(i)}>
+                      <span className="amt">{scaleAmount(row.amount, factor)}</span>
+                      <span>{row.name}</span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
+        </section>
+
+        <section className="steps">
+          <h2>Zubereitung</h2>
+          <ol>
+            {r.steps.map((s, i) => (
+              <li key={i}>
+                <span className="step-n">{i + 1}</span>
+                <p>{s}</p>
+              </li>
+            ))}
+          </ol>
+          {r.notes.map((n, i) => (
+            <aside key={i} className="note">
+              <strong>{n.label}</strong>
+              <p>{n.text}</p>
+            </aside>
+          ))}
+          {r.source && (
+            <p className="muted small">
+              Quelle: {/^https?:/.test(r.source) ? <a href={r.source} target="_blank" rel="noreferrer">{new URL(r.source).hostname}</a> : r.source}
+            </p>
+          )}
+        </section>
+      </div>
+
+      {planOpen && <AddToPlan recipe={r} servings={servings} onClose={() => setPlanOpen(false)} />}
+    </article>
+  );
+}

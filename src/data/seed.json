@@ -1,0 +1,4969 @@
+[
+ {
+  "id": "guacamole",
+  "title": "Guacamole",
+  "subtitle": "Cremig, frisch und mit einem Hauch Limette.",
+  "tags": [
+   "Vorspeisen und Snacks"
+  ],
+  "time": "15 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen (als Dip)",
+  "image": "img/guacamole.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "2",
+    "name": "reife Avocados"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Limette (Saft)"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "kleine Tomate, entkernt und fein gewürfelt"
+   },
+   {
+    "group": null,
+    "amount": "½",
+    "name": "rote Zwiebel, fein gehackt"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Knoblauchzehe, fein gehackt"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "kleine rote Chilischote, fein gehackt"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "kleines Bund Koriander, gehackt"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   }
+  ],
+  "steps": [
+   "Avocados halbieren, Kerne entfernen und das Fruchtfleisch mit einer Gabel zerdrücken. Es darf stückig bleiben.",
+   "Sofort den Limettensaft unterrühren, damit das Fruchtfleisch nicht braun wird.",
+   "Zwiebel, Knoblauch, Chili, Tomate und Koriander untermischen und mit Salz abschmecken.",
+   "Gleich servieren, am besten mit gesalzenen Tortilla-Chips."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Nicht pürieren, eine stückige Guacamole schmeckt frischer."
+   }
+  ]
+ },
+ {
+  "id": "bruschetta-mit-tomaten-und-basilikum",
+  "title": "Bruschetta mit Tomaten und Basilikum",
+  "subtitle": "Geröstetes Brot, reife Tomaten, viel Basilikum.",
+  "tags": [
+   "Vorspeisen und Snacks"
+  ],
+  "time": "25 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/bruschetta-mit-tomaten-und-basilikum.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "8 Scheiben",
+    "name": "Ciabatta oder Baguette"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "reife Tomaten"
+   },
+   {
+    "group": null,
+    "amount": "10",
+    "name": "Basilikumblätter"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Knoblauchzehe"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   }
+  ],
+  "steps": [
+   "Ofen auf 180 °C Umluft vorheizen. Brotscheiben mit etwas Olivenöl bestreichen und etwa 10 Minuten goldbraun rösten.",
+   "Tomaten entkernen und in kleine Würfel schneiden. Basilikum mit den Fingern zerzupfen, nicht schneiden.",
+   "Tomaten, Basilikum und das restliche Öl mischen, mit Salz und Pfeffer würzen.",
+   "Das warme Brot mit der halbierten Knoblauchzehe einreiben, die Tomatenmischung darauf verteilen und sofort servieren."
+  ],
+  "notes": []
+ },
+ {
+  "id": "gyoza-mit-schweinefleisch-und-chinakohl",
+  "title": "Gyoza mit Schweinefleisch und Chinakohl",
+  "subtitle": "Knusprig gebraten, saftig gefüllt, mit würzigem Dip.",
+  "tags": [
+   "Vorspeisen und Snacks"
+  ],
+  "time": "1 Std.",
+  "difficulty": "Mittel",
+  "servings": 24.0,
+  "servingsUnit": "Stück",
+  "yieldText": "ergibt ca. 24 Stück",
+  "image": "img/gyoza-mit-schweinefleisch-und-chinakohl.jpg",
+  "ingredients": [
+   {
+    "group": "Teig",
+    "amount": "250 g",
+    "name": "Mehl (Type 405)"
+   },
+   {
+    "group": "Teig",
+    "amount": "150 ml",
+    "name": "heißes Wasser"
+   },
+   {
+    "group": "Teig",
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": "Teig",
+    "amount": "",
+    "name": "Stärke zum Bestäuben"
+   },
+   {
+    "group": "Füllung",
+    "amount": "250 g",
+    "name": "Schweinehackfleisch"
+   },
+   {
+    "group": "Füllung",
+    "amount": "200 g",
+    "name": "Chinakohl, fein gehackt"
+   },
+   {
+    "group": "Füllung",
+    "amount": "2",
+    "name": "Lauchzwiebeln"
+   },
+   {
+    "group": "Füllung",
+    "amount": "1",
+    "name": "Knoblauchzehe"
+   },
+   {
+    "group": "Füllung",
+    "amount": "1 cm",
+    "name": "Ingwer, gerieben"
+   },
+   {
+    "group": "Füllung",
+    "amount": "1 EL",
+    "name": "Sojasauce"
+   },
+   {
+    "group": "Füllung",
+    "amount": "1 TL",
+    "name": "Sesamöl"
+   },
+   {
+    "group": "Füllung",
+    "amount": "1 TL",
+    "name": "Speisestärke"
+   },
+   {
+    "group": "Zum Braten und Dippen",
+    "amount": "2 EL",
+    "name": "neutrales Öl"
+   },
+   {
+    "group": "Zum Braten und Dippen",
+    "amount": "100 ml",
+    "name": "Wasser"
+   },
+   {
+    "group": "Zum Braten und Dippen",
+    "amount": "3 EL",
+    "name": "Sojasauce"
+   },
+   {
+    "group": "Zum Braten und Dippen",
+    "amount": "3 EL",
+    "name": "Reisessig"
+   },
+   {
+    "group": "Zum Braten und Dippen",
+    "amount": "½ TL",
+    "name": "Sesamöl (für den Dip)"
+   },
+   {
+    "group": "Zum Braten und Dippen",
+    "amount": "1",
+    "name": "Frühlingszwiebel (für den Dip)"
+   }
+  ],
+  "steps": [
+   "Mehl, Salz und heißes Wasser zu einem glatten Teig kneten, in Folie wickeln und 30 Minuten ruhen lassen.",
+   "Den Kohl leicht salzen, kurz stehen lassen und gut ausdrücken. Mit allen Zutaten der Füllung vermischen.",
+   "Den Teig sehr dünn (etwa 2 mm) ausrollen und Kreise von 8 cm ausstechen.",
+   "Je einen gehäuften Teelöffel Füllung in die Mitte setzen, den Rand mit Wasser bestreichen, zur Hälfte klappen und die Kante in Falten drücken.",
+   "Öl in einer beschichteten Pfanne erhitzen und die Gyoza mit der flachen Seite nach unten 2 bis 3 Minuten anbraten.",
+   "Wasser angießen, sofort den Deckel auflegen und 5 Minuten dämpfen. Ohne Deckel verdampfen lassen, bis der Boden knusprig ist.",
+   "Dip aus Sojasauce, Reisessig, Sesamöl und Frühlingszwiebel anrühren und dazu reichen."
+  ],
+  "notes": []
+ },
+ {
+  "id": "griechische-gefuellte-weinblaetter-dolmadakia",
+  "title": "Griechische gefüllte Weinblätter (Dolmadakia)",
+  "subtitle": "Zarte Röllchen mit Reis und frischen Kräutern.",
+  "tags": [
+   "Vorspeisen und Snacks"
+  ],
+  "time": "1 Std. 30 Min.",
+  "difficulty": "Einfach",
+  "servings": 20.0,
+  "servingsUnit": "Stück",
+  "yieldText": "ergibt ca. 20 Stück",
+  "image": "img/griechische-gefuellte-weinblaetter-dolmadakia.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "eingelegte Weinblätter in Salzlake"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Langkornreis"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel, fein gehackt"
+   },
+   {
+    "group": null,
+    "amount": "½ Bund",
+    "name": "Dill, gehackt"
+   },
+   {
+    "group": null,
+    "amount": "½ Bund",
+    "name": "Petersilie, gehackt"
+   },
+   {
+    "group": null,
+    "amount": "6 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Bio-Zitronen (Saft und Scheiben)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Oregano"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Gemüsebrühe oder Wasser zum Garen"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Joghurt mit Minze zum Servieren (nicht vegan)"
+   }
+  ],
+  "steps": [
+   "Weinblätter mehrmals gründlich spülen, weil sie stark gesalzen sind. Gut ausdrücken, Stiele abschneiden.",
+   "Reis nach Packungsanweisung garen. Zwiebel in 3 EL Öl weich dünsten und mit Reis, Kräutern, Zitronensaft, Salz, Pfeffer und Oregano mischen.",
+   "Pro Blatt etwa 2 TL Füllung auf die Mitte legen, Seiten einschlagen und fest aufrollen.",
+   "Den Topfboden mit einigen Blättern auslegen. Die Röllchen dicht an dicht einschichten, Zitronenscheiben darauflegen und mit dem restlichen Öl beträufeln.",
+   "Mit Brühe oder Wasser knapp bedecken, einen kleinen Teller zum Beschweren auflegen und bei schwacher Hitze 20 Minuten ziehen lassen.",
+   "Warm oder kalt servieren, dazu passt Joghurt mit Minze."
+  ],
+  "notes": []
+ },
+ {
+  "id": "elsaesser-flammkuchen",
+  "title": "Elsässer Flammkuchen",
+  "subtitle": "Hauchdünn, knusprig und herzhaft belegt.",
+  "tags": [
+   "Vorspeisen und Snacks"
+  ],
+  "time": "1 Std. 15 Min. inkl. Gehzeit",
+  "difficulty": "Mittel",
+  "servings": 4.0,
+  "servingsUnit": "Flammkuchen",
+  "yieldText": "ergibt 4 kleine Flammkuchen",
+  "image": "img/elsaesser-flammkuchen.jpg",
+  "ingredients": [
+   {
+    "group": "Teig",
+    "amount": "360 g",
+    "name": "Weizenmehl (Type 405)"
+   },
+   {
+    "group": "Teig",
+    "amount": "240 ml",
+    "name": "lauwarmes Wasser"
+   },
+   {
+    "group": "Teig",
+    "amount": "1 Päckchen",
+    "name": "Trockenhefe (7 g)"
+   },
+   {
+    "group": "Teig",
+    "amount": "2 TL",
+    "name": "Zucker"
+   },
+   {
+    "group": "Teig",
+    "amount": "4 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": "Teig",
+    "amount": "1 TL",
+    "name": "Salz"
+   },
+   {
+    "group": "Belag",
+    "amount": "200 g",
+    "name": "Magerquark"
+   },
+   {
+    "group": "Belag",
+    "amount": "100 g",
+    "name": "Crème fraîche"
+   },
+   {
+    "group": "Belag",
+    "amount": "1",
+    "name": "Eigelb"
+   },
+   {
+    "group": "Belag",
+    "amount": "1",
+    "name": "rote Zwiebel, in dünnen Ringen"
+   },
+   {
+    "group": "Belag",
+    "amount": "150 g",
+    "name": "Schinkenspeck, gewürfelt"
+   },
+   {
+    "group": "Belag",
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": "Belag",
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": "Belag",
+    "amount": "",
+    "name": "frisch geriebene Muskatnuss"
+   }
+  ],
+  "steps": [
+   "Alle Teigzutaten 8 bis 10 Minuten zu einem glatten, elastischen Teig kneten und zugedeckt etwa 45 Minuten gehen lassen.",
+   "Ofen auf 250 °C Ober-/Unterhitze vorheizen, das Blech gleich mit hineinschieben.",
+   "Quark, Crème fraîche und Eigelb verrühren und mit Salz, Pfeffer und Muskat würzen.",
+   "Den Teig in vier Stücke teilen und jeweils so dünn wie möglich (2 bis 3 mm) ausrollen.",
+   "Die Creme dünn aufstreichen, Zwiebeln und Speck darauf verteilen.",
+   "Nacheinander im unteren Ofendrittel 10 bis 12 Minuten backen, bis der Rand knusprig und braun ist. Sofort servieren."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Je dünner der Teig, desto knuspriger der Flammkuchen. Ohne Speck mit Räuchertofu zubereiten."
+   }
+  ]
+ },
+ {
+  "id": "falafel",
+  "title": "Falafel",
+  "subtitle": "Außen knusprig, innen grün und würzig.",
+  "tags": [
+   "Vorspeisen und Snacks"
+  ],
+  "time": "40 Min. plus Einweichen über Nacht",
+  "difficulty": "Mittel",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen (ca. 15 Bällchen)",
+  "image": "img/falafel.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "getrocknete Kichererbsen (nicht aus der Dose)"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "kleines Bund Petersilie, nach Wunsch etwas Koriandergrün"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Semmelbrösel"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Mehl"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Backpulver"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "¼ TL",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Kreuzkümmel"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "gemahlener Koriander"
+   },
+   {
+    "group": null,
+    "amount": "1 l",
+    "name": "Öl zum Frittieren"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Fladenbrot (zum Servieren)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salat (zum Servieren)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Hummus oder Joghurt-Minz-Dip (zum Servieren)"
+   }
+  ],
+  "steps": [
+   "Kichererbsen mindestens 12 Stunden in reichlich kaltem Wasser einweichen, dann abgießen, abspülen und abtropfen lassen. Sie werden nicht vorgekocht.",
+   "Zwiebel, Knoblauch und Petersilie grob hacken und mit den Kichererbsen im Zerkleinerer zu einer krümeligen Masse zerkleinern. Sie soll sich gerade formen lassen, aber nicht cremig werden.",
+   "Semmelbrösel, Mehl, Backpulver und Gewürze unterarbeiten und die Masse 30 Minuten kalt stellen.",
+   "Öl auf etwa 180 °C erhitzen. Ein Probebällchen ausbacken: Zerfällt es, noch etwas Mehl in die Masse kneten.",
+   "Mit leicht angefeuchteten Händen etwa 15 Bällchen formen und portionsweise 4 bis 5 Minuten goldbraun frittieren. Zwischendurch wenden, auf Küchenpapier abtropfen lassen."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Aus dem Ofen gelingen sie auch: bei 200 °C Ober-/Unterhitze 20 bis 25 Minuten auf Backpapier, dann sind sie etwas weniger knusprig. Die rohe Masse nicht probieren."
+   }
+  ]
+ },
+ {
+  "id": "pizzabroetchen",
+  "title": "Pizzabrötchen",
+  "subtitle": "Luftige Brötchen mit Kräuterbutter und Käse.",
+  "tags": [
+   "Vorspeisen und Snacks"
+  ],
+  "time": "30 Min. plus 30 Min. Gehzeit",
+  "difficulty": "Einfach",
+  "servings": 8.0,
+  "servingsUnit": "Brötchen",
+  "yieldText": "ergibt 8 Brötchen",
+  "image": "img/pizzabroetchen.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "350 g",
+    "name": "Mehl"
+   },
+   {
+    "group": null,
+    "amount": "240 ml",
+    "name": "lauwarmes Wasser"
+   },
+   {
+    "group": null,
+    "amount": "½",
+    "name": "Würfel frische Hefe (21 g)"
+   },
+   {
+    "group": null,
+    "amount": "1 Prise",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "50 g",
+    "name": "geriebener Käse (Gouda, Edamer oder Emmentaler)"
+   },
+   {
+    "group": null,
+    "amount": "50 g",
+    "name": "Salami oder Schinken, fein gewürfelt"
+   },
+   {
+    "group": null,
+    "amount": "½",
+    "name": "Paprika, fein gewürfelt"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Pizzagewürz oder Oregano"
+   }
+  ],
+  "steps": [
+   "Hefe und Zucker im lauwarmen Wasser auflösen.",
+   "Mit Mehl und Salz zu einem klebrigen Teig verkneten. Salami, Paprika, Käse und Gewürz unterkneten.",
+   "Den Teig abgedeckt mindestens 30 Minuten gehen lassen.",
+   "Acht Brötchen auf ein mit Backpapier belegtes Blech setzen. Sie sehen zunächst flach aus, gehen aber beim Backen auf.",
+   "Im vorgeheizten Ofen bei 220 °C Ober-/Unterhitze etwa 20 Minuten backen."
+  ],
+  "notes": [
+   {
+    "label": "Variante",
+    "text": "Für gefüllte Brötchen den Teig ohne Beigaben kneten, in Stücke teilen, flach drücken, je 1 bis 2 EL Füllung einschlagen und die Naht nach unten legen. Mit Ei bestreichen und bei 200 °C 20 bis 25 Minuten backen. Dazu passt Kräuterbutter oder ein frischer Salat."
+   }
+  ]
+ },
+ {
+  "id": "kuerbissuppe-mit-ingwer",
+  "title": "Kürbissuppe mit Ingwer",
+  "subtitle": "Cremig, mit feiner Schärfe vom Ingwer.",
+  "tags": [
+   "Suppen"
+  ],
+  "time": "35 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/kuerbissuppe-mit-ingwer.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "800 g",
+    "name": "Hokkaido-Kürbis (die Schale bleibt dran)"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "30 g",
+    "name": "frischer Ingwer"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Butter"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Currypulver"
+   },
+   {
+    "group": null,
+    "amount": "800 ml",
+    "name": "Gemüsebrühe"
+   },
+   {
+    "group": null,
+    "amount": "100 ml",
+    "name": "Sahne"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Kürbiskerne"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Kürbiskernöl zum Servieren"
+   }
+  ],
+  "steps": [
+   "Kürbis waschen, halbieren, entkernen und in kleine Würfel schneiden. Zwiebel und Ingwer fein hacken.",
+   "Butter im Topf erhitzen, Zwiebel und Ingwer darin glasig dünsten, das Currypulver kurz mitrösten.",
+   "Kürbis und Brühe zugeben und zugedeckt 15 bis 20 Minuten köcheln, bis der Kürbis weich ist.",
+   "Fein pürieren, die Sahne einrühren und mit Salz und Pfeffer abschmecken.",
+   "Kürbiskerne in einer trockenen Pfanne rösten. Die Suppe damit und mit einigen Tropfen Kernöl servieren."
+  ],
+  "notes": [
+   {
+    "label": "Variante",
+    "text": "Ein Drittel der Brühe durch Kokosmilch ersetzen, dann wird die Suppe vegan."
+   }
+  ]
+ },
+ {
+  "id": "franzoesische-zwiebelsuppe",
+  "title": "Französische Zwiebelsuppe",
+  "subtitle": "Goldbraune Zwiebeln unter einer Haube aus Käse.",
+  "tags": [
+   "Suppen"
+  ],
+  "time": "1 Std. 10 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/franzoesische-zwiebelsuppe.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "800 g",
+    "name": "Zwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Butter"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Öl"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "100 ml",
+    "name": "trockener Weißwein"
+   },
+   {
+    "group": null,
+    "amount": "1 l",
+    "name": "Gemüse- oder Rinderbrühe"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Zweige Thymian"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "8 Scheiben",
+    "name": "Baguette"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "geriebener Gruyère, Comté oder Emmentaler"
+   }
+  ],
+  "steps": [
+   "Zwiebeln halbieren und in dünne Streifen schneiden.",
+   "Butter und Öl erhitzen, die Zwiebeln bei mittlerer Hitze 20 bis 25 Minuten unter Rühren goldbraun schmoren. Knoblauch kurz mitdünsten.",
+   "Mit dem Wein ablöschen und fast vollständig einkochen lassen.",
+   "Brühe und Thymian zugeben und zugedeckt bei schwacher Hitze 30 Minuten köcheln. Mit Salz und Pfeffer abschmecken.",
+   "Ofen auf 220 °C vorheizen. Suppe in ofenfeste Schalen füllen, Baguette darauflegen und mit dem Käse bestreuen.",
+   "Etwa 8 Minuten überbacken, bis der Käse goldbraun ist. Vorsichtig herausnehmen und sofort servieren."
+  ],
+  "notes": []
+ },
+ {
+  "id": "pho-bo-mit-rindfleisch",
+  "title": "Pho bo mit Rindfleisch",
+  "subtitle": "Aromatische Rinderbrühe mit Reisnudeln und frischen Kräutern.",
+  "tags": [
+   "Suppen"
+  ],
+  "time": "35 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/pho-bo-mit-rindfleisch.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1,2 l",
+    "name": "Rinderbrühe (aus dem Glas oder Instantpulver)"
+   },
+   {
+    "group": null,
+    "amount": "300 g",
+    "name": "Rinderfilet oder Rumpsteak, sehr dünn geschnitten"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Reisbandnudeln"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Schalotten"
+   },
+   {
+    "group": null,
+    "amount": "3 cm",
+    "name": "Ingwer"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Sternanis"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zimtstange"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "Kardamomkapseln"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Fischsauce"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Frühlingszwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Sojasprossen"
+   },
+   {
+    "group": null,
+    "amount": "½ Bund",
+    "name": "Koriander"
+   },
+   {
+    "group": null,
+    "amount": "½ Bund",
+    "name": "Thai-Basilikum (oder Minze)"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Chilischote"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Limette"
+   }
+  ],
+  "steps": [
+   "Schalotten halbieren, Ingwer in Scheiben schneiden und beides in einem trockenen Topf auf den Schnittflächen dunkel anrösten.",
+   "Sternanis, Zimt und Kardamom kurz mitrösten, bis es duftet. Brühe angießen und zugedeckt 15 Minuten leise köcheln.",
+   "Die Brühe durch ein Sieb gießen, mit Fischsauce und Zucker abschmecken und heiß halten.",
+   "Nudeln nach Packungsangabe garen, abgießen und auf Schalen verteilen.",
+   "Die rohen Fleischscheiben auf die Nudeln legen und mit der kochend heißen Brühe übergießen. So gart das Fleisch zart und bleibt innen rosa.",
+   "Mit Frühlingszwiebelringen, Kräutern, Sprossen, Chili und Limettenspalten servieren. Jeder würzt am Tisch nach."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Halb angefrorenes Fleisch lässt sich viel dünner schneiden."
+   }
+  ]
+ },
+ {
+  "id": "pho-ga-mit-huehnchen",
+  "title": "Pho ga mit Hühnchen",
+  "subtitle": "Zarte Brühe mit Hühnchen, Limette und Minze.",
+  "tags": [
+   "Suppen"
+  ],
+  "time": "35 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/pho-ga-mit-huehnchen.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1 l",
+    "name": "Hühnerbrühe (aus dem Glas oder Instantpulver)"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Hähnchenbrustfilets (ca. 400 g)"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Schalotten"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Sternanis"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Zimtstangen"
+   },
+   {
+    "group": null,
+    "amount": "8",
+    "name": "Kardamomkapseln"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Bio-Limette (Schale und Spalten)"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Reisbandnudeln"
+   },
+   {
+    "group": null,
+    "amount": "1 Bund",
+    "name": "Koriander"
+   },
+   {
+    "group": null,
+    "amount": "1 Bund",
+    "name": "Minze"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Chilischoten"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "Erdnüsse"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Fischsauce zum Nachwürzen"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Sojasauce zum Nachwürzen"
+   }
+  ],
+  "steps": [
+   "Schalotten und Knoblauch mit den Gewürzen in einem trockenen Topf kurz anrösten, bis es duftet.",
+   "Brühe angießen, aufkochen und mit einem breiten Streifen Limettenschale und den Hähnchenfilets bei halber Hitze 15 Minuten ziehen lassen.",
+   "Die Filets herausnehmen und abgedeckt beiseitelegen. Brühe durch ein Sieb gießen und erneut aufkochen.",
+   "Reisnudeln in die kochende Brühe geben und den Herd ausschalten, bis die Nudeln weich sind.",
+   "Hähnchen in Scheiben schneiden, Kräuter, Chili und Erdnüsse grob hacken.",
+   "Nudeln und Brühe in Schalen füllen, Hähnchen und Kräuter darauf verteilen und mit Limettenspalten servieren. Jeder würzt am Tisch mit Fisch- oder Sojasauce nach."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Aus einem gekauften Brathähnchen lässt sich das Fleisch in zwei Minuten abzupfen, dann entfällt das Garen der Filets."
+   }
+  ]
+ },
+ {
+  "id": "miso-ramen-mit-hackfleisch",
+  "title": "Miso-Ramen mit Hackfleisch",
+  "subtitle": "Würzige Misobrühe mit Hackfleisch, Ei und Pak Choi.",
+  "tags": [
+   "Suppen"
+  ],
+  "time": "30 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/miso-ramen-mit-hackfleisch.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1,2 l",
+    "name": "Hühnerbrühe (aus dem Glas oder Instantpulver)"
+   },
+   {
+    "group": null,
+    "amount": "300 g",
+    "name": "Schweinehackfleisch"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "helle Misopaste"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "2 cm",
+    "name": "Ingwer"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Sojasauce"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Sesamöl"
+   },
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "Ramen- oder Mie-Nudeln"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Pak Choi"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Champignons"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "Eier"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Frühlingszwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Sesam"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Chilisauce nach Geschmack"
+   }
+  ],
+  "steps": [
+   "Eier 6 bis 7 Minuten kochen, abschrecken, schälen und halbieren.",
+   "Sesamöl erhitzen, das Hackfleisch kräftig anbraten, Knoblauch und Ingwer kurz mitbraten und mit der Sojasauce würzen.",
+   "Brühe angießen und aufkochen. Champignonscheiben und Pak Choi in Streifen 3 bis 4 Minuten mitgaren.",
+   "Den Topf vom Herd nehmen. Das Miso in einer Kelle Brühe glattrühren und einrühren. Danach nicht mehr kochen, sonst geht das Aroma verloren.",
+   "Nudeln nach Packungsangabe getrennt garen, abgießen und auf Schalen verteilen.",
+   "Mit der Suppe aufgießen und mit Eiern, Frühlingszwiebelringen, Sesam und nach Wunsch Chilisauce servieren."
+  ],
+  "notes": []
+ },
+ {
+  "id": "japanische-nudelsuppe-mit-huhn",
+  "title": "Japanische Nudelsuppe mit Huhn",
+  "subtitle": "Klare Sojabrühe mit zartem Huhn und Gemüse.",
+  "tags": [
+   "Suppen"
+  ],
+  "time": "30 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/japanische-nudelsuppe-mit-huhn.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1,5 l",
+    "name": "Hühnerbrühe (aus dem Glas oder Instantpulver)"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Hähnchenbrustfilets"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Möhren"
+   },
+   {
+    "group": null,
+    "amount": "1 Stange",
+    "name": "Lauch"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "3 cm",
+    "name": "Ingwer"
+   },
+   {
+    "group": null,
+    "amount": "3 EL",
+    "name": "Sojasauce"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Mirin (nach Wunsch)"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Sesamöl"
+   },
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "Ramen- oder Udon-Nudeln"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Eier"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Chilischote"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Frühlingszwiebeln"
+   }
+  ],
+  "steps": [
+   "Hähnchen in dünne Streifen schneiden. Möhren in feine Stifte, Lauch in schmale Streifen schneiden, Knoblauch und Chili fein hacken.",
+   "Sesamöl erhitzen und Ingwer und Knoblauch kurz andünsten. Brühe angießen und aufkochen.",
+   "Möhren 3 Minuten mitkochen, dann Hähnchenstreifen und Lauch zugeben und 5 Minuten leise sieden, bis das Fleisch gar ist. Mit Sojasauce und Mirin abschmecken.",
+   "Eier 8 Minuten hart kochen und halbieren. Nudeln getrennt nach Packungsangabe garen.",
+   "Nudeln in Schalen füllen, Suppe darübergießen und mit Ei, Chili und Frühlingszwiebeln servieren."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Die Nudeln getrennt zu kochen hält die Brühe klar."
+   }
+  ]
+ },
+ {
+  "id": "bauern-eintopf",
+  "title": "Bauern-Eintopf",
+  "subtitle": "Deftig, wärmend und in einem Topf gekocht.",
+  "tags": [
+   "Suppen"
+  ],
+  "time": "45 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/bauern-eintopf.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1 kg",
+    "name": "Möhren"
+   },
+   {
+    "group": null,
+    "amount": "1 kg",
+    "name": "Kartoffeln"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Speck"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Öl"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "1 l",
+    "name": "Gemüsebrühe"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "grobe rohe Bratwürste"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "1 Bund",
+    "name": "Petersilie"
+   }
+  ],
+  "steps": [
+   "Möhren und Kartoffeln schälen und würfeln. Speck würfeln, Zwiebel fein hacken.",
+   "Öl im großen Topf erhitzen, Zwiebel und Speck darin anschwitzen. Möhren und Kartoffeln zugeben, mit Zucker bestreuen und mit der Brühe aufgießen.",
+   "Zugedeckt etwa 15 Minuten garen, dann kräftig mit Salz und Pfeffer würzen.",
+   "Das Brät aus den Würsten drücken, zu kleinen Bällchen formen und etwa 8 Minuten im Eintopf gar ziehen lassen.",
+   "Petersilie hacken und vor dem Servieren darüberstreuen."
+  ],
+  "notes": [
+   {
+    "label": "Variante",
+    "text": "Mit Hackfleisch und Paprika: 400 g gemischtes Hack krümelig anbraten, mit Zwiebel, Knoblauch und 2 EL Tomatenmark rösten, dann Kartoffeln, Möhren und Paprika zugeben, mit 500 ml passierten Tomaten und etwas Wasser auffüllen und 20 Minuten köcheln. Mit Paprikapulver und Thymian würzen. Wer den Eintopf länger kocht, bekommt ihn durch zerfallende Kartoffeln cremiger."
+   }
+  ]
+ },
+ {
+  "id": "gulaschsuppe",
+  "title": "Gulaschsuppe",
+  "subtitle": "Kräftig gewürzt, mit zartem Rindfleisch und viel Paprika.",
+  "tags": [
+   "Suppen"
+  ],
+  "time": "1 Std. 30 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/gulaschsuppe.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "600 g",
+    "name": "Rindergulasch"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "3 EL",
+    "name": "Öl"
+   },
+   {
+    "group": null,
+    "amount": "5 EL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": null,
+    "amount": "1 Prise",
+    "name": "Paprika edelsüß"
+   },
+   {
+    "group": null,
+    "amount": "200 ml",
+    "name": "trockener Rotwein"
+   },
+   {
+    "group": null,
+    "amount": "1 l",
+    "name": "Rinderbrühe"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "rote Paprika"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "gelbe Paprika"
+   },
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "Kartoffeln"
+   },
+   {
+    "group": null,
+    "amount": "3–4",
+    "name": "Karotten"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Speisestärke"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Messerspitzen gemahlener Piment"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Messerspitzen gemahlene Nelken"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Petersilie"
+   }
+  ],
+  "steps": [
+   "Fleisch trocken tupfen und in etwa 2 cm große Würfel schneiden. Zwiebel in Streifen schneiden.",
+   "Öl im großen Topf stark erhitzen und das Fleisch portionsweise je etwa 5 Minuten goldbraun anbraten. Leicht salzen und beiseitestellen.",
+   "Im Bratsatz die Zwiebeln glasig dünsten, Tomatenmark und Paprikapulver kurz mitbraten. Mit Rotwein ablöschen, mit Brühe aufgießen, mit Piment, Nelken, Salz und Pfeffer würzen. Das Fleisch zurückgeben und zugedeckt etwa 30 Minuten leise köcheln lassen.",
+   "Paprika grob würfeln, Kartoffeln und Karotten schälen und würfeln. Alles in die Suppe geben und weitere 20 Minuten köcheln.",
+   "Speisestärke mit 3 EL kaltem Wasser glattrühren, einrühren und kurz aufkochen, bis die Suppe die gewünschte Dicke hat. Mit Petersilie bestreut servieren."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Nicht auf höchster Stufe kochen, sonst wird das Fleisch zäh. Zum Einfrieren die Kartoffeln weglassen und nach dem Auftauen frisch kochen. Im Kühlschrank hält sich die Suppe bis zu einer Woche. Dazu passt frisches Brot."
+   }
+  ]
+ },
+ {
+  "id": "griechischer-salat",
+  "title": "Griechischer Salat",
+  "subtitle": "Knackiges Gemüse, Oliven und Feta.",
+  "tags": [
+   "Salate"
+  ],
+  "time": "15 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/griechischer-salat.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Salatgurke"
+   },
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "Tomaten"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "grüne Paprika"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "rote Zwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Feta"
+   },
+   {
+    "group": null,
+    "amount": "75 g",
+    "name": "schwarze Oliven (Kalamata)"
+   },
+   {
+    "group": null,
+    "amount": "6 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Weißweinessig oder Zitronensaft"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "getrockneter Oregano"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   }
+  ],
+  "steps": [
+   "Zwiebeln in feine Ringe schneiden. Wer sie milder mag, legt sie 10 bis 20 Minuten in Eiswasser.",
+   "Gurke, Tomaten und Paprika in grobe Stücke schneiden.",
+   "Öl, Essig, Oregano, Salz und Pfeffer verrühren.",
+   "Gemüse, Zwiebeln und Oliven mit dem Dressing mischen und den Feta in Würfeln oder als ganzes Stück obenauf legen."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Dazu passt kross gebackenes Brot, um die Sauce aufzutunken."
+   }
+  ]
+ },
+ {
+  "id": "tomaten-mozzarella-salat",
+  "title": "Tomaten-Mozzarella-Salat",
+  "subtitle": "Wenige Zutaten, viel Aroma.",
+  "tags": [
+   "Salate"
+  ],
+  "time": "15 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/tomaten-mozzarella-salat.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "reife Tomaten"
+   },
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "Mozzarella"
+   },
+   {
+    "group": null,
+    "amount": "1 Bund",
+    "name": "Basilikum"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Balsamico (nach Geschmack)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   }
+  ],
+  "steps": [
+   "Tomaten und Mozzarella in gleichmäßig dünne Scheiben schneiden.",
+   "Abwechselnd auf einer Platte anrichten und die Basilikumblätter dazwischenlegen.",
+   "Mit Salz und Pfeffer würzen, Olivenöl und etwas Balsamico darüberträufeln."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Aromatische Tomaten sind entscheidend. Das Dressing erst kurz vor dem Servieren zugeben."
+   }
+  ]
+ },
+ {
+  "id": "nudelsalat",
+  "title": "Nudelsalat",
+  "subtitle": "Der Klassiker fürs Buffet, am besten gut durchgezogen.",
+  "tags": [
+   "Salate"
+  ],
+  "time": "30 Min. plus 1 Std. Ziehzeit",
+  "difficulty": "Einfach",
+  "servings": 6.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 6 Portionen",
+  "image": "img/nudelsalat.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Hörnchennudeln"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Fleischwurst, gewürfelt"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Gouda, gewürfelt"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "Gewürzgurken"
+   },
+   {
+    "group": null,
+    "amount": "3 EL",
+    "name": "Gurkenwasser"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "rote Paprika"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Erbsen (TK)"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Mais"
+   },
+   {
+    "group": null,
+    "amount": "5 EL",
+    "name": "Mayonnaise"
+   },
+   {
+    "group": null,
+    "amount": "3 EL",
+    "name": "Joghurt"
+   },
+   {
+    "group": null,
+    "amount": "2 TL",
+    "name": "Senf"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Petersilie, gehackt"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "hart gekochte Eier (optional)"
+   }
+  ],
+  "steps": [
+   "Nudeln in Salzwasser bissfest garen, abschrecken und abtropfen lassen.",
+   "Paprika, Gurken, Wurst und Käse in kleine Würfel schneiden.",
+   "Mayonnaise, Joghurt, Senf und Gurkenwasser zu einer Sauce verrühren.",
+   "Alles mit den Nudeln, Erbsen und Mais mischen, würzen und mindestens 1 Stunde kalt ziehen lassen.",
+   "Vor dem Servieren abschmecken, bei Bedarf mit etwas Gurkenwasser oder Joghurt nachlockern und Petersilie unterheben."
+  ],
+  "notes": [
+   {
+    "label": "Haltbarkeit",
+    "text": "Mit gekaufter Mayonnaise bis zu 3 Tage im Kühlschrank."
+   }
+  ]
+ },
+ {
+  "id": "kartoffelsalat-mit-bruehe",
+  "title": "Kartoffelsalat mit Brühe",
+  "subtitle": "Lauwarm, saftig und herrlich würzig mariniert.",
+  "tags": [
+   "Salate"
+  ],
+  "time": "40 Min. plus 1 Std. Ziehzeit",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/kartoffelsalat-mit-bruehe.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1 kg",
+    "name": "festkochende Kartoffeln"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "250–300 ml",
+    "name": "kräftige Brühe"
+   },
+   {
+    "group": null,
+    "amount": "3–4 EL",
+    "name": "milder Essig (Weißwein- oder Apfelessig)"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "mittelscharfer Senf"
+   },
+   {
+    "group": null,
+    "amount": "1 Prise",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "neutrales Öl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "1 Bund",
+    "name": "Schnittlauch"
+   }
+  ],
+  "steps": [
+   "Kartoffeln mit Schale in Salzwasser je nach Größe 20 bis 25 Minuten garen, abgießen, kurz ausdampfen lassen und noch lauwarm schälen. In dünne Scheiben schneiden.",
+   "Zwiebel fein würfeln. Brühe aufkochen und mit Zwiebel, Senf, Essig, Zucker, Salz und Pfeffer verrühren.",
+   "Die heiße Marinade löffelweise über die Kartoffelscheiben geben und vorsichtig unterheben. Erst nachgießen, wenn die Scheiben die Flüssigkeit aufgenommen haben.",
+   "Zugedeckt mindestens 1 Stunde ziehen lassen, dabei behutsam wenden.",
+   "Kurz vor dem Servieren das Öl unterheben, abschmecken und mit Schnittlauch bestreuen."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Der Salat soll glänzen und saftig sein, nicht trocken und nicht matschig. Zieht er nach und wird fester, helfen ein Schuss heiße Brühe und etwas Essig. Klassisch lauwarm mit Würstchen oder Fleischkäse."
+   }
+  ]
+ },
+ {
+  "id": "spaghetti-bolognese",
+  "title": "Spaghetti Bolognese",
+  "subtitle": "Langsam geschmort, kräftig und tomatig.",
+  "tags": [
+   "Pasta und Nudeln"
+  ],
+  "time": "2 Std. 15 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/spaghetti-bolognese.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Spaghetti"
+   },
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "gemischtes Hackfleisch"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Möhren"
+   },
+   {
+    "group": null,
+    "amount": "2 Stangen",
+    "name": "Staudensellerie"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": null,
+    "amount": "1 Dose",
+    "name": "gehackte Tomaten (800 g)"
+   },
+   {
+    "group": null,
+    "amount": "150 ml",
+    "name": "Vollmilch"
+   },
+   {
+    "group": null,
+    "amount": "150 ml",
+    "name": "Rotwein oder Brühe"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Lorbeerblätter"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zweig Thymian"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Parmesan"
+   }
+  ],
+  "steps": [
+   "Zwiebel, Möhren und Sellerie sehr fein würfeln und in Butter und Öl 7 bis 10 Minuten weich dünsten. Knoblauch kurz mitgaren.",
+   "Hackfleisch zugeben und krümelig anbraten. Tomatenmark einrühren und kurz mitrösten.",
+   "Mit Wein ablöschen und einkochen lassen. Tomaten, Milch und Kräuter zugeben.",
+   "Bei schwacher Hitze mindestens 1 Stunde 30 Minuten köcheln, gelegentlich umrühren. Mit Salz und Pfeffer abschmecken.",
+   "Spaghetti kurz vor Schluss in Salzwasser al dente garen und mit der Sauce und frisch geriebenem Parmesan servieren."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "In Italien gehört das Ragù eigentlich zu Tagliatelle, weil die Sauce an breiteren Nudeln besser haftet."
+   }
+  ]
+ },
+ {
+  "id": "spaghetti-mit-speck-und-erbsen",
+  "title": "Spaghetti mit Speck und Erbsen",
+  "subtitle": "Cremig, schnell gemacht und immer beliebt.",
+  "tags": [
+   "Pasta und Nudeln"
+  ],
+  "time": "25 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/spaghetti-mit-speck-und-erbsen.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Spaghetti"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Erbsen (TK)"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "durchwachsener Speck"
+   },
+   {
+    "group": null,
+    "amount": "1 Bund",
+    "name": "Lauchzwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Knoblauchzehe"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Schlagsahne"
+   },
+   {
+    "group": null,
+    "amount": "50 g",
+    "name": "Parmesan"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   }
+  ],
+  "steps": [
+   "Spaghetti in Salzwasser garen. Die Erbsen in den letzten 5 Minuten mitkochen.",
+   "Speck in Streifen schneiden und im Topf auslassen. Lauchzwiebelringe und Knoblauch kurz mitdünsten.",
+   "Sahne einrühren und kurz einkochen.",
+   "Nudeln und Erbsen abgießen, in die Sauce geben, Parmesan unterheben und mit Salz und Pfeffer abschmecken."
+  ],
+  "notes": []
+ },
+ {
+  "id": "spaghetti-carbonara",
+  "title": "Spaghetti Carbonara",
+  "subtitle": "Ei, Käse und Speck, ganz ohne Sahne.",
+  "tags": [
+   "Pasta und Nudeln"
+  ],
+  "time": "20 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/spaghetti-carbonara.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Spaghetti"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Guanciale (alternativ Pancetta oder Bauchspeck)"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Ei"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Eigelb"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Pecorino, fein gerieben"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "schwarzer Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz fürs Nudelwasser"
+   }
+  ],
+  "steps": [
+   "Guanciale in Streifen schneiden und mit dem Öl bei mittlerer Hitze langsam knusprig auslassen. Nicht verbrennen lassen.",
+   "Ei, Eigelbe, Pecorino und reichlich Pfeffer zu einer dicken Creme verrühren.",
+   "Spaghetti in Salzwasser al dente garen. Eine Tasse Nudelwasser aufheben.",
+   "Nudeln zum Speck geben und die Pfanne vom Herd nehmen. Die Eiercreme mit einem Schuss Nudelwasser schnell unterrühren, bis die Sauce cremig wird.",
+   "Sofort servieren, mit Pfeffer und Pecorino bestreut."
+  ],
+  "notes": [
+   {
+    "label": "Hinweis",
+    "text": "Das Original kommt ohne Sahne aus. Die Pfanne darf nicht mehr heiß sein, sonst stockt das Ei."
+   }
+  ]
+ },
+ {
+  "id": "rigatoni-al-forno",
+  "title": "Rigatoni al forno",
+  "subtitle": "Aus dem Ofen, mit viel geschmolzenem Käse.",
+  "tags": [
+   "Pasta und Nudeln"
+  ],
+  "time": "45 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/rigatoni-al-forno.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "350 g",
+    "name": "Rigatoni"
+   },
+   {
+    "group": null,
+    "amount": "300 g",
+    "name": "Hackfleisch"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Kochschinken, gewürfelt"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Knoblauchzehe"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "passierte Tomaten"
+   },
+   {
+    "group": null,
+    "amount": "100 ml",
+    "name": "Sahne"
+   },
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "Mozzarella, zerzupft"
+   },
+   {
+    "group": null,
+    "amount": "40 g",
+    "name": "Parmesan"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Öl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Oregano"
+   }
+  ],
+  "steps": [
+   "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Rigatoni 2 Minuten kürzer als angegeben garen, sie garen im Ofen weiter.",
+   "Zwiebel und Knoblauch würfeln und anbraten. Hackfleisch und Schinken zugeben und krümelig braten.",
+   "Tomaten und Sahne einrühren, würzen und kurz köcheln lassen.",
+   "Nudeln unter die Sauce mischen, in eine Auflaufform füllen und mit Mozzarella und Parmesan bedecken.",
+   "15 bis 20 Minuten backen, bis der Käse goldbraun ist."
+  ],
+  "notes": []
+ },
+ {
+  "id": "lasagne",
+  "title": "Lasagne",
+  "subtitle": "Geschichtet, überbacken und am zweiten Tag noch besser.",
+  "tags": [
+   "Pasta und Nudeln"
+  ],
+  "time": "2 Std. 15 Min.",
+  "difficulty": "Mittel",
+  "servings": 6.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 6 Portionen",
+  "image": "img/lasagne.jpg",
+  "ingredients": [
+   {
+    "group": "Bolognese",
+    "amount": "500 g",
+    "name": "Rinder- oder gemischtes Hackfleisch"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "1",
+    "name": "Möhre"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "1 Stange",
+    "name": "Sellerie"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "2 EL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "800 g",
+    "name": "gehackte Tomaten"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "100 ml",
+    "name": "Rotwein oder Brühe"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "",
+    "name": "Lorbeer"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "",
+    "name": "Rosmarin"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": "Bolognese",
+    "amount": "",
+    "name": "Zucker"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "60 g",
+    "name": "Butter"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "60 g",
+    "name": "Mehl"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "800 ml",
+    "name": "Milch"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "",
+    "name": "Muskat"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "80 g",
+    "name": "Parmesan"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "12",
+    "name": "Lasagneplatten (ohne Vorkochen)"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "200 g",
+    "name": "Mozzarella"
+   },
+   {
+    "group": "Béchamel und Schichten",
+    "amount": "",
+    "name": "Butter für die Form"
+   }
+  ],
+  "steps": [
+   "Gemüse und Zwiebel fein würfeln und andünsten. Hackfleisch krümelig anbraten, Tomatenmark kurz mitrösten und mit Wein ablöschen.",
+   "Tomaten und Kräuter zugeben und die Bolognese 45 bis 60 Minuten köcheln. Würzen und Lorbeer entfernen.",
+   "Butter schmelzen, Mehl einrühren und anschwitzen. Die Milch nach und nach einrühren, 5 bis 10 Minuten köcheln lassen. Mit Muskat und Salz würzen und Parmesan unterrühren.",
+   "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Eine Form buttern und den Boden dünn mit Béchamel bestreichen.",
+   "Abwechselnd Nudelplatten, Bolognese und Béchamel einschichten. Die letzte Schicht ist Béchamel.",
+   "Mozzarella darüberzupfen und etwa 40 Minuten backen, bis die Oberfläche goldbraun ist.",
+   "Vor dem Anschneiden 10 Minuten ruhen lassen."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Lasagne lässt sich gut am Vortag vorbereiten und kalt gestellt backen."
+   }
+  ]
+ },
+ {
+  "id": "kaesespaetzle-mit-rahmsosse",
+  "title": "Käsespätzle mit Rahmsoße",
+  "subtitle": "Handgemachte Spätzle mit Käse und Röstzwiebeln.",
+  "tags": [
+   "Pasta und Nudeln"
+  ],
+  "time": "1 Std.",
+  "difficulty": "Mittel",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/kaesespaetzle-mit-rahmsosse.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "Mehl"
+   },
+   {
+    "group": null,
+    "amount": "5",
+    "name": "Eier"
+   },
+   {
+    "group": null,
+    "amount": "175 ml",
+    "name": "Mineralwasser"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Muskat"
+   },
+   {
+    "group": null,
+    "amount": "300 g",
+    "name": "Bergkäse oder Emmentaler, gerieben"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Zwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Butter"
+   },
+   {
+    "group": null,
+    "amount": "150 ml",
+    "name": "Sahne für die Rahmsoße"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Schnittlauch oder Petersilie"
+   }
+  ],
+  "steps": [
+   "Mehl, Eier, Wasser, Salz und Muskat zu einem zähen Teig schlagen und 30 Minuten ruhen lassen.",
+   "Zwiebeln in Ringen in Butter goldbraun braten, die Hälfte herausnehmen. In die Pfanne die Sahne gießen und kurz zu einer Rahmsoße einkochen.",
+   "Teig portionsweise ins kochende Salzwasser hobeln, bis die Spätzle aufsteigen. Mit der Schaumkelle herausheben und abtropfen lassen.",
+   "Spätzle und Käse schichtweise in eine gefettete Form geben, die Rahmsoße darübergießen.",
+   "Im Ofen bei 180 °C 10 bis 15 Minuten überbacken. Mit den restlichen Röstzwiebeln und Schnittlauch servieren."
+  ],
+  "notes": []
+ },
+ {
+  "id": "vietnamesische-gebratene-nudeln-mit-huehnchen",
+  "title": "Vietnamesische gebratene Nudeln mit Hühnchen",
+  "subtitle": "Schnell aus dem Wok, mit Hühnchen und Gemüse.",
+  "tags": [
+   "Pasta und Nudeln"
+  ],
+  "time": "35 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/vietnamesische-gebratene-nudeln-mit-huehnchen.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "Eiernudeln (Wok-Nudeln)"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Hähnchenbrust, in feinen Streifen"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Möhren"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Frühlingszwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Sojasprossen"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Eier"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "3 EL",
+    "name": "Sojasauce"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Fischsauce"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Öl"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Limette"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Chili"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Koriander zum Servieren"
+   }
+  ],
+  "steps": [
+   "Nudeln nach Packungsangabe vorbereiten, abtropfen lassen. Möhren in feine Streifen, Frühlingszwiebeln in schräge Ringe schneiden.",
+   "Hähnchen mit etwas Sojasauce mischen. Soja-, Fischsauce und Zucker verrühren.",
+   "Öl im Wok stark erhitzen, Knoblauch goldgelb anbraten, Hähnchen 2 bis 3 Minuten braten.",
+   "Möhren zugeben, dann die Eier hineinschlagen und kurz stocken lassen.",
+   "Nudeln, Sprossen und die Sauce zugeben und unter Rühren 2 bis 3 Minuten braten. Mit Frühlingszwiebeln, Koriander, Chili und Limette servieren."
+  ],
+  "notes": []
+ },
+ {
+  "id": "gulasch",
+  "title": "Gulasch",
+  "subtitle": "Zart geschmort, mit viel Zwiebel und Paprika.",
+  "tags": [
+   "Hauptgerichte"
+  ],
+  "time": "2 Std. 30 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/gulasch.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "800 g",
+    "name": "Rindergulasch (Schulter oder Wade)"
+   },
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "Zwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Schmalz oder Butterschmalz"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Paprikapulver edelsüß"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "gemahlener Kümmel"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Majoran"
+   },
+   {
+    "group": null,
+    "amount": "400 ml",
+    "name": "Rinderbrühe"
+   },
+   {
+    "group": null,
+    "amount": "200 ml",
+    "name": "Rotwein"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Lorbeerblätter"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Paprikaschoten"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "etwas Zitronenschale"
+   }
+  ],
+  "steps": [
+   "Fleisch trocken tupfen und in heißem Schmalz in Portionen kräftig anbraten, herausnehmen.",
+   "Zwiebeln in Streifen im Bratfett goldbraun braten, Knoblauch und Tomatenmark kurz mitrösten.",
+   "Paprikapulver unterrühren und sofort mit Wein und Brühe ablöschen. Fleisch, Kümmel, Majoran und Lorbeer zugeben.",
+   "Zugedeckt bei niedriger bis mittlerer Hitze etwa 2 Stunden sanft köcheln, bis das Fleisch zart ist.",
+   "Paprikastücke in den letzten 10 Minuten mitgaren. Mit Salz, Pfeffer und Zitronenschale abschmecken."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Dazu passen Spätzle, Salzkartoffeln oder Bandnudeln."
+   }
+  ]
+ },
+ {
+  "id": "schwarzwaelder-schweinelendchen-in-rahmsosse-mit-spaetzle",
+  "title": "Schwarzwälder Schweinelendchen in Rahmsoße mit Spätzle",
+  "subtitle": "Zartes Filet in Rahmsoße mit Schinken und Pilzen.",
+  "tags": [
+   "Hauptgerichte"
+  ],
+  "time": "40 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/schwarzwaelder-schweinelendchen-in-rahmsosse-mit-spaetzle.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "600 g",
+    "name": "Schweinefilet"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Schwarzwälder Schinken, fein gewürfelt"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Champignons"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "100 ml",
+    "name": "Weißwein"
+   },
+   {
+    "group": null,
+    "amount": "100 ml",
+    "name": "Brühe"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Sahne"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Spätzle"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Mehl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Öl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Butter"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Petersilie"
+   }
+  ],
+  "steps": [
+   "Schweinefilet in Medaillons schneiden, salzen, pfeffern und leicht mehlieren. In heißem Öl je 2 bis 3 Minuten braten, herausnehmen und warm stellen.",
+   "Schinken, Zwiebel und Pilze im Bratfett anbraten.",
+   "Mit Wein und Brühe ablöschen, einkochen lassen, Sahne zugeben und sämig köcheln. Abschmecken.",
+   "Fleisch kurz in der Sauce ziehen lassen.",
+   "Spätzle nach Packungsangabe garen und in Butter schwenken. Mit Sauce und Petersilie anrichten."
+  ],
+  "notes": []
+ },
+ {
+  "id": "chili-con-carne",
+  "title": "Chili con Carne",
+  "subtitle": "Kräftig gewürzt, mit Bohnen und Mais.",
+  "tags": [
+   "Hauptgerichte"
+  ],
+  "time": "50 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/chili-con-carne.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "Hackfleisch"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Zwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "rote Paprika"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": null,
+    "amount": "1 Dose",
+    "name": "Tomaten (400 g)"
+   },
+   {
+    "group": null,
+    "amount": "1 Dose",
+    "name": "Kidneybohnen"
+   },
+   {
+    "group": null,
+    "amount": "1 Dose",
+    "name": "Mais"
+   },
+   {
+    "group": null,
+    "amount": "300 ml",
+    "name": "Brühe"
+   },
+   {
+    "group": null,
+    "amount": "2 TL",
+    "name": "Paprikapulver"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Kreuzkümmel"
+   },
+   {
+    "group": null,
+    "amount": "1–2 TL",
+    "name": "Chilipulver"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Lorbeerblatt"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "saure Sahne"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Petersilie zum Servieren"
+   }
+  ],
+  "steps": [
+   "Zwiebeln und Knoblauch würfeln, Hackfleisch in einem großen Topf krümelig anbraten.",
+   "Zwiebeln, Paprikastücke und Tomatenmark zugeben und mitrösten.",
+   "Tomaten, Brühe, Gewürze und Lorbeer einrühren, aufkochen und 20 Minuten köcheln.",
+   "Bohnen und Mais abspülen, zugeben und weitere 10 Minuten garen. Abschmecken.",
+   "Mit einem Klecks saurer Sahne und Petersilie servieren. Dazu Reis, Brot oder Tortilla-Chips."
+  ],
+  "notes": []
+ },
+ {
+  "id": "gefuellte-paprika-nach-mexikanischer-art",
+  "title": "Gefüllte Paprika nach mexikanischer Art",
+  "subtitle": "Mit Hack, Reis und Bohnen, unter Käse gebacken.",
+  "tags": [
+   "Hauptgerichte"
+  ],
+  "time": "1 Std. 15 Min.",
+  "difficulty": "Mittel",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/gefuellte-paprika-nach-mexikanischer-art.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "4",
+    "name": "große Paprikaschoten"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Hackfleisch"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Reis, gekocht"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Kidneybohnen"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Mais"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Kreuzkümmel"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Paprikapulver"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Chili"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "stückige Tomaten"
+   },
+   {
+    "group": null,
+    "amount": "150 ml",
+    "name": "Brühe"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Cheddar oder Gouda, gerieben"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Koriander"
+   }
+  ],
+  "steps": [
+   "Ofen auf 180 °C Umluft vorheizen. Paprika längs halbieren oder oben abschneiden und entkernen.",
+   "Zwiebel und Knoblauch anbraten, Hackfleisch zugeben und krümelig braten. Mit Kreuzkümmel, Paprika, Chili, Salz und Pfeffer würzen.",
+   "Reis, Bohnen und Mais untermischen und in die Paprika füllen.",
+   "Tomaten und Brühe in eine Form geben, Paprika hineinsetzen und mit Käse bestreuen.",
+   "Etwa 40 bis 45 Minuten backen, bis die Paprika weich und der Käse goldbraun ist. Mit Koriander servieren."
+  ],
+  "notes": []
+ },
+ {
+  "id": "kartoffelgratin",
+  "title": "Kartoffelgratin",
+  "subtitle": "Cremig, goldbraun und die ideale Beilage.",
+  "tags": [
+   "Hauptgerichte"
+  ],
+  "time": "1 Std. 15 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen als Beilage",
+  "image": "img/kartoffelgratin.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1 kg",
+    "name": "vorwiegend festkochende Kartoffeln"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Sahne"
+   },
+   {
+    "group": null,
+    "amount": "200 ml",
+    "name": "Milch"
+   },
+   {
+    "group": null,
+    "amount": "1–2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Muskat"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Gruyère oder Gouda, gerieben"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Butter für die Form"
+   }
+  ],
+  "steps": [
+   "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Form mit Butter und einer halbierten Knoblauchzehe ausreiben.",
+   "Kartoffeln schälen und in sehr dünne Scheiben hobeln. Nicht waschen, die Stärke bindet die Sauce.",
+   "Sahne, Milch, Salz, Pfeffer und Muskat verrühren. Kartoffelscheiben dachziegelartig in die Form schichten und die Sahne darübergießen, bis alle Scheiben bedeckt sind.",
+   "Käse darüberstreuen und etwa 45 Minuten backen, bis die Oberfläche goldbraun ist. Vor dem Servieren kurz ruhen lassen."
+  ],
+  "notes": []
+ },
+ {
+  "id": "pilzrisotto",
+  "title": "Pilzrisotto",
+  "subtitle": "Cremiger Reis mit kräftigen Pilzen.",
+  "tags": [
+   "Hauptgerichte"
+  ],
+  "time": "40 Min.",
+  "difficulty": "Mittel",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/pilzrisotto.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Risottoreis (Carnaroli oder Arborio)"
+   },
+   {
+    "group": null,
+    "amount": "300 g",
+    "name": "Champignons"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Schalotten"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Knoblauchzehe"
+   },
+   {
+    "group": null,
+    "amount": "100 ml",
+    "name": "Weißwein"
+   },
+   {
+    "group": null,
+    "amount": "600 ml",
+    "name": "Gemüsebrühe, heiß gehalten"
+   },
+   {
+    "group": null,
+    "amount": "40 g",
+    "name": "Butter"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Parmesan, gerieben"
+   },
+   {
+    "group": null,
+    "amount": "1 Bund",
+    "name": "Petersilie"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   }
+  ],
+  "steps": [
+   "Pilze in Scheiben schneiden und in Öl kräftig anbraten, bis das Wasser verdampft ist. Herausnehmen.",
+   "Schalotten und Knoblauch in Butter glasig dünsten, den Reis kurz mitbraten.",
+   "Mit Wein ablöschen und einkochen lassen. Nach und nach heiße Brühe angießen, sobald der Reis sie fast aufgesogen hat. Dabei ständig rühren, etwa 20 Minuten.",
+   "Parmesan und Butter unterrühren, mit Salz und Pfeffer abschmecken. Die Pilze unterheben, mit Petersilie bestreuen."
+  ],
+  "notes": [
+   {
+    "label": "Hinweis",
+    "text": "Parmesan ist streng genommen nicht vegetarisch, weil er mit tierischem Lab hergestellt wird."
+   }
+  ]
+ },
+ {
+  "id": "ueberbackenes-gyros-in-metaxasosse",
+  "title": "Überbackenes Gyros in Metaxasoße",
+  "subtitle": "Unter Käse überbacken, in würziger Sahnesoße.",
+  "tags": [
+   "Hauptgerichte"
+  ],
+  "time": "1 Std.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/ueberbackenes-gyros-in-metaxasosse.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "600 g",
+    "name": "Schweinegyros"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "rote Paprika"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": null,
+    "amount": "50 ml",
+    "name": "Metaxa"
+   },
+   {
+    "group": null,
+    "amount": "150 ml",
+    "name": "Brühe"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Sahne"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Gyrosgewürz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Gouda oder Feta, gerieben beziehungsweise zerbröselt"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Öl"
+   }
+  ],
+  "steps": [
+   "Gyros in heißem Öl portionsweise kräftig anbraten und herausnehmen.",
+   "Zwiebel, Knoblauch und Paprika im Bratfett anbraten, Tomatenmark kurz mitrösten.",
+   "Mit Metaxa, Brühe und Sahne ablöschen und einige Minuten einkochen. Mit Gyrosgewürz, Salz und Pfeffer würzen.",
+   "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Gyros und Sauce in eine Auflaufform geben und mit Käse bedecken.",
+   "Etwa 20 Minuten überbacken. Dazu Pommes, Reis oder Ofenkartoffeln."
+  ],
+  "notes": []
+ },
+ {
+  "id": "omas-omelett-mit-apfelmus-oder-pilzrahmsosse",
+  "title": "Omas Omelett mit Apfelmus oder Pilzrahmsoße",
+  "subtitle": "Hauchdünn gebacken, so wie es früher auf den Tisch kam.",
+  "tags": [
+   "Hauptgerichte"
+  ],
+  "time": "50 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen (8 dünne Omeletts)",
+  "image": "img/omas-omelett-mit-apfelmus-oder-pilzrahmsosse.jpg",
+  "ingredients": [
+   {
+    "group": "Omeletts",
+    "amount": "250 g",
+    "name": "Mehl"
+   },
+   {
+    "group": "Omeletts",
+    "amount": "500 ml",
+    "name": "Milch (ein Schuss Sprudelwasser macht sie luftiger)"
+   },
+   {
+    "group": "Omeletts",
+    "amount": "3",
+    "name": "Eier"
+   },
+   {
+    "group": "Omeletts",
+    "amount": "1 EL",
+    "name": "Speisestärke"
+   },
+   {
+    "group": "Omeletts",
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": "Omeletts",
+    "amount": "",
+    "name": "Butter oder Öl zum Braten"
+   },
+   {
+    "group": "Omeletts",
+    "amount": "100 g",
+    "name": "Speckwürfel (nach Wunsch)"
+   },
+   {
+    "group": "Omeletts",
+    "amount": "1",
+    "name": "Zwiebel, fein gewürfelt (nach Wunsch)"
+   },
+   {
+    "group": "Apfelmus",
+    "amount": "500 g",
+    "name": "Äpfel"
+   },
+   {
+    "group": "Apfelmus",
+    "amount": "½",
+    "name": "Zitrone (Saft)"
+   },
+   {
+    "group": "Apfelmus",
+    "amount": "2–3 EL",
+    "name": "Zucker"
+   },
+   {
+    "group": "Apfelmus",
+    "amount": "1 Päckchen",
+    "name": "Vanillezucker"
+   },
+   {
+    "group": "Apfelmus",
+    "amount": "60 ml",
+    "name": "Wasser"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "400 g",
+    "name": "Champignons"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "2 EL",
+    "name": "Öl"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "1 EL",
+    "name": "Mehl"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "200 ml",
+    "name": "Gemüsebrühe"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "150 ml",
+    "name": "Sahne"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "",
+    "name": "Muskat"
+   },
+   {
+    "group": "Pilzrahmsoße",
+    "amount": "",
+    "name": "etwas Petersilie"
+   }
+  ],
+  "steps": [
+   "Mehl, Salz und Stärke mischen, Eier mit etwas Milch glatt einrühren, dann die restliche Milch nach und nach zugeben. Der Teig soll recht dünnflüssig sein. Mindestens 20 Minuten quellen lassen.",
+   "Für das Apfelmus Zitronensaft, Zucker, Vanillezucker und Wasser aufkochen. Die geschälten, gewürfelten Äpfel zugeben und zugedeckt 15 bis 20 Minuten weich kochen. Mit dem Kartoffelstampfer zerdrücken.",
+   "Für die Soße Champignons in Scheiben und Zwiebel in Würfel schneiden. Die Pilze in Öl kurz anbraten, Zwiebel glasig mitdünsten, würzen, mit Mehl bestäuben und anschwitzen. Brühe und Sahne zugießen und etwa 3 Minuten köcheln lassen. Petersilie unterrühren.",
+   "Eine beschichtete Pfanne bei mittlerer Hitze mit Butter einfetten. Wer Speck und Zwiebel mag, brät sie zuerst kurz an. Eine kleine Kelle Teig hineingeben und die Pfanne sofort schwenken, bis der Boden hauchdünn bedeckt ist.",
+   "1 bis 2 Minuten backen, bis die Ränder bräunen. Einmal wenden, sobald die Oberfläche nicht mehr feucht aussieht, und kurz fertig backen.",
+   "Die Omeletts auf einem Teller stapeln und warm halten. Mit Apfelmus oder Pilzrahmsoße servieren."
+  ],
+  "notes": [
+   {
+    "label": "Hinweis",
+    "text": "Die Teigmengen folgen einem Grundrezept für dünne Eierkuchen. Speck und Zwiebel werden nach dem Prinzip des Bäuerinnen-Omeletts zuerst angebraten, dann kommt der Teig darüber. Das Apfelmus hält sich abgedeckt im Kühlschrank etwa 3 Tage."
+   }
+  ]
+ },
+ {
+  "id": "burrito",
+  "title": "Burrito",
+  "subtitle": "Gut gefüllt, fest gerollt, mit der Hand gegessen.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "40 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/burrito.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "4",
+    "name": "große Weizentortillas"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Hackfleisch"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": null,
+    "amount": "1 Dose",
+    "name": "Kidneybohnen"
+   },
+   {
+    "group": null,
+    "amount": "1 Dose",
+    "name": "Mais"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Paprika"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Kreuzkümmel"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Paprikapulver"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "gekochter Reis (optional)"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "geriebener Käse"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Sour Cream"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salat"
+   }
+  ],
+  "steps": [
+   "Zwiebel und Knoblauch anbraten, Hackfleisch zugeben und krümelig braten.",
+   "Tomatenmark, Paprikawürfel, Bohnen und Mais unterrühren und würzen. Einige Minuten garen.",
+   "Tortillas in der Pfanne kurz erwärmen und mit Käse, Salat, Fleischfüllung, Reis und Sour Cream belegen.",
+   "Seiten einschlagen und von unten fest aufrollen. Wer mag, röstet den Burrito in der Pfanne von allen Seiten kurz an."
+  ],
+  "notes": []
+ },
+ {
+  "id": "tacos",
+  "title": "Tacos",
+  "subtitle": "Knusprig gefüllt, mit frischer Salsa.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "30 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/tacos.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "8",
+    "name": "Taco-Schalen oder kleine Tortillas"
+   },
+   {
+    "group": null,
+    "amount": "350 g",
+    "name": "gemischtes Hackfleisch"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Knoblauchzehe"
+   },
+   {
+    "group": null,
+    "amount": "2 TL",
+    "name": "Taco-Gewürz oder Kreuzkümmel und Paprika"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Tomaten (für die Salsa)"
+   },
+   {
+    "group": null,
+    "amount": "½",
+    "name": "rote Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "½ Bund",
+    "name": "Koriander"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Limette (Saft)"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Avocado"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Eisbergsalat"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "geriebener Käse"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Crème fraîche"
+   }
+  ],
+  "steps": [
+   "Salsa aus gewürfelten Tomaten, Zwiebel, Koriander, Limettensaft und Salz mischen.",
+   "Zwiebel und Knoblauch anbraten, Hackfleisch zugeben und krümelig braten. Mit den Gewürzen und Salz abschmecken.",
+   "Taco-Schalen kurz im Ofen aufbacken oder Tortillas in der Pfanne erwärmen.",
+   "Mit Salat, Hackfleisch, Salsa, Avocado, Käse und Crème fraîche füllen und sofort essen."
+  ],
+  "notes": []
+ },
+ {
+  "id": "fajitas",
+  "title": "Fajitas",
+  "subtitle": "Heiß gebraten, bunt und zum Selberfüllen.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "40 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/fajitas.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "Hähnchenbrustfilet, in Streifen"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Paprika (rot, gelb, grün)"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "rote Zwiebeln"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Paprikapulver"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Kreuzkümmel"
+   },
+   {
+    "group": null,
+    "amount": "½ TL",
+    "name": "Oregano"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Chili"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Limette (Saft)"
+   },
+   {
+    "group": null,
+    "amount": "8",
+    "name": "Weizentortillas"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Guacamole"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "saure Sahne"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Koriander"
+   }
+  ],
+  "steps": [
+   "Hähnchen mit Gewürzen, Knoblauch, 2 EL Öl und Limettensaft marinieren, 15 Minuten ziehen lassen.",
+   "Paprika und Zwiebeln in Streifen schneiden und in einer heißen Pfanne in etwas Öl 5 Minuten braten, sie sollen noch Biss haben. Herausnehmen.",
+   "Hähnchen in der Pfanne 5 bis 7 Minuten kräftig braten, Gemüse zurückgeben.",
+   "Tortillas kurz erwärmen. Hähnchen und Gemüse mit Guacamole, saurer Sahne und Koriander anrichten, jeder füllt selbst."
+  ],
+  "notes": []
+ },
+ {
+  "id": "quesadillas",
+  "title": "Quesadillas",
+  "subtitle": "Außen knusprig, innen geschmolzener Käse.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "30 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/quesadillas.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Hähnchenbrustfilets (ca. 350 g)"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "gelbe Paprika"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "rote Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Tomaten"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Öl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Kreuzkümmel"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "Weizentortillas"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Cheddar, Gouda oder Mozzarella, gerieben"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Guacamole oder saure Sahne zum Dippen"
+   }
+  ],
+  "steps": [
+   "Hähnchen in kleine Stücke schneiden und mit Paprika und Zwiebel in Öl anbraten. Tomaten zugeben und würzen.",
+   "Eine Tortilla in eine trockene Pfanne legen, eine Hälfte mit Käse und der Füllung belegen, mit etwas Käse abschließen und zusammenklappen.",
+   "Bei mittlerer Hitze 2 bis 3 Minuten braten, wenden und weitere 2 bis 3 Minuten braten, bis der Käse geschmolzen ist.",
+   "Schräg in Stücke schneiden und mit einem Dip servieren."
+  ],
+  "notes": []
+ },
+ {
+  "id": "gyros-pita",
+  "title": "Gyros Pita",
+  "subtitle": "Kross gebratenes Fleisch, Tzatziki und frisches Gemüse.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "45 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/gyros-pita.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "600 g",
+    "name": "Schweinenacken, in dünnen Streifen"
+   },
+   {
+    "group": null,
+    "amount": "5 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "3 EL",
+    "name": "Gyrosgewürz"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "Pitabrote"
+   },
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "Joghurt (für das Tzatziki)"
+   },
+   {
+    "group": null,
+    "amount": "½",
+    "name": "Gurke"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Zitronensaft"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "große rote Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "Tomaten"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salat"
+   }
+  ],
+  "steps": [
+   "Fleisch mit Öl und Gewürz mischen und 15 Minuten marinieren.",
+   "Gurke grob reiben, Knoblauch in den Joghurt pressen, alles mit Zitronensaft, Salz und Pfeffer zu Tzatziki verrühren.",
+   "Zwiebel und Tomaten schneiden.",
+   "Fleisch in einer heißen Pfanne unter Wenden kross braten.",
+   "Pitabrote aufbacken, aufschneiden und mit Salat, Tomaten, Zwiebel, Gyros und Tzatziki füllen."
+  ],
+  "notes": []
+ },
+ {
+  "id": "pulled-pork-burger",
+  "title": "Pulled-Pork-Burger",
+  "subtitle": "Stundenlang gegart, zart und rauchig-süß.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "7 Std. 30 Min.",
+  "difficulty": "Mittel",
+  "servings": 8.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 8 Portionen",
+  "image": "img/pulled-pork-burger.jpg",
+  "ingredients": [
+   {
+    "group": "Pulled Pork",
+    "amount": "1,5 kg",
+    "name": "Schweinenacken ohne Knochen"
+   },
+   {
+    "group": "Pulled Pork",
+    "amount": "2 EL",
+    "name": "geräuchertes Paprikapulver (für den Rub)"
+   },
+   {
+    "group": "Pulled Pork",
+    "amount": "1 EL",
+    "name": "brauner Zucker"
+   },
+   {
+    "group": "Pulled Pork",
+    "amount": "1 EL",
+    "name": "Salz"
+   },
+   {
+    "group": "Pulled Pork",
+    "amount": "1 TL",
+    "name": "Pfeffer"
+   },
+   {
+    "group": "Pulled Pork",
+    "amount": "1 TL",
+    "name": "Knoblauchpulver"
+   },
+   {
+    "group": "Pulled Pork",
+    "amount": "200 ml",
+    "name": "Apfelsaft oder Brühe"
+   },
+   {
+    "group": "Pulled Pork",
+    "amount": "",
+    "name": "BBQ-Sauce"
+   },
+   {
+    "group": "Coleslaw und Burger",
+    "amount": "300 g",
+    "name": "Weißkohl"
+   },
+   {
+    "group": "Coleslaw und Burger",
+    "amount": "2",
+    "name": "Möhren"
+   },
+   {
+    "group": "Coleslaw und Burger",
+    "amount": "3 EL",
+    "name": "Mayonnaise"
+   },
+   {
+    "group": "Coleslaw und Burger",
+    "amount": "2 EL",
+    "name": "Joghurt"
+   },
+   {
+    "group": "Coleslaw und Burger",
+    "amount": "1 EL",
+    "name": "Essig"
+   },
+   {
+    "group": "Coleslaw und Burger",
+    "amount": "1 TL",
+    "name": "Zucker"
+   },
+   {
+    "group": "Coleslaw und Burger",
+    "amount": "8",
+    "name": "Burgerbrötchen (Brioche-Buns)"
+   }
+  ],
+  "steps": [
+   "Fleisch mit dem Rub rundum einreiben und am besten über Nacht zugedeckt kalt stellen.",
+   "Ofen auf 130 °C Ober-/Unterhitze vorheizen. Fleisch in einen Bräter legen, Apfelsaft angießen und zugedeckt 6 bis 7 Stunden garen, bis das Fleisch zerfällt (Kerntemperatur 90 bis 92 °C). Zwischendurch mit dem Fond beschöpfen.",
+   "Ofen ausschalten und das Fleisch noch 1 Stunde ruhen lassen.",
+   "Kohl und Möhren fein hobeln, mit Mayonnaise, Joghurt, Essig, Zucker und Salz mischen und durchziehen lassen.",
+   "Fleisch mit zwei Gabeln zerzupfen und mit etwas Bratfond und BBQ-Sauce mischen.",
+   "Brötchen halbieren und anrösten. Mit Coleslaw und Pulled Pork füllen."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Das Fleisch lässt sich am Vortag garen und im Fond wieder erwärmen."
+   }
+  ]
+ },
+ {
+  "id": "klassische-sandwiches",
+  "title": "Klassische Sandwiches",
+  "subtitle": "Drei Klassiker für zwischendurch.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "20 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Sandwiches",
+  "yieldText": "ergibt je 4 Sandwiches",
+  "image": "img/klassische-sandwiches.jpg",
+  "ingredients": [
+   {
+    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
+    "amount": "12 Scheiben",
+    "name": "Toast"
+   },
+   {
+    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
+    "amount": "8 Scheiben",
+    "name": "Bacon"
+   },
+   {
+    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
+    "amount": "8 Scheiben",
+    "name": "Putenbrust oder Hähnchen"
+   },
+   {
+    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
+    "amount": "4",
+    "name": "Tomaten"
+   },
+   {
+    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
+    "amount": "8",
+    "name": "Salatblätter"
+   },
+   {
+    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
+    "amount": "8 Scheiben",
+    "name": "Emmentaler"
+   },
+   {
+    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
+    "amount": "4 EL",
+    "name": "Mayonnaise"
+   },
+   {
+    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
+    "amount": "1 EL",
+    "name": "körniger Senf"
+   },
+   {
+    "group": "Schinken-Käse-Sandwich",
+    "amount": "8 Scheiben",
+    "name": "Brot"
+   },
+   {
+    "group": "Schinken-Käse-Sandwich",
+    "amount": "8 Scheiben",
+    "name": "Kochschinken"
+   },
+   {
+    "group": "Schinken-Käse-Sandwich",
+    "amount": "8 Scheiben",
+    "name": "Käse"
+   },
+   {
+    "group": "Schinken-Käse-Sandwich",
+    "amount": "",
+    "name": "Gurkenscheiben"
+   },
+   {
+    "group": "Schinken-Käse-Sandwich",
+    "amount": "",
+    "name": "Tomate"
+   },
+   {
+    "group": "Schinken-Käse-Sandwich",
+    "amount": "",
+    "name": "Rauke"
+   },
+   {
+    "group": "Schinken-Käse-Sandwich",
+    "amount": "",
+    "name": "Senf oder Butter"
+   },
+   {
+    "group": "Caprese-Sandwich",
+    "amount": "4",
+    "name": "Ciabatta- oder Baguettebrötchen"
+   },
+   {
+    "group": "Caprese-Sandwich",
+    "amount": "250 g",
+    "name": "Mozzarella"
+   },
+   {
+    "group": "Caprese-Sandwich",
+    "amount": "3",
+    "name": "Tomaten"
+   },
+   {
+    "group": "Caprese-Sandwich",
+    "amount": "",
+    "name": "Basilikum"
+   },
+   {
+    "group": "Caprese-Sandwich",
+    "amount": "2 EL",
+    "name": "Pesto"
+   },
+   {
+    "group": "Caprese-Sandwich",
+    "amount": "",
+    "name": "Olivenöl"
+   },
+   {
+    "group": "Caprese-Sandwich",
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": "Caprese-Sandwich",
+    "amount": "",
+    "name": "Pfeffer"
+   }
+  ],
+  "steps": [
+   "Bacon in der Pfanne ohne Fett knusprig braten und abtropfen lassen.",
+   "Toast rösten. Mayonnaise mit Senf verrühren und die Brote damit bestreichen.",
+   "Drei Lagen stapeln: Salat, Käse, Tomate, Speck, Fleisch und jeweils eine Scheibe Toast dazwischen.",
+   "Diagonal halbieren und mit Spießen fixieren.",
+   "Brot mit Senf oder Butter bestreichen.",
+   "Mit Schinken, Käse, Gurke, Tomate und Rauke belegen, zweite Scheibe obenauf legen und diagonal halbieren.",
+   "Brötchen aufschneiden und mit Pesto bestreichen.",
+   "Mit Tomatenscheiben, Mozzarella und Basilikum belegen, würzen und mit Olivenöl beträufeln. Wer mag, röstet das Sandwich kurz in der Pfanne."
+  ],
+  "notes": []
+ },
+ {
+  "id": "club-sandwich",
+  "title": "Club Sandwich",
+  "subtitle": "Dreifach gestapelt, kross getoastet und gut belegt.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "25 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Sandwiches",
+  "yieldText": "ergibt 4 Sandwiches",
+  "image": "img/club-sandwich.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "12 Scheiben",
+    "name": "Sandwichtoast"
+   },
+   {
+    "group": null,
+    "amount": "400 g",
+    "name": "Hähnchenbrustfilet"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Öl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "8 Scheiben",
+    "name": "Frühstücksspeck"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Tomaten"
+   },
+   {
+    "group": null,
+    "amount": "8",
+    "name": "Salatblätter"
+   },
+   {
+    "group": null,
+    "amount": "75 g",
+    "name": "Mayonnaise"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "körniger Senf"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "hartgekochte Eier (nach Wunsch)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Holzspieße"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Kartoffelchips zum Servieren"
+   }
+  ],
+  "steps": [
+   "Hähnchen salzen und in Öl bei mittlerer Hitze von beiden Seiten langsam durchbraten. Abkühlen lassen und in dünne Scheiben schneiden.",
+   "Speck ohne Fett knusprig braten und abtropfen lassen. Salat waschen und trocknen, Tomaten in etwa 5 mm dicke Scheiben schneiden, Eier pellen und in Scheiben schneiden.",
+   "Toast goldbraun rösten. Mayonnaise und Senf verrühren und die Scheiben damit bestreichen.",
+   "Pro Sandwich schichten: Toast, Salat, Hähnchen, Toast, Salat, Tomate, Ei, Speck, Toast mit der Mayonnaise-Seite nach unten.",
+   "Mit je zwei Holzspießen sichern und diagonal halbieren. Mit Chips servieren."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Die Reihenfolge einhalten und den Stapel leicht andrücken, dann hält das Sandwich beim Schneiden."
+   }
+  ]
+ },
+ {
+  "id": "flammkuchen-toast",
+  "title": "Flammkuchen-Toast",
+  "subtitle": "Der Klassiker vom Blech, ganz schnell als Toast.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "25 Min.",
+  "difficulty": "Einfach",
+  "servings": 8.0,
+  "servingsUnit": "Stück",
+  "yieldText": "ergibt 8 Stück",
+  "image": "img/flammkuchen-toast.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "8 Scheiben",
+    "name": "Toastbrot"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Crème fraîche oder Schmand"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Lauchzwiebel"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Speck- oder Schinkenwürfel"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "geriebener Gouda"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Schnittlauch"
+   }
+  ],
+  "steps": [
+   "Backofen auf 200 °C Ober-/Unterhitze vorheizen, ein Blech mit Backpapier belegen.",
+   "Zwiebel fein würfeln, Lauchzwiebel in Ringe schneiden. Den Speck wer mag in einer trockenen Pfanne knusprig braten.",
+   "Crème fraîche mit Salz und Pfeffer glatt rühren, Zwiebel, Lauchzwiebel, Speck und Käse unterrühren.",
+   "Toast auf das Blech legen, die Creme darauf verteilen und etwa 15 Minuten backen, bis der Käse zerlaufen ist.",
+   "Mit Schnittlauch bestreuen und diagonal halbieren."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Für mehr Biss die Toastscheiben vor dem Belegen kurz im Toaster rösten."
+   }
+  ]
+ },
+ {
+  "id": "grilled-cheese-sandwich",
+  "title": "Grilled Cheese Sandwich",
+  "subtitle": "Goldbraun gebraten, mit geschmolzenem Käse.",
+  "tags": [
+   "Wraps, Burger und Sandwiches"
+  ],
+  "time": "15 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Sandwiches",
+  "yieldText": "ergibt 4 Sandwiches",
+  "image": "img/grilled-cheese-sandwich.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "8 Scheiben",
+    "name": "Toastbrot (weiß, nicht zu dick)"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "weiche Butter"
+   },
+   {
+    "group": null,
+    "amount": "8 Scheiben",
+    "name": "Cheddar oder Sandwichkäse (gern gemischt mit Emmentaler)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Tomatensuppe zum Eintunken"
+   }
+  ],
+  "steps": [
+   "Die Brotscheiben auf einer Seite dünn mit Butter bestreichen.",
+   "Eine Pfanne bei mittlerer Hitze langsam vorheizen. Vier Scheiben mit der Butterseite nach unten hineinlegen, mit Käse belegen und die restlichen Scheiben mit der Butterseite nach oben daraufsetzen.",
+   "Am besten mit Deckel braten, damit der Käse gut schmilzt. Wenn die Unterseite goldbraun ist, wenden und die andere Seite ebenso bräunen. Leicht andrücken.",
+   "Sofort servieren, diagonal halbiert."
+  ],
+  "notes": [
+   {
+    "label": "Variante",
+    "text": "Aus dem Ofen: die gebutterten Sandwiches auf Backpapier bei 200 °C Ober-/Unterhitze etwa 10 Minuten backen, bis der Käse geschmolzen ist."
+   }
+  ]
+ },
+ {
+  "id": "tiramisu",
+  "title": "Tiramisu",
+  "subtitle": "Locker, cremig und mit Espresso getränkt.",
+  "tags": [
+   "Süßes und Backen"
+  ],
+  "time": "30 Min. plus 4 Std. Kühlzeit",
+  "difficulty": "Mittel",
+  "servings": 8.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 8 Portionen",
+  "image": "img/tiramisu.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "4",
+    "name": "sehr frische Eigelb"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "500 g",
+    "name": "Mascarpone"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Bio-Zitrone (Schale)"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Löffelbiskuits"
+   },
+   {
+    "group": null,
+    "amount": "200 ml",
+    "name": "kalter Espresso"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "Marsala, Amaretto oder Rum"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Kakaopulver"
+   }
+  ],
+  "steps": [
+   "Eigelb mit Zucker mindestens 5 Minuten dickcremig aufschlagen.",
+   "Mascarpone und Zitronenschale vorsichtig löffelweise unterheben. Nicht zu lange rühren, sonst wird die Creme flüssig.",
+   "Espresso mit Likör mischen. Die Hälfte der Löffelbiskuits kurz hineintauchen und in eine Form legen.",
+   "Die Hälfte der Creme darauf verstreichen, dann wiederholen.",
+   "Mindestens 4 Stunden, besser über Nacht kalt stellen. Vor dem Servieren mit Kakao bestäuben."
+  ],
+  "notes": [
+   {
+    "label": "Hinweis",
+    "text": "Die Creme enthält rohes Eigelb. Nur sehr frische Eier verwenden."
+   }
+  ]
+ },
+ {
+  "id": "kaesekuchen",
+  "title": "Käsekuchen",
+  "subtitle": "Saftig, luftig und mit mürbem Boden.",
+  "tags": [
+   "Süßes und Backen"
+  ],
+  "time": "2 Std. 30 Min. plus Abkühlen",
+  "difficulty": "Mittel",
+  "servings": 12.0,
+  "servingsUnit": "Stücke",
+  "yieldText": "ergibt 12 Stücke",
+  "image": "img/kaesekuchen.jpg",
+  "ingredients": [
+   {
+    "group": "Mürbeteigboden",
+    "amount": "180 g",
+    "name": "Mehl"
+   },
+   {
+    "group": "Mürbeteigboden",
+    "amount": "½ TL",
+    "name": "Backpulver"
+   },
+   {
+    "group": "Mürbeteigboden",
+    "amount": "75 g",
+    "name": "Zucker"
+   },
+   {
+    "group": "Mürbeteigboden",
+    "amount": "1 Päckchen",
+    "name": "Vanillezucker"
+   },
+   {
+    "group": "Mürbeteigboden",
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": "Mürbeteigboden",
+    "amount": "75 g",
+    "name": "weiche Butter"
+   },
+   {
+    "group": "Mürbeteigboden",
+    "amount": "1",
+    "name": "Ei"
+   },
+   {
+    "group": "Käsemasse",
+    "amount": "750 g",
+    "name": "Magerquark"
+   },
+   {
+    "group": "Käsemasse",
+    "amount": "150 g",
+    "name": "Zucker"
+   },
+   {
+    "group": "Käsemasse",
+    "amount": "3 EL",
+    "name": "Zitronensaft"
+   },
+   {
+    "group": "Käsemasse",
+    "amount": "50 g",
+    "name": "Speisestärke"
+   },
+   {
+    "group": "Käsemasse",
+    "amount": "3",
+    "name": "Eier, getrennt"
+   },
+   {
+    "group": "Käsemasse",
+    "amount": "200 g",
+    "name": "Sahne"
+   },
+   {
+    "group": "Käsemasse",
+    "amount": "",
+    "name": "Butter für die Springform (26 cm)"
+   }
+  ],
+  "steps": [
+   "Zutaten für den Boden rasch zu einem Teig verkneten, 30 Minuten kalt stellen und in die gefettete Springform drücken, dabei einen Rand hochziehen.",
+   "Ofen auf 180 °C Umluft vorheizen und den Boden etwa 10 Minuten vorbacken.",
+   "Eiweiß steif schlagen. Sahne steif schlagen.",
+   "Quark mit Zucker, Zitronensaft, Stärke und Eigelb glatt rühren. Eischnee und Sahne vorsichtig unterheben.",
+   "Masse auf den Boden gießen, Temperatur auf 160 °C senken und 60 bis 75 Minuten backen.",
+   "Den Ofen ausschalten und den Kuchen 30 Minuten darin ruhen lassen, so reißt er nicht. Auskühlen lassen, am besten über Nacht kalt stellen."
+  ],
+  "notes": []
+ },
+ {
+  "id": "linzer-torte",
+  "title": "Linzer Torte",
+  "subtitle": "Mürber Mandelteig, Johannisbeere und ein Gitter obenauf.",
+  "tags": [
+   "Süßes und Backen"
+  ],
+  "time": "2 Std. plus Ruhezeit",
+  "difficulty": "Mittel",
+  "servings": 12.0,
+  "servingsUnit": "Stücke",
+  "yieldText": "ergibt 12 Stücke",
+  "image": "img/linzer-torte.jpg",
+  "ingredients": [
+   {
+    "group": "Teig",
+    "amount": "250 g",
+    "name": "Mehl"
+   },
+   {
+    "group": "Teig",
+    "amount": "250 g",
+    "name": "gemahlene Mandeln"
+   },
+   {
+    "group": "Teig",
+    "amount": "200 g",
+    "name": "Zucker"
+   },
+   {
+    "group": "Teig",
+    "amount": "250 g",
+    "name": "kalte Butter"
+   },
+   {
+    "group": "Teig",
+    "amount": "3",
+    "name": "Eigelb (1 davon zum Bestreichen)"
+   },
+   {
+    "group": "Teig",
+    "amount": "1 TL",
+    "name": "Backpulver"
+   },
+   {
+    "group": "Teig",
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": "Teig",
+    "amount": "½ TL",
+    "name": "Zimt"
+   },
+   {
+    "group": "Teig",
+    "amount": "1",
+    "name": "Messerspitze Nelkenpulver"
+   },
+   {
+    "group": "Teig",
+    "amount": "1 EL",
+    "name": "Zitronensaft"
+   },
+   {
+    "group": "Füllung",
+    "amount": "300 g",
+    "name": "Johannisbeermarmelade"
+   },
+   {
+    "group": "Füllung",
+    "amount": "",
+    "name": "gehobelte Mandeln für den Rand"
+   }
+  ],
+  "steps": [
+   "Alle Teigzutaten rasch verkneten und den Teig mindestens 1 Stunde kalt stellen.",
+   "Zwei Drittel in eine gefettete Springform (26 cm) drücken, dabei einen Rand hochziehen.",
+   "Marmelade glatt rühren und auf dem Boden verstreichen.",
+   "Restlichen Teig ausrollen oder zu Rollen formen, in Streifen schneiden und als Gitter darüberlegen. Gitter und Rand mit Eigelb bestreichen, den Rand mit Mandeln belegen.",
+   "Bei etwa 180 °C (Umluft 160 °C) 40 bis 45 Minuten goldbraun backen. Auskühlen lassen, erst dann anschneiden."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Nach 1 bis 2 Tagen Ruhe schmeckt die Torte noch runder und hält sich gut verpackt mehrere Wochen."
+   }
+  ]
+ },
+ {
+  "id": "brownies",
+  "title": "Brownies",
+  "subtitle": "Schokoladig, saftig und innen weich.",
+  "tags": [
+   "Süßes und Backen"
+  ],
+  "time": "45 Min.",
+  "difficulty": "Einfach",
+  "servings": 16.0,
+  "servingsUnit": "Stücke",
+  "yieldText": "ergibt 16 Stücke",
+  "image": "img/brownies.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Zartbitterschokolade"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Butter"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Eier"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "1 Päckchen",
+    "name": "Vanillezucker"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Mehl"
+   },
+   {
+    "group": null,
+    "amount": "30 g",
+    "name": "Kakao"
+   },
+   {
+    "group": null,
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Walnüsse (optional)"
+   }
+  ],
+  "steps": [
+   "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Eine Form (20 × 20 cm) mit Backpapier auslegen.",
+   "Schokolade und Butter im Wasserbad schmelzen und etwas abkühlen lassen.",
+   "Eier mit Zucker und Vanillezucker schaumig schlagen, die Schokomasse unterrühren.",
+   "Mehl, Kakao und Salz mischen und unterheben, Nüsse zugeben.",
+   "Teig in die Form füllen und 25 bis 30 Minuten backen. Er soll innen noch leicht feucht bleiben, an einem Holzstäbchen darf etwas Teig haften.",
+   "In der Form abkühlen lassen und in Stücke schneiden."
+  ],
+  "notes": []
+ },
+ {
+  "id": "buttercookies",
+  "title": "Buttercookies",
+  "subtitle": "Mürbe Kekse zum Ausstechen und Verzieren.",
+  "tags": [
+   "Süßes und Backen"
+  ],
+  "time": "40 Min. plus 1 Std. Kühlzeit",
+  "difficulty": "Einfach",
+  "servings": 50.0,
+  "servingsUnit": "Stück",
+  "yieldText": "ergibt ca. 50 Stück",
+  "image": "img/buttercookies.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "300 g",
+    "name": "Mehl"
+   },
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "kalte Butter"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Ei"
+   },
+   {
+    "group": null,
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "abgeriebene Bio-Zitronenschale"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "Eigelb (zum Bestreichen)"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Milch (zum Bestreichen)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Hagelzucker"
+   }
+  ],
+  "steps": [
+   "Mehl, Zucker, Salz, Zitronenschale, Butter in Stücken und Ei rasch zu einem glatten Teig verkneten. Zu einer Scheibe drücken und mindestens 1 Stunde kalt stellen.",
+   "Ofen auf 175 °C Ober-/Unterhitze vorheizen. Teig portionsweise etwa 4 mm dick ausrollen und Kekse ausstechen.",
+   "Auf Backpapier legen, mit Eigelb-Milch bestreichen und mit Hagelzucker bestreuen.",
+   "10 bis 12 Minuten goldbraun backen und auf einem Gitter auskühlen lassen."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Der Teig lässt sich nur gut ausrollen, wenn er gut gekühlt ist."
+   }
+  ]
+ },
+ {
+  "id": "vanillekipferl",
+  "title": "Vanillekipferl",
+  "subtitle": "Zarte Hörnchen mit Mandeln und Vanille.",
+  "tags": [
+   "Süßes und Backen"
+  ],
+  "time": "40 Min. plus 1 Std. Kühlzeit",
+  "difficulty": "Mittel",
+  "servings": 50.0,
+  "servingsUnit": "Stück",
+  "yieldText": "ergibt ca. 50 Stück",
+  "image": "img/vanillekipferl.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "200 g",
+    "name": "Mehl"
+   },
+   {
+    "group": null,
+    "amount": "175 g",
+    "name": "weiche Butter"
+   },
+   {
+    "group": null,
+    "amount": "100 g",
+    "name": "gemahlene Mandeln"
+   },
+   {
+    "group": null,
+    "amount": "80 g",
+    "name": "Puderzucker"
+   },
+   {
+    "group": null,
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Eigelb"
+   },
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Vanilleschoten (Mark)"
+   },
+   {
+    "group": null,
+    "amount": "50 g",
+    "name": "Puderzucker (zum Wälzen)"
+   },
+   {
+    "group": null,
+    "amount": "2 Päckchen",
+    "name": "Vanillezucker (zum Wälzen)"
+   }
+  ],
+  "steps": [
+   "Mandeln, wenn gewünscht, in einer trockenen Pfanne leicht rösten und abkühlen lassen.",
+   "Alle Teigzutaten zügig zu einem glatten Teig verkneten und in Folie 1 Stunde kalt stellen.",
+   "Ofen auf 175 °C Ober-/Unterhitze vorheizen. Teig zu dünnen Rollen formen, in Stücke schneiden und zu kleinen Hörnchen biegen.",
+   "Auf Backpapier etwa 15 Minuten backen. Die Kipferl sollen hell bleiben.",
+   "Noch warm vorsichtig in der Puderzucker-Vanille-Mischung wälzen."
+  ],
+  "notes": []
+ },
+ {
+  "id": "zimtrollen",
+  "title": "Zimtrollen",
+  "subtitle": "Weiche Hefeschnecken mit Zimt und Zuckerguss.",
+  "tags": [
+   "Süßes und Backen"
+  ],
+  "time": "2 Std. 30 Min.",
+  "difficulty": "Mittel",
+  "servings": 12.0,
+  "servingsUnit": "Stück",
+  "yieldText": "ergibt 12 Stück",
+  "image": null,
+  "ingredients": [
+   {
+    "group": "Hefeteig",
+    "amount": "400 g",
+    "name": "Mehl"
+   },
+   {
+    "group": "Hefeteig",
+    "amount": "1 Päckchen",
+    "name": "Trockenhefe (7 g)"
+   },
+   {
+    "group": "Hefeteig",
+    "amount": "180 ml",
+    "name": "Milch"
+   },
+   {
+    "group": "Hefeteig",
+    "amount": "70 g",
+    "name": "Butter"
+   },
+   {
+    "group": "Hefeteig",
+    "amount": "50 g",
+    "name": "Zucker"
+   },
+   {
+    "group": "Hefeteig",
+    "amount": "1 Päckchen",
+    "name": "Vanillezucker"
+   },
+   {
+    "group": "Hefeteig",
+    "amount": "1",
+    "name": "Ei"
+   },
+   {
+    "group": "Hefeteig",
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": "Füllung und Glasur",
+    "amount": "70 g",
+    "name": "weiche Butter"
+   },
+   {
+    "group": "Füllung und Glasur",
+    "amount": "70 g",
+    "name": "brauner Zucker"
+   },
+   {
+    "group": "Füllung und Glasur",
+    "amount": "1–2 EL",
+    "name": "Zimt"
+   },
+   {
+    "group": "Füllung und Glasur",
+    "amount": "100 g",
+    "name": "Puderzucker"
+   },
+   {
+    "group": "Füllung und Glasur",
+    "amount": "",
+    "name": "Milch (etwas)"
+   }
+  ],
+  "steps": [
+   "Butter in der Milch lauwarm schmelzen. Mit den übrigen Teigzutaten zu einem geschmeidigen Teig kneten und zugedeckt 1 Stunde gehen lassen.",
+   "Teig auf der bemehlten Fläche zu einem Rechteck ausrollen. Butter, Zucker und Zimt verrühren, auf den Teig streichen.",
+   "Von der langen Seite eng aufrollen und in 12 Scheiben schneiden.",
+   "Scheiben mit etwas Abstand in eine gefettete Springform oder auf ein Blech setzen und 30 Minuten gehen lassen.",
+   "Bei 200 °C etwa 20 bis 25 Minuten backen.",
+   "Puderzucker mit Milch glatt rühren und die noch warmen Rollen damit beträufeln."
+  ],
+  "notes": []
+ },
+ {
+  "id": "french-toast",
+  "title": "French Toast",
+  "subtitle": "Außen goldbraun, innen weich und leicht süß.",
+  "tags": [
+   "Süßes und Backen"
+  ],
+  "time": "15 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen (8 Scheiben)",
+  "image": "img/french-toast.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "8 Scheiben",
+    "name": "Toastbrot, gern leicht altbacken oder Brioche"
+   },
+   {
+    "group": null,
+    "amount": "3",
+    "name": "Eier"
+   },
+   {
+    "group": null,
+    "amount": "200 ml",
+    "name": "Milch"
+   },
+   {
+    "group": null,
+    "amount": "1 Prise",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Zimt (nach Wunsch)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Vanille (nach Wunsch)"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
+    "name": "Butter zum Braten"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Ahornsirup (zum Servieren)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Puderzucker (zum Servieren)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Beeren oder Bananen (zum Servieren)"
+   }
+  ],
+  "steps": [
+   "Eier, Milch, Salz und nach Wunsch Zimt und Vanille in einer flachen Form verquirlen.",
+   "Die Brotscheiben nacheinander einlegen und wenden, bis sie sich vollgesogen haben.",
+   "Butter in einer Pfanne bei mittlerer Hitze erhitzen. Die Scheiben portionsweise etwa 5 Minuten braten, dabei einmal wenden, bis sie goldbraun sind.",
+   "Mit Ahornsirup, Puderzucker oder frischen Früchten servieren."
+  ],
+  "notes": [
+   {
+    "label": "Variante",
+    "text": "Vegan gelingt er mit 200 ml Pflanzenmilch, püriert mit einer reifen Banane und einer Prise Salz. Herzhaft: zwei Scheiben mit Käse oder Schinken füllen, gemeinsam einlegen und braten."
+   }
+  ]
+ },
+ {
+  "id": "rahmsosse",
+  "title": "Rahmsoße",
+  "subtitle": "Das Grundrezept, das zu fast allem passt.",
+  "tags": [
+   "Soßen und Dips"
+  ],
+  "time": "15 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/rahmsosse.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1",
+    "name": "kleine Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "20 g",
+    "name": "Butter"
+   },
+   {
+    "group": null,
+    "amount": "30 g",
+    "name": "Mehl"
+   },
+   {
+    "group": null,
+    "amount": "250 g",
+    "name": "Schlagsahne"
+   },
+   {
+    "group": null,
+    "amount": "350 ml",
+    "name": "Gemüsebrühe"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "etwas Muskat"
+   }
+  ],
+  "steps": [
+   "Zwiebel sehr fein würfeln, in der Butter glasig braten.",
+   "Mehl einrühren und kurz anschwitzen. Kalte Sahne und Brühe nach und nach unter ständigem Rühren angießen.",
+   "Mindestens 5 Minuten leicht köcheln lassen, gelegentlich umrühren. Mit Salz, Pfeffer und Muskat abschmecken."
+  ],
+  "notes": [
+   {
+    "label": "Variante",
+    "text": "Für eine braune Rahmsoße 30 g Butter und 30 g Mehl anschwitzen, 1 EL Tomatenmark unterrühren und mit 400 ml Rinderfond und 200 g Sahne aufgießen. Ohne Mehl lässt sich die Soße mit ½ bis 1 EL Stärke binden, die in kaltem Wasser angeführt wird. Mit Pilzen oder Kräutern wird sie zur Pilzrahmsoße."
+   }
+  ]
+ },
+ {
+  "id": "bratensosse",
+  "title": "Bratensoße",
+  "subtitle": "Kräftig und dunkel, aus dem Bratensatz gezogen.",
+  "tags": [
+   "Soßen und Dips"
+  ],
+  "time": "20 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/bratensosse.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "",
+    "name": "Bratensatz aus der Pfanne oder dem Bräter"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "kleine Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": null,
+    "amount": "100 ml",
+    "name": "Rotwein (oder mehr Brühe)"
+   },
+   {
+    "group": null,
+    "amount": "300–400 ml",
+    "name": "Fleischbrühe"
+   },
+   {
+    "group": null,
+    "amount": "1½ TL",
+    "name": "Butter"
+   },
+   {
+    "group": null,
+    "amount": "1½ TL",
+    "name": "Mehl (oder 2 TL Stärke)"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   }
+  ],
+  "steps": [
+   "Nach dem Braten das Fett abgießen. Bei wenig Bratensatz die Zwiebel im Bratfett dünsten und das Tomatenmark kurz mitrösten.",
+   "Mit Wein ablöschen, den Bratensatz vom Boden lösen, Brühe zugießen und aufkochen.",
+   "Durch ein Sieb in einen Topf gießen und bei Bedarf etwas einkochen, bis sie kräftig schmeckt.",
+   "Butter und Mehl zu einer Paste verkneten, einrühren und 2 bis 3 Minuten köcheln lassen. Alternativ mit in kaltem Wasser angeführter Stärke binden.",
+   "Mit Salz und Pfeffer abschmecken."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Zum Verfeinern passen grüner Pfeffer, Pilze, Sahne oder Sherry. Ist die Soße zu salzig, können geschälte, klein geschnittene Kartoffeln das Salz aufnehmen; danach absieben."
+   }
+  ]
+ },
+ {
+  "id": "sizilianische-tomatensosse",
+  "title": "Sizilianische Tomatensoße",
+  "subtitle": "Reife Tomaten, Knoblauch und viel frisches Basilikum.",
+  "tags": [
+   "Soßen und Dips"
+  ],
+  "time": "35 Min.",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen",
+  "image": "img/sizilianische-tomatensosse.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "1 kg",
+    "name": "sehr reife Tomaten (z. B. Roma)"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "kleine Zwiebel"
+   },
+   {
+    "group": null,
+    "amount": "4",
+    "name": "Knoblauchzehen (3 ganz, 1 fein gehackt)"
+   },
+   {
+    "group": null,
+    "amount": "3 EL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "große Handvoll Basilikum"
+   },
+   {
+    "group": null,
+    "amount": "½ TL",
+    "name": "Zucker"
+   },
+   {
+    "group": null,
+    "amount": "½ TL",
+    "name": "Salz"
+   }
+  ],
+  "steps": [
+   "Tomaten, Zwiebel und 3 ganze Knoblauchzehen in einen großen Topf geben und bei mittlerer Hitze mit leicht gekipptem Deckel etwa 10 Minuten köcheln.",
+   "Alles durch ein Sieb oder die Passiermühle streichen.",
+   "Den gehackten Knoblauch im Olivenöl sanft anschwitzen, ohne dass er braun wird. Die passierte Tomatenmasse zugeben.",
+   "Basilikum, Salz und Zucker zugeben und etwa 10 Minuten köcheln. Abschmecken."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Die Soße soll frisch und leicht bleiben, nicht zur Paste eingekocht werden. Für eine cremige Note kann eine geschälte Kartoffel mitköcheln, wie es sizilianische Großmütter machen. Passt zu Pasta, Pizza und Lasagne."
+   }
+  ]
+ },
+ {
+  "id": "knoblauchsosse",
+  "title": "Knoblauchsoße",
+  "subtitle": "Cremiger Dip, der gut durchziehen darf.",
+  "tags": [
+   "Soßen und Dips"
+  ],
+  "time": "10 Min. plus Ziehzeit",
+  "difficulty": "Einfach",
+  "servings": 4.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 4 Portionen (als Dip)",
+  "image": "img/knoblauchsosse.jpg",
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "3–4",
+    "name": "Knoblauchzehen"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Schmand"
+   },
+   {
+    "group": null,
+    "amount": "50 g",
+    "name": "Naturjoghurt"
+   },
+   {
+    "group": null,
+    "amount": "1 TL",
+    "name": "Senf"
+   },
+   {
+    "group": null,
+    "amount": "1",
+    "name": "kleine Gewürzgurke"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Gurkenwasser"
+   },
+   {
+    "group": null,
+    "amount": "2 TL",
+    "name": "Olivenöl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Petersilie"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   },
+   {
+    "group": null,
+    "amount": "2 TL",
+    "name": "Zitronensaft (nach Wunsch)"
+   }
+  ],
+  "steps": [
+   "Knoblauch pressen, Gewürzgurke sehr klein schneiden, Petersilie hacken.",
+   "Schmand, Joghurt, Senf, Gurkenwasser und Olivenöl cremig verrühren. Knoblauch, Gurke und Petersilie unterheben.",
+   "Mit Salz, Pfeffer und nach Wunsch Zitronensaft abschmecken. Bis zum Servieren kalt stellen."
+  ],
+  "notes": [
+   {
+    "label": "Tipp",
+    "text": "Die Soße schmeckt am besten, wenn sie einige Stunden durchzieht. Für einen milderen Geschmack den Knoblauch kurz in Olivenöl rösten, aber nicht dunkel werden lassen. Passt zu Gegrilltem, Kartoffeln, Burgern und Fladenbrot."
+   }
+  ]
+ }
+]
