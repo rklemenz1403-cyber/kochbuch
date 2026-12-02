@@ -1174,57 +1174,62 @@
  },
  {
   "id": "bauern-eintopf",
-  "title": "Bauern-Eintopf",
-  "subtitle": "Deftig, wärmend und in einem Topf gekocht.",
+  "title": "Bauerntopf",
+  "subtitle": "Deftiger Eintopf mit Hackfleisch, Kartoffeln, Möhren und Paprika in Tomatensoße.",
   "tags": [
    "Suppen"
   ],
-  "time": "45 Min.",
-  "difficulty": "Einfach",
-  "servings": 4.0,
+  "time": "1 Std.",
+  "difficulty": "Mittel",
+  "servings": 3.0,
   "servingsUnit": "Portionen",
-  "yieldText": "für 4 Portionen",
+  "yieldText": "für 3 Portionen",
   "image": "img/bauern-eintopf.jpg",
   "ingredients": [
    {
     "group": null,
-    "amount": "1 kg",
-    "name": "Möhren"
-   },
-   {
-    "group": null,
-    "amount": "1 kg",
+    "amount": "500 g",
     "name": "Kartoffeln"
    },
    {
     "group": null,
-    "amount": "100 g",
-    "name": "Speck"
+    "amount": "2",
+    "name": "Möhren (ca. 150 g)"
    },
    {
     "group": null,
-    "amount": "1",
-    "name": "Zwiebel"
+    "amount": "2",
+    "name": "bunte Paprikaschoten (ca. 250 g)"
    },
    {
     "group": null,
-    "amount": "2 EL",
+    "amount": "1 EL",
     "name": "Öl"
    },
    {
     "group": null,
-    "amount": "1 TL",
-    "name": "Zucker"
+    "amount": "500 g",
+    "name": "Hackfleisch"
    },
    {
     "group": null,
-    "amount": "1 l",
+    "amount": "400 g",
+    "name": "stückige Tomaten (Dose)"
+   },
+   {
+    "group": null,
+    "amount": "2 EL",
+    "name": "Tomatenmark"
+   },
+   {
+    "group": null,
+    "amount": "300 ml",
     "name": "Gemüsebrühe"
    },
    {
     "group": null,
-    "amount": "4",
-    "name": "grobe rohe Bratwürste"
+    "amount": "1 TL",
+    "name": "Zucker (gehäuft)"
    },
    {
     "group": null,
@@ -1234,27 +1239,22 @@
    {
     "group": null,
     "amount": "",
-    "name": "Pfeffer"
-   },
-   {
-    "group": null,
-    "amount": "1 Bund",
-    "name": "Petersilie"
+    "name": "Schmand (nach Belieben)"
    }
   ],
   "steps": [
-   "Möhren und Kartoffeln schälen und würfeln. Speck würfeln, Zwiebel fein hacken.",
-   "Öl im großen Topf erhitzen, Zwiebel und Speck darin anschwitzen. Möhren und Kartoffeln zugeben, mit Zucker bestreuen und mit der Brühe aufgießen.",
-   "Zugedeckt etwa 15 Minuten garen, dann kräftig mit Salz und Pfeffer würzen.",
-   "Das Brät aus den Würsten drücken, zu kleinen Bällchen formen und etwa 8 Minuten im Eintopf gar ziehen lassen.",
-   "Petersilie hacken und vor dem Servieren darüberstreuen."
+   "Kartoffeln und Möhren schälen und in kleine Stücke schneiden. Die Paprika ebenfalls klein schneiden.",
+   "Öl in einem großen Topf erhitzen und das Hackfleisch darin kräftig und krümelig anbraten.",
+   "Tomaten, Tomatenmark und Brühe angießen, dann Kartoffeln, Möhren und Paprika zugeben. Zugedeckt bei mittlerer Hitze etwa 40 Minuten köcheln lassen. Für eine dickere Soße zum Schluss noch rund 10 Minuten ohne Deckel einkochen.",
+   "Mit Salz und Zucker abschmecken. Nach Belieben Schmand unterrühren und danach noch einmal abschmecken."
   ],
   "notes": [
    {
-    "label": "Variante",
-    "text": "Mit Hackfleisch und Paprika: 400 g gemischtes Hack krümelig anbraten, mit Zwiebel, Knoblauch und 2 EL Tomatenmark rösten, dann Kartoffeln, Möhren und Paprika zugeben, mit 500 ml passierten Tomaten und etwas Wasser auffüllen und 20 Minuten köcheln. Mit Paprikapulver und Thymian würzen. Wer den Eintopf länger kocht, bekommt ihn durch zerfallende Kartoffeln cremiger."
+    "label": "Tipp",
+    "text": "Am nächsten Tag schmeckt der Eintopf noch besser. Im Kühlschrank hält er sich bis zu drei Tage. Zucchini, Sellerie oder Lauch passen ebenfalls hinein."
    }
-  ]
+  ],
+  "source": "https://www.chefkoch.de/rezepte/1385291243604216/Bauerntopf.html"
  },
  {
   "id": "gulaschsuppe",
@@ -3695,180 +3695,28 @@
   ]
  },
  {
-  "id": "klassische-sandwiches",
-  "title": "Klassische Sandwiches",
-  "subtitle": "Drei Klassiker für zwischendurch.",
-  "tags": [
-   "Wraps, Burger und Sandwiches"
-  ],
-  "time": "20 Min.",
-  "difficulty": "Einfach",
-  "servings": 4.0,
-  "servingsUnit": "Sandwiches",
-  "yieldText": "ergibt je 4 Sandwiches",
-  "image": "img/klassische-sandwiches.jpg",
-  "ingredients": [
-   {
-    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
-    "amount": "12 Scheiben",
-    "name": "Toast"
-   },
-   {
-    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
-    "amount": "8 Scheiben",
-    "name": "Bacon"
-   },
-   {
-    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
-    "amount": "8 Scheiben",
-    "name": "Putenbrust oder Hähnchen"
-   },
-   {
-    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
-    "amount": "4",
-    "name": "Tomaten"
-   },
-   {
-    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
-    "amount": "8",
-    "name": "Salatblätter"
-   },
-   {
-    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
-    "amount": "8 Scheiben",
-    "name": "Emmentaler"
-   },
-   {
-    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
-    "amount": "4 EL",
-    "name": "Mayonnaise"
-   },
-   {
-    "group": "Club-Sandwich (Huhn oder Pute, Speck)",
-    "amount": "1 EL",
-    "name": "körniger Senf"
-   },
-   {
-    "group": "Schinken-Käse-Sandwich",
-    "amount": "8 Scheiben",
-    "name": "Brot"
-   },
-   {
-    "group": "Schinken-Käse-Sandwich",
-    "amount": "8 Scheiben",
-    "name": "Kochschinken"
-   },
-   {
-    "group": "Schinken-Käse-Sandwich",
-    "amount": "8 Scheiben",
-    "name": "Käse"
-   },
-   {
-    "group": "Schinken-Käse-Sandwich",
-    "amount": "",
-    "name": "Gurkenscheiben"
-   },
-   {
-    "group": "Schinken-Käse-Sandwich",
-    "amount": "",
-    "name": "Tomate"
-   },
-   {
-    "group": "Schinken-Käse-Sandwich",
-    "amount": "",
-    "name": "Rauke"
-   },
-   {
-    "group": "Schinken-Käse-Sandwich",
-    "amount": "",
-    "name": "Senf oder Butter"
-   },
-   {
-    "group": "Caprese-Sandwich",
-    "amount": "4",
-    "name": "Ciabatta- oder Baguettebrötchen"
-   },
-   {
-    "group": "Caprese-Sandwich",
-    "amount": "250 g",
-    "name": "Mozzarella"
-   },
-   {
-    "group": "Caprese-Sandwich",
-    "amount": "3",
-    "name": "Tomaten"
-   },
-   {
-    "group": "Caprese-Sandwich",
-    "amount": "",
-    "name": "Basilikum"
-   },
-   {
-    "group": "Caprese-Sandwich",
-    "amount": "2 EL",
-    "name": "Pesto"
-   },
-   {
-    "group": "Caprese-Sandwich",
-    "amount": "",
-    "name": "Olivenöl"
-   },
-   {
-    "group": "Caprese-Sandwich",
-    "amount": "",
-    "name": "Salz"
-   },
-   {
-    "group": "Caprese-Sandwich",
-    "amount": "",
-    "name": "Pfeffer"
-   }
-  ],
-  "steps": [
-   "Bacon in der Pfanne ohne Fett knusprig braten und abtropfen lassen.",
-   "Toast rösten. Mayonnaise mit Senf verrühren und die Brote damit bestreichen.",
-   "Drei Lagen stapeln: Salat, Käse, Tomate, Speck, Fleisch und jeweils eine Scheibe Toast dazwischen.",
-   "Diagonal halbieren und mit Spießen fixieren.",
-   "Brot mit Senf oder Butter bestreichen.",
-   "Mit Schinken, Käse, Gurke, Tomate und Rauke belegen, zweite Scheibe obenauf legen und diagonal halbieren.",
-   "Brötchen aufschneiden und mit Pesto bestreichen.",
-   "Mit Tomatenscheiben, Mozzarella und Basilikum belegen, würzen und mit Olivenöl beträufeln. Wer mag, röstet das Sandwich kurz in der Pfanne."
-  ],
-  "notes": []
- },
- {
   "id": "club-sandwich",
   "title": "Club Sandwich",
-  "subtitle": "Dreifach gestapelt, kross getoastet und gut belegt.",
+  "subtitle": "Das New Yorker Original: dreistöckig mit Hähnchen, Speck, Ei und Salat.",
   "tags": [
    "Wraps, Burger und Sandwiches"
   ],
   "time": "25 Min.",
   "difficulty": "Einfach",
-  "servings": 4.0,
+  "servings": 2.0,
   "servingsUnit": "Sandwiches",
-  "yieldText": "ergibt 4 Sandwiches",
+  "yieldText": "ergibt 2 Sandwiches",
   "image": "img/club-sandwich.jpg",
   "ingredients": [
    {
     "group": null,
-    "amount": "12 Scheiben",
-    "name": "Sandwichtoast"
+    "amount": "6 Scheiben",
+    "name": "Toastbrot"
    },
    {
     "group": null,
-    "amount": "400 g",
+    "amount": "300 g",
     "name": "Hähnchenbrustfilet"
-   },
-   {
-    "group": null,
-    "amount": "1 EL",
-    "name": "Öl"
-   },
-   {
-    "group": null,
-    "amount": "",
-    "name": "Salz"
    },
    {
     "group": null,
@@ -3877,28 +3725,48 @@
    },
    {
     "group": null,
-    "amount": "3",
-    "name": "Tomaten"
+    "amount": "2",
+    "name": "Eier (Größe M, zimmerwarm)"
    },
    {
     "group": null,
-    "amount": "8",
-    "name": "Salatblätter"
+    "amount": "1",
+    "name": "Strauchtomate"
    },
    {
     "group": null,
-    "amount": "75 g",
+    "amount": "¼",
+    "name": "Salatgurke"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Eisbergsalat oder Römersalat (einige Blätter)"
+   },
+   {
+    "group": null,
+    "amount": "4 EL",
     "name": "Mayonnaise"
    },
    {
     "group": null,
     "amount": "1 EL",
-    "name": "körniger Senf"
+    "name": "mittelscharfer Senf"
    },
    {
     "group": null,
-    "amount": "4",
-    "name": "hartgekochte Eier (nach Wunsch)"
+    "amount": "1 EL",
+    "name": "Sonnenblumenöl"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer, frisch gemahlen"
    },
    {
     "group": null,
@@ -3908,22 +3776,24 @@
    {
     "group": null,
     "amount": "",
-    "name": "Kartoffelchips zum Servieren"
+    "name": "Kartoffelchips (nach Wunsch)"
    }
   ],
   "steps": [
-   "Hähnchen salzen und in Öl bei mittlerer Hitze von beiden Seiten langsam durchbraten. Abkühlen lassen und in dünne Scheiben schneiden.",
-   "Speck ohne Fett knusprig braten und abtropfen lassen. Salat waschen und trocknen, Tomaten in etwa 5 mm dicke Scheiben schneiden, Eier pellen und in Scheiben schneiden.",
-   "Toast goldbraun rösten. Mayonnaise und Senf verrühren und die Scheiben damit bestreichen.",
-   "Pro Sandwich schichten: Toast, Salat, Hähnchen, Toast, Salat, Tomate, Ei, Speck, Toast mit der Mayonnaise-Seite nach unten.",
-   "Mit je zwei Holzspießen sichern und diagonal halbieren. Mit Chips servieren."
+   "Tomate, Gurke und Salat waschen und abtropfen lassen. Gurke schälen, Tomate und Gurke in Scheiben schneiden, Salat in Streifen.",
+   "Eier etwa 10 Minuten hart kochen und kalt abschrecken.",
+   "Hähnchen trocken tupfen und salzen. Im heißen Öl rundum 2–3 Minuten goldbraun anbraten, pfeffern, wenden und zugedeckt bei mittlerer Hitze etwa 6 Minuten fertig garen. Herausnehmen.",
+   "Pfanne mit Küchenpapier auswischen und den Speck darin bei mittlerer Hitze etwa 3 Minuten knusprig braten. Auf Küchenpapier abtropfen lassen. Eier pellen und in Scheiben schneiden.",
+   "Mayonnaise und Senf glatt rühren, mit dem Salat mischen und mit Salz und Pfeffer abschmecken. Toast von beiden Seiten rösten. Hähnchen in dünne Scheiben schneiden.",
+   "Je zwei Toastscheiben mit Salat-Mayo, Tomate, Gurke, Hähnchen, Ei und Speck belegen und aufeinanderstapeln. Mit einer dritten Scheibe abschließen, mit Holzspießen fixieren und diagonal halbieren. Nach Wunsch mit Chips servieren."
   ],
   "notes": [
    {
     "label": "Tipp",
-    "text": "Die Reihenfolge einhalten und den Stapel leicht andrücken, dann hält das Sandwich beim Schneiden."
+    "text": "Schneller geht es mit geräucherter Putenbrust statt Hähnchen und fertig gekochten Eiern."
    }
-  ]
+  ],
+  "source": "https://www.einfachkochen.de/rezepte/new-york-club-sandwich-originalrezept"
  },
  {
   "id": "flammkuchen-toast",
@@ -4372,76 +4242,82 @@
  },
  {
   "id": "buttercookies",
-  "title": "Buttercookies",
-  "subtitle": "Mürbe Kekse zum Ausstechen und Verzieren.",
+  "title": "American Cookies",
+  "subtitle": "Außen leicht gebräunt, innen weich – mit grob gehackter Schokolade.",
   "tags": [
    "Süßes und Backen"
   ],
-  "time": "40 Min. plus 1 Std. Kühlzeit",
+  "time": "30 Min.",
   "difficulty": "Einfach",
-  "servings": 50.0,
+  "servings": 20.0,
   "servingsUnit": "Stück",
-  "yieldText": "ergibt ca. 50 Stück",
-  "image": "img/buttercookies.jpg",
+  "yieldText": "ergibt ca. 20 Stück",
+  "image": null,
   "ingredients": [
    {
     "group": null,
-    "amount": "300 g",
+    "amount": "280 g",
     "name": "Mehl"
    },
    {
     "group": null,
-    "amount": "200 g",
-    "name": "kalte Butter"
+    "amount": "250 g",
+    "name": "Butter"
    },
    {
     "group": null,
     "amount": "100 g",
+    "name": "brauner Zucker"
+   },
+   {
+    "group": null,
+    "amount": "130 g",
     "name": "Zucker"
    },
    {
     "group": null,
-    "amount": "1",
-    "name": "Ei"
-   },
-   {
-    "group": null,
-    "amount": "1 Prise",
-    "name": "Salz"
+    "amount": "2",
+    "name": "Eier"
    },
    {
     "group": null,
     "amount": "1 TL",
-    "name": "abgeriebene Bio-Zitronenschale"
+    "name": "Natron"
    },
    {
     "group": null,
-    "amount": "1",
-    "name": "Eigelb (zum Bestreichen)"
+    "amount": "½ TL",
+    "name": "Salz"
    },
    {
     "group": null,
-    "amount": "1 EL",
-    "name": "Milch (zum Bestreichen)"
+    "amount": "1 Päckchen",
+    "name": "Vanillezucker"
    },
    {
     "group": null,
-    "amount": "",
-    "name": "Hagelzucker"
+    "amount": "200 g",
+    "name": "Schokolade nach Wahl, grob gehackt (oder Nüsse)"
    }
   ],
   "steps": [
-   "Mehl, Zucker, Salz, Zitronenschale, Butter in Stücken und Ei rasch zu einem glatten Teig verkneten. Zu einer Scheibe drücken und mindestens 1 Stunde kalt stellen.",
-   "Ofen auf 175 °C Ober-/Unterhitze vorheizen. Teig portionsweise etwa 4 mm dick ausrollen und Kekse ausstechen.",
-   "Auf Backpapier legen, mit Eigelb-Milch bestreichen und mit Hagelzucker bestreuen.",
-   "10 bis 12 Minuten goldbraun backen und auf einem Gitter auskühlen lassen."
+   "Butter mit braunem und weißem Zucker und dem Salz schaumig schlagen. Eier und Vanillezucker dazugeben und cremig rühren.",
+   "Etwas Mehl abnehmen und mit dem Natron mischen. Das übrige Mehl löffelweise unterrühren, zum Schluss die Mehl-Natron-Mischung. Der Teig ist recht fest und zäh. Schokolade (oder Nüsse) untermischen.",
+   "Mit einem Esslöffel Teighäufchen auf ein Blech mit Backpapier setzen. Viel Abstand lassen, die Cookies laufen stark auseinander – höchstens 8 pro Blech.",
+   "Im Ofen bei 190 °C Umluft etwa 8–9 Minuten backen. Sie sind fertig, wenn die Ränder leicht braun sind und die Mitte noch feucht aussieht.",
+   "Sofort und vorsichtig vom heißen Blech auf eine Platte setzen und auskühlen lassen. Beim Abkühlen werden sie fester, bleiben innen aber weich. Werden sie knusprig, waren sie zu lange im Ofen."
   ],
   "notes": [
    {
     "label": "Tipp",
-    "text": "Der Teig lässt sich nur gut ausrollen, wenn er gut gekühlt ist."
+    "text": "Gekühlt in einer Dose halten sie etwa 4 Tage."
+   },
+   {
+    "label": "Variante",
+    "text": "Macadamia-White-Chocolate: 200 g weiße Schokolade und 150 g Macadamianüsse. Double Chocolate: 150 g dunkle Schokolade und 1 EL Kakao. Chocolate-Walnut: 150 g dunkle Schokolade und 100 g Walnüsse."
    }
-  ]
+  ],
+  "source": "https://www.chefkoch.de/rezepte/1378031243002711/American-Cookies-wie-bei-Subway.html"
  },
  {
   "id": "vanillekipferl",
@@ -4965,5 +4841,58 @@
     "text": "Die Soße schmeckt am besten, wenn sie einige Stunden durchzieht. Für einen milderen Geschmack den Knoblauch kurz in Olivenöl rösten, aber nicht dunkel werden lassen. Passt zu Gegrilltem, Kartoffeln, Burgern und Fladenbrot."
    }
   ]
+ },
+ {
+  "id": "fruehstueck-ko-tao",
+  "title": "Frühstück Ko Tao",
+  "subtitle": "Spiegeleier mit knusprigen Bratkartoffeln und Brot.",
+  "tags": [
+   "Frühstück"
+  ],
+  "time": "25 Min.",
+  "difficulty": "Einfach",
+  "servings": 1.0,
+  "servingsUnit": "Portionen",
+  "yieldText": "für 1 Portion",
+  "image": null,
+  "ingredients": [
+   {
+    "group": null,
+    "amount": "2",
+    "name": "Eier"
+   },
+   {
+    "group": null,
+    "amount": "150 g",
+    "name": "Kartoffeln, festkochend (für Bratkartoffeln)"
+   },
+   {
+    "group": null,
+    "amount": "1 EL",
+    "name": "Butter oder Öl zum Braten"
+   },
+   {
+    "group": null,
+    "amount": "1 Scheibe",
+    "name": "Brot mit Butter oder Kräuterbaguette"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Salz"
+   },
+   {
+    "group": null,
+    "amount": "",
+    "name": "Pfeffer"
+   }
+  ],
+  "steps": [
+   "Kartoffeln in Salzwasser etwa 15–20 Minuten garen, pellen und in Scheiben schneiden. Am besten gehen Pellkartoffeln vom Vortag.",
+   "Fett in einer Pfanne erhitzen und die Kartoffelscheiben bei mittlerer Hitze etwa 10 Minuten goldbraun und knusprig braten. Mit Salz und Pfeffer würzen.",
+   "Kartoffeln an den Rand schieben, die Eier in die Pfanne schlagen und braten, bis das Eiweiß gestockt und das Eigelb noch flüssig ist. Salzen und pfeffern.",
+   "Mit Butterbrot oder aufgebackenem Kräuterbaguette servieren."
+  ],
+  "notes": []
  }
 ]

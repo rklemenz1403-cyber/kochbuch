@@ -39,7 +39,7 @@ export default function App() {
     <div className="app">
       <nav className="nav">
         <a className="brand" href="#/">
-          <span className="brand-mark"><Icon name="chef" size={20} /></span>
+          <img className="brand-mark" src="icons/favicon.svg" alt="" />
           Kochbuch
         </a>
         <div className="nav-links">

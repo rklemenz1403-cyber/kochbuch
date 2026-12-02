@@ -5,6 +5,37 @@ import { db, setSetting, useSetting } from '../db';
 import { normalizeText } from '../ingredients';
 import type { Recipe } from '../types';
 
+/** Suche + Filter + Sortierung der Rezeptliste (auch für Vor/Zurück in der Detailansicht) */
+export function filterRecipes(recipes: Recipe[], query: string, tags: string[], favOnly: boolean): Recipe[] {
+  const words = normalizeText(query).split(/\s+/).filter(Boolean);
+  return recipes
+    .filter((r) => !favOnly || r.favorite)
+    .filter((r) => tags.every((t) => r.tags.includes(t)))
+    .filter((r) => {
+      if (!words.length) return true;
+      const hay = normalizeText(
+        [r.title, r.subtitle ?? '', r.tags.join(' '), r.ingredients.map((i) => i.name).join(' ')].join(' '),
+      );
+      return words.every((w) => hay.includes(w));
+    })
+    .sort((a, b) => a.title.localeCompare(b.title, 'de'));
+}
+
+/**
+ * Reihenfolge, in der die Rezeptliste gerade angezeigt wird. Ist das aktuelle Rezept
+ * durch einen Filter nicht enthalten (z. B. vom Wochenplan aus geöffnet), gilt die ganze Liste.
+ */
+export function useListOrder(currentId: string): Recipe[] {
+  const recipes = useLiveQuery(() => db.recipes.toArray(), []) ?? [];
+  const query = useSetting<string>('list.query', '');
+  const tags = useSetting<string[]>('list.tags', []);
+  const fav = useSetting<boolean>('list.fav', false);
+  return useMemo(() => {
+    const filtered = filterRecipes(recipes, query, tags, fav);
+    return filtered.some((r) => r.id === currentId) ? filtered : filterRecipes(recipes, '', [], false);
+  }, [recipes, query, tags, fav, currentId]);
+}
+
 export default function RecipeList() {
   const recipes = useLiveQuery(() => db.recipes.toArray(), []) ?? [];
   const query = useSetting<string>('list.query', '');
@@ -18,20 +49,7 @@ export default function RecipeList() {
     return [...count].sort((a, b) => a[0].localeCompare(b[0], 'de'));
   }, [recipes]);
 
-  const filtered = useMemo(() => {
-    const words = normalizeText(query).split(/\s+/).filter(Boolean);
-    return recipes
-      .filter((r) => !favOnly || r.favorite)
-      .filter((r) => activeTags.every((t) => r.tags.includes(t)))
-      .filter((r) => {
-        if (!words.length) return true;
-        const hay = normalizeText(
-          [r.title, r.subtitle ?? '', r.tags.join(' '), r.ingredients.map((i) => i.name).join(' ')].join(' '),
-        );
-        return words.every((w) => hay.includes(w));
-      })
-      .sort((a, b) => a.title.localeCompare(b.title, 'de'));
-  }, [recipes, query, activeTags, favOnly]);
+  const filtered = useMemo(() => filterRecipes(recipes, query, activeTags, favOnly), [recipes, query, activeTags, favOnly]);
 
   const toggleTag = (t: string) =>
     setSetting('list.tags', activeTags.includes(t) ? activeTags.filter((x) => x !== t) : [...activeTags, t]);

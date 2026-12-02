@@ -27,15 +27,49 @@ class KochbuchDB extends Dexie {
 
 export const db = new KochbuchDB();
 
+/**
+ * Version der mitgelieferten Rezepte. Bei jeder Änderung an seed.json erhöhen:
+ * Dann werden auf allen Geräten die mitgelieferten Rezepte aktualisiert –
+ * außer solche, die selbst bearbeitet oder gelöscht wurden.
+ */
+const SEED_VERSION = 2;
+/** Mitgelieferte Rezepte, die aus dem Kochbuch entfernt wurden */
+const REMOVED_SEEDS = ['klassische-sandwiches'];
+const SEED_IDS = new Set((seed as Recipe[]).map((r) => r.id));
+
+const isUntouched = (r: Recipe) => r.updatedAt === r.createdAt;
+
 export async function ensureSeeded() {
-  const done = await db.settings.get('seeded');
-  if (done) return;
-  await db.transaction('rw', db.recipes, db.settings, db.items, async () => {
+  const seeded = !!(await db.settings.get('seeded'));
+  const version = await getSetting<number>('seedVersion', seeded ? 1 : 0);
+  if (version >= SEED_VERSION) return;
+  const deleted = await getSetting<string[]>('deletedSeeds', []);
+  await db.transaction('rw', [db.recipes, db.settings, db.items, db.plan], async () => {
     const now = Date.now();
-    await db.recipes.bulkPut((seed as Recipe[]).map((r) => ({ ...r, favorite: false, createdAt: now, updatedAt: now })));
-    await db.items.bulkPut(DEFAULT_STAPLES.map((item) => ({ item, staple: true })));
+    for (const s of seed as Recipe[]) {
+      if (deleted.includes(s.id)) continue;
+      const ex = await db.recipes.get(s.id);
+      if (ex && !isUntouched(ex)) continue;
+      await db.recipes.put({ ...s, favorite: ex?.favorite ?? false, createdAt: now, updatedAt: now });
+    }
+    for (const id of REMOVED_SEEDS) {
+      const ex = await db.recipes.get(id);
+      if (ex && isUntouched(ex)) {
+        await db.recipes.delete(id);
+        await db.plan.where('recipeId').equals(id).delete();
+      }
+    }
+    if (!seeded) await db.items.bulkPut(DEFAULT_STAPLES.map((item) => ({ item, staple: true })));
     await db.settings.put({ key: 'seeded', value: true });
+    await db.settings.put({ key: 'seedVersion', value: SEED_VERSION });
   });
+}
+
+/** Merkt sich gelöschte mitgelieferte Rezepte, damit ein Update sie nicht zurückholt. */
+export async function markSeedDeleted(id: string) {
+  if (!SEED_IDS.has(id)) return;
+  const deleted = await getSetting<string[]>('deletedSeeds', []);
+  if (!deleted.includes(id)) await setSetting('deletedSeeds', [...deleted, id]);
 }
 
 export async function getSetting<T>(key: string, fallback: T): Promise<T> {

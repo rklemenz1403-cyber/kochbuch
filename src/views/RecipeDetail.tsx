@@ -1,11 +1,12 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
 import { go, Icon, Stepper, useRecipeImage, useToast } from '../components';
-import { db } from '../db';
+import { db, markSeedDeleted } from '../db';
 import { copyText } from '../export';
 import { scaleAmount } from '../ingredients';
 import type { IngredientRow, Recipe } from '../types';
 import AddToPlan from './AddToPlan';
+import { useListOrder } from './RecipeList';
 
 export function groupRows(rows: IngredientRow[]): { group: string | null; rows: IngredientRow[] }[] {
   const out: { group: string | null; rows: IngredientRow[] }[] = [];
@@ -49,6 +50,24 @@ function Detail({ r }: { r: Recipe }) {
   const toast = useToast();
   const factor = servings / r.servings;
 
+  // Vor / Zurück in der Reihenfolge der Rezeptliste (mit Umlauf am Ende)
+  const order = useListOrder(r.id);
+  const pos = order.findIndex((x) => x.id === r.id);
+  const prev = pos >= 0 && order.length > 1 ? order[(pos - 1 + order.length) % order.length] : null;
+  const next = pos >= 0 && order.length > 1 ? order[(pos + 1) % order.length] : null;
+  const open = (x: Recipe | null) => x && location.replace('#/rezept/' + encodeURIComponent(x.id));
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement;
+      if (planOpen || /INPUT|TEXTAREA|SELECT/.test(t.tagName)) return;
+      if (e.key === 'ArrowLeft') open(prev);
+      if (e.key === 'ArrowRight') open(next);
+    };
+    addEventListener('keydown', onKey);
+    return () => removeEventListener('keydown', onKey);
+  });
+
   useEffect(() => {
     if (!awake || !('wakeLock' in navigator)) return;
     let lock: WakeLockSentinel | null = null;
@@ -75,6 +94,7 @@ function Detail({ r }: { r: Recipe }) {
       await db.recipes.delete(r.id);
       await db.plan.where('recipeId').equals(r.id).delete();
     });
+    await markSeedDeleted(r.id);
     toast('Rezept gelöscht');
     go('');
   };
@@ -105,6 +125,17 @@ function Detail({ r }: { r: Recipe }) {
 
       <div className="detail-hero">
         {img ? <img src={img} alt={r.title} /> : <div className="placeholder"><Icon name="chef" size={48} /></div>}
+        {prev && (
+          <button className="hero-nav left" onClick={() => open(prev)} title={`Zurück: ${prev.title}`} aria-label={`Vorheriges Rezept: ${prev.title}`}>
+            <Icon name="left" size={26} />
+          </button>
+        )}
+        {next && (
+          <button className="hero-nav right" onClick={() => open(next)} title={`Weiter: ${next.title}`} aria-label={`Nächstes Rezept: ${next.title}`}>
+            <Icon name="right" size={26} />
+          </button>
+        )}
+        {pos >= 0 && order.length > 1 && <span className="hero-count">{pos + 1} / {order.length}</span>}
       </div>
 
       <header className="detail-head">
