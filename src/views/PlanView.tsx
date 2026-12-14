@@ -1,3 +1,4 @@
+import { categoryOf } from '../categories';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo, useState } from 'react';
 import { Icon, Modal, RecipeThumb, Stepper } from '../components';
@@ -66,7 +67,7 @@ export default function PlanView() {
   const sideList = useMemo(() => {
     const w = normalizeText(sideQuery);
     return recipes
-      .filter((r) => !w || normalizeText(r.title + ' ' + r.tags.join(' ')).includes(w))
+      .filter((r) => !w || normalizeText(r.title + ' ' + categoryOf(r) + ' ' + r.tags.join(' ')).includes(w))
       .sort((a, b) => Number(!!b.favorite) - Number(!!a.favorite) || a.title.localeCompare(b.title, 'de'));
   }, [recipes, sideQuery]);
 
@@ -207,7 +208,7 @@ function Picker({ date, recipes, onClose }: { date: string; recipes: Recipe[]; o
     const w = normalizeText(q).split(/\s+/).filter(Boolean);
     return recipes
       .filter((r) => {
-        const hay = normalizeText(r.title + ' ' + r.tags.join(' ') + ' ' + r.ingredients.map((i) => i.name).join(' '));
+        const hay = normalizeText(r.title + ' ' + categoryOf(r) + ' ' + r.tags.join(' ') + ' ' + r.ingredients.map((i) => i.name).join(' '));
         return w.every((x) => hay.includes(x));
       })
       .sort((a, b) => Number(!!b.favorite) - Number(!!a.favorite) || a.title.localeCompare(b.title, 'de'));

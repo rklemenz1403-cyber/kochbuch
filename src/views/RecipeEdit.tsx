@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { go, Icon, useToast } from '../components';
+import { categoryOf, CATEGORIES, CATEGORY_TAGS, guessCategory } from '../categories';
 import { db, newId } from '../db';
 import { splitLine } from '../ingredients';
 import type { IngredientRow, Note, Recipe } from '../types';
@@ -83,15 +84,20 @@ export default function RecipeEdit({ id }: { id?: string }) {
 function Editor({ initial, isNew }: { initial: Partial<Recipe>; isNew: boolean }) {
   const allTags = useLiveQuery(async () => {
     const s = new Set<string>();
-    await db.recipes.each((r) => r.tags.forEach((t) => s.add(t)));
+    await db.recipes.each((r) => r.tags.forEach((t) => !CATEGORY_TAGS.has(t) && s.add(t)));
     return [...s].sort((a, b) => a.localeCompare(b, 'de'));
   }, []) ?? [];
+  const others = useLiveQuery(async () => (await db.recipes.toArray()).filter((r) => r.id !== initial.id), [initial.id]) ?? [];
   const toast = useToast();
   const fileRef = useRef<HTMLInputElement>(null);
 
   const [title, setTitle] = useState(initial.title ?? '');
   const [subtitle, setSubtitle] = useState(initial.subtitle ?? '');
-  const [tags, setTags] = useState<string[]>(initial.tags ?? []);
+  const [category, setCategory] = useState(() =>
+    initial.title ? categoryOf({ tags: [], subtitle: null, ...initial } as Recipe) : guessCategory((initial.tags ?? []).join(' ')),
+  );
+  const [tags, setTags] = useState<string[]>((initial.tags ?? []).filter((t) => !CATEGORY_TAGS.has(t)));
+  const [related, setRelated] = useState<string[]>(initial.related ?? []);
   const [tagInput, setTagInput] = useState('');
   const [time, setTime] = useState(initial.time ?? '');
   const [difficulty, setDifficulty] = useState(initial.difficulty ?? '');
@@ -135,6 +141,7 @@ function Editor({ initial, isNew }: { initial: Partial<Recipe>; isNew: boolean }
       id: initial.id ?? newId(title),
       title: title.trim(),
       subtitle: subtitle.trim() || null,
+      category,
       tags: pendingTag && !tags.includes(pendingTag) ? [...tags, pendingTag] : tags,
       time: time.trim() || null,
       difficulty: difficulty || null,
@@ -146,6 +153,7 @@ function Editor({ initial, isNew }: { initial: Partial<Recipe>; isNew: boolean }
       steps: steps.length > 1 ? steps : stepText.split('\n').map((s) => s.trim()).filter(Boolean),
       notes: textToNotes(noteText),
       source: source.trim() || null,
+      related: related.filter((x) => others.some((o) => o.id === x)),
       favorite: initial.favorite ?? false,
       createdAt: initial.createdAt ?? Date.now(),
       updatedAt: Date.now(),
@@ -180,8 +188,17 @@ function Editor({ initial, isNew }: { initial: Partial<Recipe>; isNew: boolean }
             <input value={subtitle} onChange={(e) => setSubtitle(e.target.value)} placeholder="Kurze Beschreibung (optional)" />
           </label>
 
+          <label className="field">
+            <span>Kategorie</span>
+            <select value={category} onChange={(e) => setCategory(e.target.value)}>
+              {CATEGORIES.map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          </label>
+
           <div className="field">
-            <span>Tags</span>
+            <span>Tags <small className="muted">– z. B. die Küche: Italienisch, Asiatisch …</small></span>
             <div className="tag-input">
               {tags.map((t) => (
                 <span key={t} className="chip on">
@@ -261,6 +278,36 @@ function Editor({ initial, isNew }: { initial: Partial<Recipe>; isNew: boolean }
               </div>
               <input ref={fileRef} type="file" accept="image/*" hidden onChange={(e) => onFile(e.target.files?.[0])} />
             </div>
+          </div>
+          <div className="field">
+            <span>Dazu passt <small className="muted">– z. B. eine Soße oder Beilage</small></span>
+            {related.length > 0 && (
+              <div className="chips compact">
+                {related.map((rid) => (
+                  <span key={rid} className="chip on">
+                    {others.find((o) => o.id === rid)?.title ?? rid}
+                    <button onClick={() => setRelated(related.filter((x) => x !== rid))} aria-label="Verknüpfung entfernen">
+                      <Icon name="x" size={12} />
+                    </button>
+                  </span>
+                ))}
+              </div>
+            )}
+            <select value="" onChange={(e) => e.target.value && setRelated([...related, e.target.value])}>
+              <option value="">Rezept hinzufügen …</option>
+              {CATEGORIES.map((c) => {
+                const list = others
+                  .filter((o) => categoryOf(o) === c && !related.includes(o.id))
+                  .sort((a, b) => a.title.localeCompare(b.title, 'de'));
+                return list.length ? (
+                  <optgroup key={c} label={c}>
+                    {list.map((o) => (
+                      <option key={o.id} value={o.id}>{o.title}</option>
+                    ))}
+                  </optgroup>
+                ) : null;
+              })}
+            </select>
           </div>
           <label className="field">
             <span>Quelle</span>

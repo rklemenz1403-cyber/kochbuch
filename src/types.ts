@@ -13,6 +13,9 @@ export interface Recipe {
   id: string;
   title: string;
   subtitle: string | null;
+  /** feste Kategorie, siehe categories.ts */
+  category?: string;
+  /** freie Tags, z. B. die Küche */
   tags: string[];
   time: string | null;
   difficulty: string | null;
@@ -24,6 +27,8 @@ export interface Recipe {
   steps: string[];
   notes: Note[];
   source?: string | null;
+  /** passende Rezepte, z. B. eine Soße („Dazu passt“) */
+  related?: string[];
   favorite?: boolean;
   createdAt?: number;
   updatedAt?: number;

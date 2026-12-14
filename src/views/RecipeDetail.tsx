@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
-import { go, Icon, Stepper, useRecipeImage, useToast } from '../components';
+import { categoryOf } from '../categories';
+import { go, Icon, RecipeThumb, Stepper, useRecipeImage, useToast } from '../components';
 import { db, markSeedDeleted } from '../db';
 import { copyText } from '../export';
 import { scaleAmount } from '../ingredients';
@@ -49,6 +50,15 @@ function Detail({ r }: { r: Recipe }) {
   const img = useRecipeImage(r);
   const toast = useToast();
   const factor = servings / r.servings;
+  // „Dazu passt“ (eigene Verknüpfungen) und „Passt zu“ (Rezepte, die auf dieses verweisen)
+  const links = useLiveQuery(async () => {
+    const all = await db.recipes.toArray();
+    const ids = r.related ?? [];
+    return {
+      to: ids.map((id) => all.find((x) => x.id === id)).filter((x): x is Recipe => !!x),
+      from: all.filter((x) => x.id !== r.id && x.related?.includes(r.id) && !ids.includes(x.id)),
+    };
+  }, [r.id, (r.related ?? []).join()]);
 
   // Vor / Zurück in der Reihenfolge der Rezeptliste (mit Umlauf am Ende)
   const order = useListOrder(r.id);
@@ -141,11 +151,7 @@ function Detail({ r }: { r: Recipe }) {
       </div>
 
       <header className="detail-head">
-        <div className="tags">
-          {r.tags.map((t) => (
-            <span key={t} className="tag">{t}</span>
-          ))}
-        </div>
+        <p className="type-eyebrow">{categoryOf(r)}</p>
         <h1>{r.title}</h1>
         {r.subtitle && <p className="lede">{r.subtitle}</p>}
         <div className="facts">
@@ -157,6 +163,13 @@ function Detail({ r }: { r: Recipe }) {
           )}
           <div><small>{r.servingsUnit === 'Portionen' ? 'Portionen' : 'Ergibt'}</small><strong>{r.servings} {r.servingsUnit === 'Portionen' ? '' : r.servingsUnit}</strong></div>
         </div>
+        {r.tags.length > 0 && (
+          <div className="tags">
+            {r.tags.map((t) => (
+              <span key={t} className="tag">{t}</span>
+            ))}
+          </div>
+        )}
         <div className="row gap wrap">
           <button className="btn btn-primary" onClick={() => setPlanOpen(true)}>
             <Icon name="calendar" size={18} /> Zum Wochenplan
@@ -216,6 +229,12 @@ function Detail({ r }: { r: Recipe }) {
               <p>{n.text}</p>
             </aside>
           ))}
+          {links && links.to.length + links.from.length > 0 && (
+            <div className="related">
+              {links.to.length > 0 && <RelatedList title="Dazu passt" items={links.to} />}
+              {links.from.length > 0 && <RelatedList title="Passt zu" items={links.from} />}
+            </div>
+          )}
           {r.source && (
             <p className="muted small">
               Quelle: {/^https?:/.test(r.source) ? <a href={r.source} target="_blank" rel="noreferrer">{new URL(r.source).hostname}</a> : r.source}
@@ -226,5 +245,23 @@ function Detail({ r }: { r: Recipe }) {
 
       {planOpen && <AddToPlan recipe={r} servings={servings} onClose={() => setPlanOpen(false)} />}
     </article>
+  );
+}
+
+function RelatedList({ title, items }: { title: string; items: Recipe[] }) {
+  return (
+    <div>
+      <h3>{title}</h3>
+      <ul>
+        {items.map((x) => (
+          <li key={x.id}>
+            <a href={'#/rezept/' + encodeURIComponent(x.id)}>
+              <RecipeThumb recipe={x} className="thumb" />
+              <span>{x.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }

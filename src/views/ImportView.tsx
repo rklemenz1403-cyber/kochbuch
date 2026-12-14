@@ -1,3 +1,4 @@
+import { guessCategory } from '../categories';
 import { useState } from 'react';
 import { go, Icon } from '../components';
 import { getSetting } from '../db';
@@ -85,7 +86,8 @@ export function recipeFromHtml(html: string, url?: string): Partial<Recipe> | nu
     return {
       title: decode(textOf(r.name)),
       subtitle: decode(textOf(r.description)).slice(0, 160) || null,
-      tags: cat ? cat.split(/,\s*/).slice(0, 2) : [],
+      category: guessCategory(cat + ' ' + textOf(r.name)),
+      tags: textOf(r.recipeCuisine) ? textOf(r.recipeCuisine).split(/,\s*/).slice(0, 2) : [],
       time: isoDuration(r.totalTime) ?? isoDuration(r.cookTime),
       servings: ym ? Number(ym[1]) : 4,
       servingsUnit: ym && ym[2] && !/portion|person|serving/i.test(ym[2]) ? ym[2].trim() : 'Portionen',
@@ -124,6 +126,7 @@ export function recipeFromText(text: string): Partial<Recipe> {
     ingredients: textToRows(ingLines.join('\n')),
     steps: paragraphs.map((s) => s.replace(/^\d+[.)]\s*/, '').replace(/\n/g, ' ').trim()).filter(Boolean),
     notes: [],
+    category: guessCategory(title),
     tags: [],
   };
 }

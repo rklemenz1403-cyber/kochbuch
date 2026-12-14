@@ -2,23 +2,55 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo, useState } from 'react';
 import { Icon, RecipeThumb } from '../components';
 import { db, setSetting, useSetting } from '../db';
+import { categoryIndex, categoryOf, CATEGORIES, CATEGORY_TAGS, isQuick, QUICK_MINUTES } from '../categories';
 import { normalizeText } from '../ingredients';
 import type { Recipe } from '../types';
 
-/** Suche + Filter + Sortierung der Rezeptliste (auch für Vor/Zurück in der Detailansicht) */
-export function filterRecipes(recipes: Recipe[], query: string, tags: string[], favOnly: boolean): Recipe[] {
-  const words = normalizeText(query).split(/\s+/).filter(Boolean);
+export interface ListFilter {
+  query: string;
+  tags: string[];
+  fav: boolean;
+  quick: boolean;
+  cat: string;
+}
+
+/** Suche + Filter + Sortierung der Rezeptliste (auch für Vor/Zurück in der Detailansicht):
+ *  nach Kategorie in fester Reihenfolge, darin alphabetisch. */
+export function filterRecipes(recipes: Recipe[], f: ListFilter): Recipe[] {
+  const words = normalizeText(f.query).split(/\s+/).filter(Boolean);
   return recipes
-    .filter((r) => !favOnly || r.favorite)
-    .filter((r) => tags.every((t) => r.tags.includes(t)))
+    .filter((r) => !f.fav || r.favorite)
+    .filter((r) => !f.quick || isQuick(r))
+    .filter((r) => !f.cat || categoryOf(r) === f.cat)
+    .filter((r) => f.tags.every((t) => r.tags.includes(t)))
     .filter((r) => {
       if (!words.length) return true;
       const hay = normalizeText(
-        [r.title, r.subtitle ?? '', r.tags.join(' '), r.ingredients.map((i) => i.name).join(' ')].join(' '),
+        [r.title, r.subtitle ?? '', categoryOf(r), r.tags.join(' '), r.ingredients.map((i) => i.name).join(' ')].join(' '),
       );
       return words.every((w) => hay.includes(w));
     })
-    .sort((a, b) => a.title.localeCompare(b.title, 'de'));
+    .sort((a, b) => categoryIndex(a) - categoryIndex(b) || a.title.localeCompare(b.title, 'de'));
+}
+
+const NO_FILTER: ListFilter = { query: '', tags: [], fav: false, quick: false, cat: '' };
+
+function useListFilter(): ListFilter {
+  return {
+    query: useSetting<string>('list.query', ''),
+    tags: useSetting<string[]>('list.tags', []),
+    fav: useSetting<boolean>('list.fav', false),
+    quick: useSetting<boolean>('list.quick', false),
+    cat: useSetting<string>('list.cat', ''),
+  };
+}
+
+function resetFilter() {
+  setSetting('list.tags', []);
+  setSetting('list.fav', false);
+  setSetting('list.quick', false);
+  setSetting('list.query', '');
+  setSetting('list.cat', '');
 }
 
 /**
@@ -27,34 +59,49 @@ export function filterRecipes(recipes: Recipe[], query: string, tags: string[], 
  */
 export function useListOrder(currentId: string): Recipe[] {
   const recipes = useLiveQuery(() => db.recipes.toArray(), []) ?? [];
-  const query = useSetting<string>('list.query', '');
-  const tags = useSetting<string[]>('list.tags', []);
-  const fav = useSetting<boolean>('list.fav', false);
+  const f = useListFilter();
+  const key = JSON.stringify(f);
   return useMemo(() => {
-    const filtered = filterRecipes(recipes, query, tags, fav);
-    return filtered.some((r) => r.id === currentId) ? filtered : filterRecipes(recipes, '', [], false);
-  }, [recipes, query, tags, fav, currentId]);
+    const filtered = filterRecipes(recipes, f);
+    return filtered.some((r) => r.id === currentId) ? filtered : filterRecipes(recipes, NO_FILTER);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [recipes, key, currentId]);
 }
 
 export default function RecipeList() {
   const recipes = useLiveQuery(() => db.recipes.toArray(), []) ?? [];
-  const query = useSetting<string>('list.query', '');
-  const activeTags = useSetting<string[]>('list.tags', []);
-  const favOnly = useSetting<boolean>('list.fav', false);
+  const f = useListFilter();
+  const key = JSON.stringify(f);
   const [menu, setMenu] = useState(false);
 
+  // Tag-Filter: freie Tags (z. B. Küche), ohne die alten Kategorie-Tags
   const tags = useMemo(() => {
     const count = new Map<string, number>();
-    for (const r of recipes) for (const t of r.tags) count.set(t, (count.get(t) ?? 0) + 1);
+    for (const r of recipes) for (const t of r.tags) if (!CATEGORY_TAGS.has(t)) count.set(t, (count.get(t) ?? 0) + 1);
     return [...count].sort((a, b) => a[0].localeCompare(b[0], 'de'));
   }, [recipes]);
 
-  const filtered = useMemo(() => filterRecipes(recipes, query, activeTags, favOnly), [recipes, query, activeTags, favOnly]);
+  const catCount = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const r of recipes) m.set(categoryOf(r), (m.get(categoryOf(r)) ?? 0) + 1);
+    return m;
+  }, [recipes]);
 
-  const toggleTag = (t: string) =>
-    setSetting('list.tags', activeTags.includes(t) ? activeTags.filter((x) => x !== t) : [...activeTags, t]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const filtered = useMemo(() => filterRecipes(recipes, f), [recipes, key]);
+  const sections = useMemo(() => {
+    const out: { cat: string; items: Recipe[] }[] = [];
+    for (const r of filtered) {
+      const c = categoryOf(r);
+      if (out[out.length - 1]?.cat !== c) out.push({ cat: c, items: [] });
+      out[out.length - 1].items.push(r);
+    }
+    return out;
+  }, [filtered]);
 
-  const filtering = activeTags.length > 0 || favOnly || query;
+  const toggleTag = (t: string) => setSetting('list.tags', f.tags.includes(t) ? f.tags.filter((x) => x !== t) : [...f.tags, t]);
+  const filtering = f.tags.length > 0 || f.fav || f.quick || f.query || f.cat;
+  const quickCount = recipes.filter(isQuick).length;
 
   return (
     <div className="page">
@@ -86,35 +133,43 @@ export default function RecipeList() {
         <Icon name="search" size={18} />
         <input
           type="search"
-          placeholder="Suche nach Gericht, Zutat oder Tag …"
-          value={query}
+          placeholder="Suche nach Gericht, Zutat oder Küche …"
+          value={f.query}
           onChange={(e) => setSetting('list.query', e.target.value)}
         />
-        {query && (
+        {f.query && (
           <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => setSetting('list.query', '')} aria-label="Suche leeren">
             <Icon name="x" size={16} />
           </button>
         )}
       </div>
 
-      <div className="chips">
-        <button className={'chip' + (favOnly ? ' on' : '')} onClick={() => setSetting('list.fav', !favOnly)}>
-          <Icon name="heart" size={14} filled={favOnly} /> Favoriten
+      <nav className="cat-tabs" aria-label="Kategorien">
+        <button aria-current={!f.cat ? 'true' : undefined} onClick={() => setSetting('list.cat', '')}>
+          Alle
         </button>
+        {CATEGORIES.filter((c) => catCount.get(c)).map((c) => (
+          <button key={c} aria-current={f.cat === c ? 'true' : undefined} onClick={() => setSetting('list.cat', f.cat === c ? '' : c)}>
+            {c} <span className="chip-n">{catCount.get(c)}</span>
+          </button>
+        ))}
+      </nav>
+
+      <div className="chips">
+        <button className={'chip' + (f.fav ? ' on' : '')} aria-pressed={f.fav} onClick={() => setSetting('list.fav', !f.fav)}>
+          <Icon name="heart" size={14} /> Favoriten
+        </button>
+        <button className={'chip' + (f.quick ? ' on' : '')} aria-pressed={f.quick} onClick={() => setSetting('list.quick', !f.quick)}>
+          <Icon name="clock" size={14} /> Bis {QUICK_MINUTES} Min. <span className="chip-n">{quickCount}</span>
+        </button>
+        <span className="chips-sep" aria-hidden="true" />
         {tags.map(([t, n]) => (
-          <button key={t} className={'chip' + (activeTags.includes(t) ? ' on' : '')} onClick={() => toggleTag(t)}>
+          <button key={t} className={'chip' + (f.tags.includes(t) ? ' on' : '')} aria-pressed={f.tags.includes(t)} onClick={() => toggleTag(t)}>
             {t} <span className="chip-n">{n}</span>
           </button>
         ))}
         {filtering && (
-          <button
-            className="chip ghost"
-            onClick={() => {
-              setSetting('list.tags', []);
-              setSetting('list.fav', false);
-              setSetting('list.query', '');
-            }}
-          >
+          <button className="chip ghost" onClick={resetFilter}>
             Filter zurücksetzen
           </button>
         )}
@@ -125,11 +180,18 @@ export default function RecipeList() {
           <p>Keine Rezepte gefunden.</p>
         </div>
       ) : (
-        <div className="grid">
-          {filtered.map((r) => (
-            <Card key={r.id} r={r} />
-          ))}
-        </div>
+        sections.map((sec) => (
+          <section key={sec.cat} className="list-section" aria-labelledby={'sec-' + sec.cat}>
+            <h2 id={'sec-' + sec.cat}>
+              {sec.cat} <span className="sec-n">{sec.items.length}</span>
+            </h2>
+            <div className="grid">
+              {sec.items.map((r) => (
+                <Card key={r.id} r={r} />
+              ))}
+            </div>
+          </section>
+        ))
       )}
     </div>
   );

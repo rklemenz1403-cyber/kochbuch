@@ -272,9 +272,9 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 0.18em; tex
 .steps h2, .ingredients h2 { margin-bottom: var(--space-6); }
 .ingredients h2 { margin-bottom: 0; }
 .steps ol { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-8); }
-.steps li { display: grid; grid-template-columns: 40px 1fr; gap: var(--space-3); }
+.steps ol > li { display: grid; grid-template-columns: 40px 1fr; gap: var(--space-3); }
 .step-n { font-size: var(--type-h3-size); line-height: 1.4; font-weight: var(--font-weight-semibold); color: var(--color-text-disabled); font-variant-numeric: tabular-nums; }
-.steps li p { line-height: var(--type-body-line-height); color: var(--color-text-body); }
+.steps ol > li p { line-height: var(--type-body-line-height); color: var(--color-text-body); }
 .note { margin-top: var(--space-12); padding-left: var(--space-6); border-left: 2px solid var(--text); }
 .note strong { font-size: var(--type-label-size); }
 .note p { margin-top: var(--space-2); color: var(--color-text-body); }
@@ -419,3 +419,50 @@ li.done .line-name, li.done .line-amt { color: var(--done); text-decoration: lin
 .order-list { list-style: none; padding: 0; margin: 0 0 var(--space-6); }
 .order-list li { display: flex; align-items: center; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--line-strong); }
 .order-list li:last-child { border-bottom: none; }
+
+/* ---------- Kategorien und Abschnitte der Rezeptliste ---------- */
+
+/* Kategorien wie die schlichte Navigation: grau, aktiv schwarz und halbfett mit Mondpunkt */
+.cat-tabs {
+  display: flex; flex-wrap: wrap; gap: 0 var(--space-1); margin: var(--space-8) 0 0 calc(-1 * var(--space-3));
+}
+.cat-tabs button {
+  position: relative; display: inline-flex; align-items: baseline; gap: var(--space-1);
+  padding: var(--space-2) var(--space-3) var(--space-4); border: 0; background: none; cursor: pointer;
+  font-size: var(--type-body-size); color: var(--muted); white-space: nowrap; transition: color 160ms ease;
+}
+.cat-tabs button:hover { color: var(--text); }
+.cat-tabs button[aria-current] { color: var(--text); font-weight: var(--font-weight-semibold); }
+.cat-tabs button[aria-current]::after {
+  content: ""; position: absolute; left: 50%; bottom: 4px; width: 6px; height: 7px; margin-left: -3px;
+  background: currentColor;
+  -webkit-mask: url("./styleguide/assets/formen/punkt.png") center / contain no-repeat;
+  mask: url("./styleguide/assets/formen/punkt.png") center / contain no-repeat;
+}
+.cat-tabs .chip-n { font-weight: var(--font-weight-regular); }
+.cat-tabs + .chips { margin-top: var(--space-4); }
+.chips-sep { width: 1px; align-self: stretch; margin: var(--space-1) var(--space-2); background: var(--line-strong); }
+@media (max-width: 760px) {
+  .cat-tabs {
+    flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+    margin-inline: calc(-1 * var(--page-margin)); padding-inline: calc(var(--page-margin) - var(--space-3));
+  }
+  .cat-tabs::-webkit-scrollbar { display: none; }
+}
+
+.list-section + .list-section { margin-top: var(--space-24); }
+.list-section > h2 { margin-bottom: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--line); }
+.sec-n { font-size: var(--type-body-size); font-weight: var(--font-weight-regular); color: var(--muted); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) { .list-section + .list-section { margin-top: var(--space-16); } }
+
+/* ---------- Dazu passt / Passt zu ---------- */
+
+.related { display: grid; gap: var(--space-8); margin-top: var(--space-12); }
+.related h3 { font-size: var(--type-label-size); color: var(--muted); margin-bottom: var(--space-3); }
+.related ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.related a {
+  display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2) var(--space-4) var(--space-2) var(--space-2);
+  border-radius: var(--radius-md); background: var(--surface-2); color: var(--text); font-weight: var(--font-weight-semibold);
+}
+.related a:hover { text-decoration: none; background: var(--color-background-hover); }
+.detail-head .type-eyebrow { margin-bottom: calc(-1 * var(--space-2)); }

@@ -32,7 +32,7 @@ export const db = new KochbuchDB();
  * Dann werden auf allen Geräten die mitgelieferten Rezepte aktualisiert –
  * außer solche, die selbst bearbeitet oder gelöscht wurden.
  */
-const SEED_VERSION = 2;
+const SEED_VERSION = 3;
 /** Mitgelieferte Rezepte, die aus dem Kochbuch entfernt wurden */
 const REMOVED_SEEDS = ['klassische-sandwiches'];
 const SEED_IDS = new Set((seed as Recipe[]).map((r) => r.id));

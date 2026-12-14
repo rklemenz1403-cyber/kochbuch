@@ -4,7 +4,7 @@
   "title": "Guacamole",
   "subtitle": "Cremig, frisch und mit einem Hauch Limette.",
   "tags": [
-   "Vorspeisen und Snacks"
+   "Mexikanisch"
   ],
   "time": "15 Min.",
   "difficulty": "Einfach",
@@ -65,14 +65,15 @@
     "label": "Tipp",
     "text": "Nicht pürieren, eine stückige Guacamole schmeckt frischer."
    }
-  ]
+  ],
+  "category": "Beilagen und Soßen"
  },
  {
   "id": "bruschetta-mit-tomaten-und-basilikum",
   "title": "Bruschetta mit Tomaten und Basilikum",
   "subtitle": "Geröstetes Brot, reife Tomaten, viel Basilikum.",
   "tags": [
-   "Vorspeisen und Snacks"
+   "Italienisch"
   ],
   "time": "25 Min.",
   "difficulty": "Einfach",
@@ -123,14 +124,15 @@
    "Tomaten, Basilikum und das restliche Öl mischen, mit Salz und Pfeffer würzen.",
    "Das warme Brot mit der halbierten Knoblauchzehe einreiben, die Tomatenmischung darauf verteilen und sofort servieren."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Snacks und Vorspeisen"
  },
  {
   "id": "gyoza-mit-schweinefleisch-und-chinakohl",
   "title": "Gyoza mit Schweinefleisch und Chinakohl",
   "subtitle": "Knusprig gebraten, saftig gefüllt, mit würzigem Dip.",
   "tags": [
-   "Vorspeisen und Snacks"
+   "Asiatisch"
   ],
   "time": "1 Std.",
   "difficulty": "Mittel",
@@ -239,14 +241,15 @@
    "Wasser angießen, sofort den Deckel auflegen und 5 Minuten dämpfen. Ohne Deckel verdampfen lassen, bis der Boden knusprig ist.",
    "Dip aus Sojasauce, Reisessig, Sesamöl und Frühlingszwiebel anrühren und dazu reichen."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Snacks und Vorspeisen"
  },
  {
   "id": "griechische-gefuellte-weinblaetter-dolmadakia",
   "title": "Griechische gefüllte Weinblätter (Dolmadakia)",
   "subtitle": "Zarte Röllchen mit Reis und frischen Kräutern.",
   "tags": [
-   "Vorspeisen und Snacks"
+   "Griechisch"
   ],
   "time": "1 Std. 30 Min.",
   "difficulty": "Einfach",
@@ -324,14 +327,15 @@
    "Mit Brühe oder Wasser knapp bedecken, einen kleinen Teller zum Beschweren auflegen und bei schwacher Hitze 20 Minuten ziehen lassen.",
    "Warm oder kalt servieren, dazu passt Joghurt mit Minze."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Snacks und Vorspeisen"
  },
  {
   "id": "elsaesser-flammkuchen",
   "title": "Elsässer Flammkuchen",
   "subtitle": "Hauchdünn, knusprig und herzhaft belegt.",
   "tags": [
-   "Vorspeisen und Snacks"
+   "Französisch"
   ],
   "time": "1 Std. 15 Min. inkl. Gehzeit",
   "difficulty": "Mittel",
@@ -424,15 +428,14 @@
     "label": "Tipp",
     "text": "Je dünner der Teig, desto knuspriger der Flammkuchen. Ohne Speck mit Räuchertofu zubereiten."
    }
-  ]
+  ],
+  "category": "Snacks und Vorspeisen"
  },
  {
   "id": "falafel",
   "title": "Falafel",
   "subtitle": "Außen knusprig, innen grün und würzig.",
-  "tags": [
-   "Vorspeisen und Snacks"
-  ],
+  "tags": [],
   "time": "40 Min. plus Einweichen über Nacht",
   "difficulty": "Mittel",
   "servings": 4.0,
@@ -528,14 +531,15 @@
     "label": "Tipp",
     "text": "Aus dem Ofen gelingen sie auch: bei 200 °C Ober-/Unterhitze 20 bis 25 Minuten auf Backpapier, dann sind sie etwas weniger knusprig. Die rohe Masse nicht probieren."
    }
-  ]
+  ],
+  "category": "Snacks und Vorspeisen"
  },
  {
   "id": "pizzabroetchen",
   "title": "Pizzabrötchen",
   "subtitle": "Luftige Brötchen mit Kräuterbutter und Käse.",
   "tags": [
-   "Vorspeisen und Snacks"
+   "Deutsch"
   ],
   "time": "30 Min. plus 30 Min. Gehzeit",
   "difficulty": "Einfach",
@@ -602,15 +606,14 @@
     "label": "Variante",
     "text": "Für gefüllte Brötchen den Teig ohne Beigaben kneten, in Stücke teilen, flach drücken, je 1 bis 2 EL Füllung einschlagen und die Naht nach unten legen. Mit Ei bestreichen und bei 200 °C 20 bis 25 Minuten backen. Dazu passt Kräuterbutter oder ein frischer Salat."
    }
-  ]
+  ],
+  "category": "Snacks und Vorspeisen"
  },
  {
   "id": "kuerbissuppe-mit-ingwer",
   "title": "Kürbissuppe mit Ingwer",
   "subtitle": "Cremig, mit feiner Schärfe vom Ingwer.",
-  "tags": [
-   "Suppen"
-  ],
+  "tags": [],
   "time": "35 Min.",
   "difficulty": "Einfach",
   "servings": 4.0,
@@ -686,14 +689,15 @@
     "label": "Variante",
     "text": "Ein Drittel der Brühe durch Kokosmilch ersetzen, dann wird die Suppe vegan."
    }
-  ]
+  ],
+  "category": "Suppen und Eintöpfe"
  },
  {
   "id": "franzoesische-zwiebelsuppe",
   "title": "Französische Zwiebelsuppe",
   "subtitle": "Goldbraune Zwiebeln unter einer Haube aus Käse.",
   "tags": [
-   "Suppen"
+   "Französisch"
   ],
   "time": "1 Std. 10 Min.",
   "difficulty": "Einfach",
@@ -766,14 +770,15 @@
    "Ofen auf 220 °C vorheizen. Suppe in ofenfeste Schalen füllen, Baguette darauflegen und mit dem Käse bestreuen.",
    "Etwa 8 Minuten überbacken, bis der Käse goldbraun ist. Vorsichtig herausnehmen und sofort servieren."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Suppen und Eintöpfe"
  },
  {
   "id": "pho-bo-mit-rindfleisch",
   "title": "Pho bo mit Rindfleisch",
   "subtitle": "Aromatische Rinderbrühe mit Reisnudeln und frischen Kräutern.",
   "tags": [
-   "Suppen"
+   "Asiatisch"
   ],
   "time": "35 Min.",
   "difficulty": "Einfach",
@@ -876,14 +881,15 @@
     "label": "Tipp",
     "text": "Halb angefrorenes Fleisch lässt sich viel dünner schneiden."
    }
-  ]
+  ],
+  "category": "Suppen und Eintöpfe"
  },
  {
   "id": "pho-ga-mit-huehnchen",
   "title": "Pho ga mit Hühnchen",
   "subtitle": "Zarte Brühe mit Hühnchen, Limette und Minze.",
   "tags": [
-   "Suppen"
+   "Asiatisch"
   ],
   "time": "35 Min.",
   "difficulty": "Einfach",
@@ -981,14 +987,15 @@
     "label": "Tipp",
     "text": "Aus einem gekauften Brathähnchen lässt sich das Fleisch in zwei Minuten abzupfen, dann entfällt das Garen der Filets."
    }
-  ]
+  ],
+  "category": "Suppen und Eintöpfe"
  },
  {
   "id": "miso-ramen-mit-hackfleisch",
   "title": "Miso-Ramen mit Hackfleisch",
   "subtitle": "Würzige Misobrühe mit Hackfleisch, Ei und Pak Choi.",
   "tags": [
-   "Suppen"
+   "Asiatisch"
   ],
   "time": "30 Min.",
   "difficulty": "Einfach",
@@ -1076,14 +1083,15 @@
    "Nudeln nach Packungsangabe getrennt garen, abgießen und auf Schalen verteilen.",
    "Mit der Suppe aufgießen und mit Eiern, Frühlingszwiebelringen, Sesam und nach Wunsch Chilisauce servieren."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Suppen und Eintöpfe"
  },
  {
   "id": "japanische-nudelsuppe-mit-huhn",
   "title": "Japanische Nudelsuppe mit Huhn",
   "subtitle": "Klare Sojabrühe mit zartem Huhn und Gemüse.",
   "tags": [
-   "Suppen"
+   "Asiatisch"
   ],
   "time": "30 Min.",
   "difficulty": "Einfach",
@@ -1170,14 +1178,15 @@
     "label": "Tipp",
     "text": "Die Nudeln getrennt zu kochen hält die Brühe klar."
    }
-  ]
+  ],
+  "category": "Suppen und Eintöpfe"
  },
  {
   "id": "bauern-eintopf",
   "title": "Bauerntopf",
   "subtitle": "Deftiger Eintopf mit Hackfleisch, Kartoffeln, Möhren und Paprika in Tomatensoße.",
   "tags": [
-   "Suppen"
+   "Deutsch"
   ],
   "time": "1 Std.",
   "difficulty": "Mittel",
@@ -1254,14 +1263,15 @@
     "text": "Am nächsten Tag schmeckt der Eintopf noch besser. Im Kühlschrank hält er sich bis zu drei Tage. Zucchini, Sellerie oder Lauch passen ebenfalls hinein."
    }
   ],
-  "source": "https://www.chefkoch.de/rezepte/1385291243604216/Bauerntopf.html"
+  "source": "https://www.chefkoch.de/rezepte/1385291243604216/Bauerntopf.html",
+  "category": "Suppen und Eintöpfe"
  },
  {
   "id": "gulaschsuppe",
   "title": "Gulaschsuppe",
   "subtitle": "Kräftig gewürzt, mit zartem Rindfleisch und viel Paprika.",
   "tags": [
-   "Suppen"
+   "Deutsch"
   ],
   "time": "1 Std. 30 Min.",
   "difficulty": "Einfach",
@@ -1368,14 +1378,15 @@
     "label": "Tipp",
     "text": "Nicht auf höchster Stufe kochen, sonst wird das Fleisch zäh. Zum Einfrieren die Kartoffeln weglassen und nach dem Auftauen frisch kochen. Im Kühlschrank hält sich die Suppe bis zu einer Woche. Dazu passt frisches Brot."
    }
-  ]
+  ],
+  "category": "Suppen und Eintöpfe"
  },
  {
   "id": "griechischer-salat",
   "title": "Griechischer Salat",
   "subtitle": "Knackiges Gemüse, Oliven und Feta.",
   "tags": [
-   "Salate"
+   "Griechisch"
   ],
   "time": "15 Min.",
   "difficulty": "Einfach",
@@ -1451,14 +1462,15 @@
     "label": "Tipp",
     "text": "Dazu passt kross gebackenes Brot, um die Sauce aufzutunken."
    }
-  ]
+  ],
+  "category": "Salate"
  },
  {
   "id": "tomaten-mozzarella-salat",
   "title": "Tomaten-Mozzarella-Salat",
   "subtitle": "Wenige Zutaten, viel Aroma.",
   "tags": [
-   "Salate"
+   "Italienisch"
   ],
   "time": "15 Min.",
   "difficulty": "Einfach",
@@ -1513,14 +1525,15 @@
     "label": "Tipp",
     "text": "Aromatische Tomaten sind entscheidend. Das Dressing erst kurz vor dem Servieren zugeben."
    }
-  ]
+  ],
+  "category": "Salate"
  },
  {
   "id": "nudelsalat",
   "title": "Nudelsalat",
   "subtitle": "Der Klassiker fürs Buffet, am besten gut durchgezogen.",
   "tags": [
-   "Salate"
+   "Deutsch"
   ],
   "time": "30 Min. plus 1 Std. Ziehzeit",
   "difficulty": "Einfach",
@@ -1617,14 +1630,15 @@
     "label": "Haltbarkeit",
     "text": "Mit gekaufter Mayonnaise bis zu 3 Tage im Kühlschrank."
    }
-  ]
+  ],
+  "category": "Salate"
  },
  {
   "id": "kartoffelsalat-mit-bruehe",
   "title": "Kartoffelsalat mit Brühe",
   "subtitle": "Lauwarm, saftig und herrlich würzig mariniert.",
   "tags": [
-   "Salate"
+   "Deutsch"
   ],
   "time": "40 Min. plus 1 Std. Ziehzeit",
   "difficulty": "Einfach",
@@ -1696,14 +1710,15 @@
     "label": "Tipp",
     "text": "Der Salat soll glänzen und saftig sein, nicht trocken und nicht matschig. Zieht er nach und wird fester, helfen ein Schuss heiße Brühe und etwas Essig. Klassisch lauwarm mit Würstchen oder Fleischkäse."
    }
-  ]
+  ],
+  "category": "Salate"
  },
  {
   "id": "spaghetti-bolognese",
   "title": "Spaghetti Bolognese",
   "subtitle": "Langsam geschmort, kräftig und tomatig.",
   "tags": [
-   "Pasta und Nudeln"
+   "Italienisch"
   ],
   "time": "2 Std. 15 Min.",
   "difficulty": "Einfach",
@@ -1800,14 +1815,15 @@
     "label": "Tipp",
     "text": "In Italien gehört das Ragù eigentlich zu Tagliatelle, weil die Sauce an breiteren Nudeln besser haftet."
    }
-  ]
+  ],
+  "category": "Hauptgerichte"
  },
  {
   "id": "spaghetti-mit-speck-und-erbsen",
   "title": "Spaghetti mit Speck und Erbsen",
   "subtitle": "Cremig, schnell gemacht und immer beliebt.",
   "tags": [
-   "Pasta und Nudeln"
+   "Italienisch"
   ],
   "time": "25 Min.",
   "difficulty": "Einfach",
@@ -1868,14 +1884,15 @@
    "Sahne einrühren und kurz einkochen.",
    "Nudeln und Erbsen abgießen, in die Sauce geben, Parmesan unterheben und mit Salz und Pfeffer abschmecken."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "spaghetti-carbonara",
   "title": "Spaghetti Carbonara",
   "subtitle": "Ei, Käse und Speck, ganz ohne Sahne.",
   "tags": [
-   "Pasta und Nudeln"
+   "Italienisch"
   ],
   "time": "20 Min.",
   "difficulty": "Einfach",
@@ -1937,14 +1954,15 @@
     "label": "Hinweis",
     "text": "Das Original kommt ohne Sahne aus. Die Pfanne darf nicht mehr heiß sein, sonst stockt das Ei."
    }
-  ]
+  ],
+  "category": "Hauptgerichte"
  },
  {
   "id": "rigatoni-al-forno",
   "title": "Rigatoni al forno",
   "subtitle": "Aus dem Ofen, mit viel geschmolzenem Käse.",
   "tags": [
-   "Pasta und Nudeln"
+   "Italienisch"
   ],
   "time": "45 Min.",
   "difficulty": "Einfach",
@@ -2026,14 +2044,15 @@
    "Nudeln unter die Sauce mischen, in eine Auflaufform füllen und mit Mozzarella und Parmesan bedecken.",
    "15 bis 20 Minuten backen, bis der Käse goldbraun ist."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "lasagne",
   "title": "Lasagne",
   "subtitle": "Geschichtet, überbacken und am zweiten Tag noch besser.",
   "tags": [
-   "Pasta und Nudeln"
+   "Italienisch"
   ],
   "time": "2 Std. 15 Min.",
   "difficulty": "Mittel",
@@ -2167,14 +2186,15 @@
     "label": "Tipp",
     "text": "Lasagne lässt sich gut am Vortag vorbereiten und kalt gestellt backen."
    }
-  ]
+  ],
+  "category": "Hauptgerichte"
  },
  {
   "id": "kaesespaetzle-mit-rahmsosse",
   "title": "Käsespätzle mit Rahmsoße",
   "subtitle": "Handgemachte Spätzle mit Käse und Röstzwiebeln.",
   "tags": [
-   "Pasta und Nudeln"
+   "Deutsch"
   ],
   "time": "1 Std.",
   "difficulty": "Mittel",
@@ -2241,14 +2261,15 @@
    "Spätzle und Käse schichtweise in eine gefettete Form geben, die Rahmsoße darübergießen.",
    "Im Ofen bei 180 °C 10 bis 15 Minuten überbacken. Mit den restlichen Röstzwiebeln und Schnittlauch servieren."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "vietnamesische-gebratene-nudeln-mit-huehnchen",
   "title": "Vietnamesische gebratene Nudeln mit Hühnchen",
   "subtitle": "Schnell aus dem Wok, mit Hühnchen und Gemüse.",
   "tags": [
-   "Pasta und Nudeln"
+   "Asiatisch"
   ],
   "time": "35 Min.",
   "difficulty": "Einfach",
@@ -2335,14 +2356,15 @@
    "Möhren zugeben, dann die Eier hineinschlagen und kurz stocken lassen.",
    "Nudeln, Sprossen und die Sauce zugeben und unter Rühren 2 bis 3 Minuten braten. Mit Frühlingszwiebeln, Koriander, Chili und Limette servieren."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "gulasch",
   "title": "Gulasch",
   "subtitle": "Zart geschmort, mit viel Zwiebel und Paprika.",
   "tags": [
-   "Hauptgerichte"
+   "Deutsch"
   ],
   "time": "2 Std. 30 Min.",
   "difficulty": "Einfach",
@@ -2439,14 +2461,15 @@
     "label": "Tipp",
     "text": "Dazu passen Spätzle, Salzkartoffeln oder Bandnudeln."
    }
-  ]
+  ],
+  "category": "Hauptgerichte"
  },
  {
   "id": "schwarzwaelder-schweinelendchen-in-rahmsosse-mit-spaetzle",
   "title": "Schwarzwälder Schweinelendchen in Rahmsoße mit Spätzle",
   "subtitle": "Zartes Filet in Rahmsoße mit Schinken und Pilzen.",
   "tags": [
-   "Hauptgerichte"
+   "Deutsch"
   ],
   "time": "40 Min.",
   "difficulty": "Einfach",
@@ -2533,14 +2556,15 @@
    "Fleisch kurz in der Sauce ziehen lassen.",
    "Spätzle nach Packungsangabe garen und in Butter schwenken. Mit Sauce und Petersilie anrichten."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "chili-con-carne",
   "title": "Chili con Carne",
   "subtitle": "Kräftig gewürzt, mit Bohnen und Mais.",
   "tags": [
-   "Hauptgerichte"
+   "Mexikanisch"
   ],
   "time": "50 Min.",
   "difficulty": "Einfach",
@@ -2642,14 +2666,15 @@
    "Bohnen und Mais abspülen, zugeben und weitere 10 Minuten garen. Abschmecken.",
    "Mit einem Klecks saurer Sahne und Petersilie servieren. Dazu Reis, Brot oder Tortilla-Chips."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "gefuellte-paprika-nach-mexikanischer-art",
   "title": "Gefüllte Paprika nach mexikanischer Art",
   "subtitle": "Mit Hack, Reis und Bohnen, unter Käse gebacken.",
   "tags": [
-   "Hauptgerichte"
+   "Mexikanisch"
   ],
   "time": "1 Std. 15 Min.",
   "difficulty": "Mittel",
@@ -2746,14 +2771,15 @@
    "Tomaten und Brühe in eine Form geben, Paprika hineinsetzen und mit Käse bestreuen.",
    "Etwa 40 bis 45 Minuten backen, bis die Paprika weich und der Käse goldbraun ist. Mit Koriander servieren."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "kartoffelgratin",
   "title": "Kartoffelgratin",
   "subtitle": "Cremig, goldbraun und die ideale Beilage.",
   "tags": [
-   "Hauptgerichte"
+   "Französisch"
   ],
   "time": "1 Std. 15 Min.",
   "difficulty": "Einfach",
@@ -2814,14 +2840,15 @@
    "Sahne, Milch, Salz, Pfeffer und Muskat verrühren. Kartoffelscheiben dachziegelartig in die Form schichten und die Sahne darübergießen, bis alle Scheiben bedeckt sind.",
    "Käse darüberstreuen und etwa 45 Minuten backen, bis die Oberfläche goldbraun ist. Vor dem Servieren kurz ruhen lassen."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Beilagen und Soßen"
  },
  {
   "id": "pilzrisotto",
   "title": "Pilzrisotto",
   "subtitle": "Cremiger Reis mit kräftigen Pilzen.",
   "tags": [
-   "Hauptgerichte"
+   "Italienisch"
   ],
   "time": "40 Min.",
   "difficulty": "Mittel",
@@ -2902,14 +2929,15 @@
     "label": "Hinweis",
     "text": "Parmesan ist streng genommen nicht vegetarisch, weil er mit tierischem Lab hergestellt wird."
    }
-  ]
+  ],
+  "category": "Hauptgerichte"
  },
  {
   "id": "ueberbackenes-gyros-in-metaxasosse",
   "title": "Überbackenes Gyros in Metaxasoße",
   "subtitle": "Unter Käse überbacken, in würziger Sahnesoße.",
   "tags": [
-   "Hauptgerichte"
+   "Griechisch"
   ],
   "time": "1 Std.",
   "difficulty": "Einfach",
@@ -2991,14 +3019,15 @@
    "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Gyros und Sauce in eine Auflaufform geben und mit Käse bedecken.",
    "Etwa 20 Minuten überbacken. Dazu Pommes, Reis oder Ofenkartoffeln."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "omas-omelett-mit-apfelmus-oder-pilzrahmsosse",
   "title": "Omas Omelett mit Apfelmus oder Pilzrahmsoße",
   "subtitle": "Hauchdünn gebacken, so wie es früher auf den Tisch kam.",
   "tags": [
-   "Hauptgerichte"
+   "Deutsch"
   ],
   "time": "50 Min.",
   "difficulty": "Einfach",
@@ -3136,6 +3165,10 @@
     "label": "Hinweis",
     "text": "Die Teigmengen folgen einem Grundrezept für dünne Eierkuchen. Speck und Zwiebel werden nach dem Prinzip des Bäuerinnen-Omeletts zuerst angebraten, dann kommt der Teig darüber. Das Apfelmus hält sich abgedeckt im Kühlschrank etwa 3 Tage."
    }
+  ],
+  "category": "Frühstück",
+  "related": [
+   "rahmsosse"
   ]
  },
  {
@@ -3143,7 +3176,7 @@
   "title": "Burrito",
   "subtitle": "Gut gefüllt, fest gerollt, mit der Hand gegessen.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Mexikanisch"
   ],
   "time": "40 Min.",
   "difficulty": "Einfach",
@@ -3239,14 +3272,15 @@
    "Tortillas in der Pfanne kurz erwärmen und mit Käse, Salat, Fleischfüllung, Reis und Sour Cream belegen.",
    "Seiten einschlagen und von unten fest aufrollen. Wer mag, röstet den Burrito in der Pfanne von allen Seiten kurz an."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "tacos",
   "title": "Tacos",
   "subtitle": "Knusprig gefüllt, mit frischer Salsa.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Mexikanisch"
   ],
   "time": "30 Min.",
   "difficulty": "Einfach",
@@ -3327,14 +3361,15 @@
    "Taco-Schalen kurz im Ofen aufbacken oder Tortillas in der Pfanne erwärmen.",
    "Mit Salat, Hackfleisch, Salsa, Avocado, Käse und Crème fraîche füllen und sofort essen."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "fajitas",
   "title": "Fajitas",
   "subtitle": "Heiß gebraten, bunt und zum Selberfüllen.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Mexikanisch"
   ],
   "time": "40 Min.",
   "difficulty": "Einfach",
@@ -3430,14 +3465,18 @@
    "Hähnchen in der Pfanne 5 bis 7 Minuten kräftig braten, Gemüse zurückgeben.",
    "Tortillas kurz erwärmen. Hähnchen und Gemüse mit Guacamole, saurer Sahne und Koriander anrichten, jeder füllt selbst."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte",
+  "related": [
+   "guacamole"
+  ]
  },
  {
   "id": "quesadillas",
   "title": "Quesadillas",
   "subtitle": "Außen knusprig, innen geschmolzener Käse.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Mexikanisch"
   ],
   "time": "30 Min.",
   "difficulty": "Einfach",
@@ -3508,14 +3547,18 @@
    "Bei mittlerer Hitze 2 bis 3 Minuten braten, wenden und weitere 2 bis 3 Minuten braten, bis der Käse geschmolzen ist.",
    "Schräg in Stücke schneiden und mit einem Dip servieren."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte",
+  "related": [
+   "guacamole"
+  ]
  },
  {
   "id": "gyros-pita",
   "title": "Gyros Pita",
   "subtitle": "Kross gebratenes Fleisch, Tzatziki und frisches Gemüse.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Griechisch"
   ],
   "time": "45 Min.",
   "difficulty": "Einfach",
@@ -3587,14 +3630,15 @@
    "Fleisch in einer heißen Pfanne unter Wenden kross braten.",
    "Pitabrote aufbacken, aufschneiden und mit Salat, Tomaten, Zwiebel, Gyros und Tzatziki füllen."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Hauptgerichte"
  },
  {
   "id": "pulled-pork-burger",
   "title": "Pulled-Pork-Burger",
   "subtitle": "Stundenlang gegart, zart und rauchig-süß.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Amerikanisch"
   ],
   "time": "7 Std. 30 Min.",
   "difficulty": "Mittel",
@@ -3692,14 +3736,15 @@
     "label": "Tipp",
     "text": "Das Fleisch lässt sich am Vortag garen und im Fond wieder erwärmen."
    }
-  ]
+  ],
+  "category": "Hauptgerichte"
  },
  {
   "id": "club-sandwich",
   "title": "Club Sandwich",
   "subtitle": "Das New Yorker Original: dreistöckig mit Hähnchen, Speck, Ei und Salat.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Amerikanisch"
   ],
   "time": "25 Min.",
   "difficulty": "Einfach",
@@ -3793,14 +3838,15 @@
     "text": "Schneller geht es mit geräucherter Putenbrust statt Hähnchen und fertig gekochten Eiern."
    }
   ],
-  "source": "https://www.einfachkochen.de/rezepte/new-york-club-sandwich-originalrezept"
+  "source": "https://www.einfachkochen.de/rezepte/new-york-club-sandwich-originalrezept",
+  "category": "Hauptgerichte"
  },
  {
   "id": "flammkuchen-toast",
   "title": "Flammkuchen-Toast",
   "subtitle": "Der Klassiker vom Blech, ganz schnell als Toast.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Französisch"
   ],
   "time": "25 Min.",
   "difficulty": "Einfach",
@@ -3867,14 +3913,15 @@
     "label": "Tipp",
     "text": "Für mehr Biss die Toastscheiben vor dem Belegen kurz im Toaster rösten."
    }
-  ]
+  ],
+  "category": "Snacks und Vorspeisen"
  },
  {
   "id": "grilled-cheese-sandwich",
   "title": "Grilled Cheese Sandwich",
   "subtitle": "Goldbraun gebraten, mit geschmolzenem Käse.",
   "tags": [
-   "Wraps, Burger und Sandwiches"
+   "Amerikanisch"
   ],
   "time": "15 Min.",
   "difficulty": "Einfach",
@@ -3915,14 +3962,15 @@
     "label": "Variante",
     "text": "Aus dem Ofen: die gebutterten Sandwiches auf Backpapier bei 200 °C Ober-/Unterhitze etwa 10 Minuten backen, bis der Käse geschmolzen ist."
    }
-  ]
+  ],
+  "category": "Snacks und Vorspeisen"
  },
  {
   "id": "tiramisu",
   "title": "Tiramisu",
   "subtitle": "Locker, cremig und mit Espresso getränkt.",
   "tags": [
-   "Süßes und Backen"
+   "Italienisch"
   ],
   "time": "30 Min. plus 4 Std. Kühlzeit",
   "difficulty": "Mittel",
@@ -3984,14 +4032,15 @@
     "label": "Hinweis",
     "text": "Die Creme enthält rohes Eigelb. Nur sehr frische Eier verwenden."
    }
-  ]
+  ],
+  "category": "Süßes und Gebäck"
  },
  {
   "id": "kaesekuchen",
   "title": "Käsekuchen",
   "subtitle": "Saftig, luftig und mit mürbem Boden.",
   "tags": [
-   "Süßes und Backen"
+   "Amerikanisch"
   ],
   "time": "2 Std. 30 Min. plus Abkühlen",
   "difficulty": "Mittel",
@@ -4079,15 +4128,14 @@
    "Masse auf den Boden gießen, Temperatur auf 160 °C senken und 60 bis 75 Minuten backen.",
    "Den Ofen ausschalten und den Kuchen 30 Minuten darin ruhen lassen, so reißt er nicht. Auskühlen lassen, am besten über Nacht kalt stellen."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Süßes und Gebäck"
  },
  {
   "id": "linzer-torte",
   "title": "Linzer Torte",
   "subtitle": "Mürber Mandelteig, Johannisbeere und ein Gitter obenauf.",
-  "tags": [
-   "Süßes und Backen"
-  ],
+  "tags": [],
   "time": "2 Std. plus Ruhezeit",
   "difficulty": "Mittel",
   "servings": 12.0,
@@ -4168,14 +4216,15 @@
     "label": "Tipp",
     "text": "Nach 1 bis 2 Tagen Ruhe schmeckt die Torte noch runder und hält sich gut verpackt mehrere Wochen."
    }
-  ]
+  ],
+  "category": "Süßes und Gebäck"
  },
  {
   "id": "brownies",
   "title": "Brownies",
   "subtitle": "Schokoladig, saftig und innen weich.",
   "tags": [
-   "Süßes und Backen"
+   "Amerikanisch"
   ],
   "time": "45 Min.",
   "difficulty": "Einfach",
@@ -4238,14 +4287,15 @@
    "Teig in die Form füllen und 25 bis 30 Minuten backen. Er soll innen noch leicht feucht bleiben, an einem Holzstäbchen darf etwas Teig haften.",
    "In der Form abkühlen lassen und in Stücke schneiden."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Süßes und Gebäck"
  },
  {
   "id": "buttercookies",
   "title": "American Cookies",
   "subtitle": "Außen leicht gebräunt, innen weich – mit grob gehackter Schokolade.",
   "tags": [
-   "Süßes und Backen"
+   "Amerikanisch"
   ],
   "time": "30 Min.",
   "difficulty": "Einfach",
@@ -4317,14 +4367,15 @@
     "text": "Macadamia-White-Chocolate: 200 g weiße Schokolade und 150 g Macadamianüsse. Double Chocolate: 150 g dunkle Schokolade und 1 EL Kakao. Chocolate-Walnut: 150 g dunkle Schokolade und 100 g Walnüsse."
    }
   ],
-  "source": "https://www.chefkoch.de/rezepte/1378031243002711/American-Cookies-wie-bei-Subway.html"
+  "source": "https://www.chefkoch.de/rezepte/1378031243002711/American-Cookies-wie-bei-Subway.html",
+  "category": "Süßes und Gebäck"
  },
  {
   "id": "vanillekipferl",
   "title": "Vanillekipferl",
   "subtitle": "Zarte Hörnchen mit Mandeln und Vanille.",
   "tags": [
-   "Süßes und Backen"
+   "Deutsch"
   ],
   "time": "40 Min. plus 1 Std. Kühlzeit",
   "difficulty": "Mittel",
@@ -4386,14 +4437,15 @@
    "Auf Backpapier etwa 15 Minuten backen. Die Kipferl sollen hell bleiben.",
    "Noch warm vorsichtig in der Puderzucker-Vanille-Mischung wälzen."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Süßes und Gebäck"
  },
  {
   "id": "zimtrollen",
   "title": "Zimtrollen",
   "subtitle": "Weiche Hefeschnecken mit Zimt und Zuckerguss.",
   "tags": [
-   "Süßes und Backen"
+   "Amerikanisch"
   ],
   "time": "2 Std. 30 Min.",
   "difficulty": "Mittel",
@@ -4476,14 +4528,15 @@
    "Bei 200 °C etwa 20 bis 25 Minuten backen.",
    "Puderzucker mit Milch glatt rühren und die noch warmen Rollen damit beträufeln."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Süßes und Gebäck"
  },
  {
   "id": "french-toast",
   "title": "French Toast",
   "subtitle": "Außen goldbraun, innen weich und leicht süß.",
   "tags": [
-   "Süßes und Backen"
+   "Amerikanisch"
   ],
   "time": "15 Min.",
   "difficulty": "Einfach",
@@ -4554,14 +4607,15 @@
     "label": "Variante",
     "text": "Vegan gelingt er mit 200 ml Pflanzenmilch, püriert mit einer reifen Banane und einer Prise Salz. Herzhaft: zwei Scheiben mit Käse oder Schinken füllen, gemeinsam einlegen und braten."
    }
-  ]
+  ],
+  "category": "Frühstück"
  },
  {
   "id": "rahmsosse",
   "title": "Rahmsoße",
   "subtitle": "Das Grundrezept, das zu fast allem passt.",
   "tags": [
-   "Soßen und Dips"
+   "Deutsch"
   ],
   "time": "15 Min.",
   "difficulty": "Einfach",
@@ -4621,14 +4675,15 @@
     "label": "Variante",
     "text": "Für eine braune Rahmsoße 30 g Butter und 30 g Mehl anschwitzen, 1 EL Tomatenmark unterrühren und mit 400 ml Rinderfond und 200 g Sahne aufgießen. Ohne Mehl lässt sich die Soße mit ½ bis 1 EL Stärke binden, die in kaltem Wasser angeführt wird. Mit Pilzen oder Kräutern wird sie zur Pilzrahmsoße."
    }
-  ]
+  ],
+  "category": "Beilagen und Soßen"
  },
  {
   "id": "bratensosse",
   "title": "Bratensoße",
   "subtitle": "Kräftig und dunkel, aus dem Bratensatz gezogen.",
   "tags": [
-   "Soßen und Dips"
+   "Deutsch"
   ],
   "time": "20 Min.",
   "difficulty": "Einfach",
@@ -4695,14 +4750,15 @@
     "label": "Tipp",
     "text": "Zum Verfeinern passen grüner Pfeffer, Pilze, Sahne oder Sherry. Ist die Soße zu salzig, können geschälte, klein geschnittene Kartoffeln das Salz aufnehmen; danach absieben."
    }
-  ]
+  ],
+  "category": "Beilagen und Soßen"
  },
  {
   "id": "sizilianische-tomatensosse",
   "title": "Sizilianische Tomatensoße",
   "subtitle": "Reife Tomaten, Knoblauch und viel frisches Basilikum.",
   "tags": [
-   "Soßen und Dips"
+   "Italienisch"
   ],
   "time": "35 Min.",
   "difficulty": "Einfach",
@@ -4758,15 +4814,14 @@
     "label": "Tipp",
     "text": "Die Soße soll frisch und leicht bleiben, nicht zur Paste eingekocht werden. Für eine cremige Note kann eine geschälte Kartoffel mitköcheln, wie es sizilianische Großmütter machen. Passt zu Pasta, Pizza und Lasagne."
    }
-  ]
+  ],
+  "category": "Beilagen und Soßen"
  },
  {
   "id": "knoblauchsosse",
   "title": "Knoblauchsoße",
   "subtitle": "Cremiger Dip, der gut durchziehen darf.",
-  "tags": [
-   "Soßen und Dips"
-  ],
+  "tags": [],
   "time": "10 Min. plus Ziehzeit",
   "difficulty": "Einfach",
   "servings": 4.0,
@@ -4840,15 +4895,14 @@
     "label": "Tipp",
     "text": "Die Soße schmeckt am besten, wenn sie einige Stunden durchzieht. Für einen milderen Geschmack den Knoblauch kurz in Olivenöl rösten, aber nicht dunkel werden lassen. Passt zu Gegrilltem, Kartoffeln, Burgern und Fladenbrot."
    }
-  ]
+  ],
+  "category": "Beilagen und Soßen"
  },
  {
   "id": "fruehstueck-ko-tao",
   "title": "Frühstück Ko Tao",
   "subtitle": "Spiegeleier mit knusprigen Bratkartoffeln und Brot.",
-  "tags": [
-   "Frühstück"
-  ],
+  "tags": [],
   "time": "25 Min.",
   "difficulty": "Einfach",
   "servings": 1.0,
@@ -4893,6 +4947,7 @@
    "Kartoffeln an den Rand schieben, die Eier in die Pfanne schlagen und braten, bis das Eiweiß gestockt und das Eigelb noch flüssig ist. Salzen und pfeffern.",
    "Mit Butterbrot oder aufgebackenem Kräuterbaguette servieren."
   ],
-  "notes": []
+  "notes": [],
+  "category": "Frühstück"
  }
 ]
