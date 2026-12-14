@@ -1,0 +1,32 @@
+/* style-guide 0.11.0 – automatisch erzeugt aus tokens/. Nicht von Hand ändern. */
+/* Icons: <span class="icon icon-suche" role="img" aria-label="Suchen"></span> – färben sich über currentColor. */
+.icon {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: -0.35em;
+  background: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+  flex: none;
+}
+.icon-download { --icon: url("../assets/icons/download.svg"); }
+.icon-haken { --icon: url("../assets/icons/haken.svg"); }
+.icon-herz { --icon: url("../assets/icons/herz.svg"); }
+.icon-info { --icon: url("../assets/icons/info.svg"); }
+.icon-kalender { --icon: url("../assets/icons/kalender.svg"); }
+.icon-mail { --icon: url("../assets/icons/mail.svg"); }
+.icon-menue { --icon: url("../assets/icons/menue.svg"); }
+.icon-minus { --icon: url("../assets/icons/minus.svg"); }
+.icon-ort { --icon: url("../assets/icons/ort.svg"); }
+.icon-person { --icon: url("../assets/icons/person.svg"); }
+.icon-pfeil-extern { --icon: url("../assets/icons/pfeil-extern.svg"); }
+.icon-pfeil-links { --icon: url("../assets/icons/pfeil-links.svg"); }
+.icon-pfeil-rechts { --icon: url("../assets/icons/pfeil-rechts.svg"); }
+.icon-plus { --icon: url("../assets/icons/plus.svg"); }
+.icon-schliessen { --icon: url("../assets/icons/schliessen.svg"); }
+.icon-stern { --icon: url("../assets/icons/stern.svg"); }
+.icon-suche { --icon: url("../assets/icons/suche.svg"); }
+.icon-teilen { --icon: url("../assets/icons/teilen.svg"); }
+.icon-uhr { --icon: url("../assets/icons/uhr.svg"); }
+.icon-warnung { --icon: url("../assets/icons/warnung.svg"); }

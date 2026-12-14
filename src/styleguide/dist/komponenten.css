@@ -1,0 +1,406 @@
+/* style-guide 0.11.0 – automatisch erzeugt aus tokens/. Nicht von Hand ändern. */
+/* Komponenten. Grundsatz: ruhig und klar. Buttons haben immer unruhige,
+   handgemachte Kanten nach den Elementen, Eingabefelder einen gezeichneten Rahmen.
+   Karten und Tags bleiben glatt. */
+
+/* Buttons: sieben Rollen, alle Formen aus den Elementen (Steine, Mond, Balken), nie glatt.
+   .btn-primary     Stein, gefüllt, kippt beim Zeigen leicht. Einer pro Ansicht.
+   .btn-secondary   derselbe Stein als gezeichnete Kontur.
+   .btn-tertiary    nur Text mit Mondpunkt, für leise Aktionen.
+   .btn-icon        Mond mit Icon, gefüllt; .btn-icon-outline als Kontur. Immer mit aria-label.
+   .btn-danger      Stein und Balken in Rot, fragt beim ersten Klick nach (data-confirm).
+   .btn-hero        Stein im Doppeldruck, einer pro Seite.
+   Größen: .btn-s, Standard M, .btn-l. Formen werden gestreckt, die Textzone bleibt voll deckend. */
+.btn {
+  --btn-ink: var(--color-action-primary);
+  --btn-shape: url("../assets/formen/stein.png");
+  --btn-spring: cubic-bezier(.3, 1.5, .5, 1);
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 56px;
+  padding: 0 1.9em;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--color-action-on-primary);
+  font: inherit;
+  font-size: var(--type-button-size);
+  font-weight: var(--type-button-weight);
+  line-height: 1;
+  max-width: 100%;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 460ms var(--btn-spring);
+}
+.btn::before, .btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--btn-ink);
+  -webkit-mask: var(--btn-shape) center / 100% 100% no-repeat;
+  mask: var(--btn-shape) center / 100% 100% no-repeat;
+  transition: transform 460ms var(--btn-spring), opacity 260ms ease, background-color 160ms ease;
+}
+.btn::before { z-index: -1; }
+.btn::after { z-index: -2; opacity: 0; }
+.btn .icon { width: 1.25em; height: 1.25em; vertical-align: 0; transition: transform 320ms var(--btn-spring); }
+.btn:focus-visible { outline: 2px solid var(--color-accent-focus-ring); outline-offset: 6px; }
+.btn-s { min-height: 44px; font-size: 0.875rem; }
+.btn-l { min-height: 66px; font-size: 1.125rem; }
+
+/* Primär: gefüllter Stein, dieselbe einfache Bewegung wie Sekundär.
+   Beim Zeigen kippt er leicht, beim Drücken gibt er nach. Keine zweite Ebene, kein Schatten. */
+.btn-primary::after { display: none; }
+.btn-primary:hover::before { transform: rotate(-1.5deg); }
+.btn-primary:active::before { transform: scale(0.97); transition-duration: 90ms; }
+
+/* Sekundär: derselbe Stein als Kontur, füllt sich beim Zeigen leicht. */
+.btn-secondary { --btn-ink: var(--color-text-primary); color: var(--color-text-primary); }
+.btn-secondary::before { -webkit-mask-image: url("../assets/formen/stein-kontur.png"); mask-image: url("../assets/formen/stein-kontur.png"); }
+.btn-secondary:hover::before { transform: rotate(-1.5deg); }
+.btn-secondary:hover::after { opacity: 0.08; }
+.btn-secondary:active::after { opacity: 0.14; transition-duration: 90ms; }
+.btn-secondary:active::before { transform: scale(0.97); transition-duration: 90ms; }
+
+/* Tertiär: nur Text, davor der Begleitpunkt des Mondes. Beim Zeigen wandert er unter das Wort. */
+.btn-tertiary { --btn-ink: var(--color-text-primary); color: var(--color-text-primary); min-height: 44px; padding: 0 0.6em 0 1.6em; border-radius: 8px; }
+.btn-tertiary::before {
+  inset: auto;
+  left: 0.5em; top: 50%;
+  width: 0.5em; height: 0.62em;
+  margin-top: -0.31em;
+  -webkit-mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  transition: left 380ms var(--btn-spring), top 380ms var(--btn-spring), transform 160ms ease;
+}
+.btn-tertiary::after { display: none; }
+.btn-tertiary:hover::before { left: calc(50% + 0.3em); top: calc(100% - 0.5em); }
+.btn-tertiary:active::before { transform: scale(0.7); }
+
+/* Icon-Button: Mond, gefüllt oder als Kontur. Der Begleitpunkt wandert beim Zeigen um ihn herum. */
+.btn-icon { --btn-size: 48px; --btn-shape: url("../assets/formen/mond.png"); width: var(--btn-size); height: var(--btn-size); min-height: 0; padding: 0; flex: none; }
+.btn-icon.btn-s { --btn-size: 40px; }
+.btn-icon.btn-l { --btn-size: 56px; }
+.btn-icon .icon { width: 42%; height: 42%; }
+.btn-icon::after {
+  inset: auto;
+  left: -8%; top: -12%;
+  width: 13%; height: 16%;
+  opacity: 1;
+  -webkit-mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  transition: left 420ms var(--btn-spring), top 420ms var(--btn-spring);
+}
+.btn-icon:hover::after { left: 96%; top: -4%; }
+.btn-icon:hover::before { transform: rotate(-6deg); }
+.btn-icon:active::before { transform: scale(0.92); transition-duration: 90ms; }
+.btn-icon-outline { --btn-ink: var(--color-text-primary); color: var(--color-text-primary); }
+.btn-icon-outline::before { -webkit-mask-image: url("../assets/formen/mond-kontur.png"); mask-image: url("../assets/formen/mond-kontur.png"); }
+
+/* Destruktiv: Stein und Balken in Rot. Der erste Klick fragt nach („Wirklich?“), erst der zweite löscht.
+   Markup: <button class="btn btn-danger" data-confirm="Wirklich?">Löschen</button>, dazu dist/bestaetigen.js (defer). */
+.btn-danger { --btn-ink: var(--color-error-text); --btn-shape: url("../assets/formen/stein-balken.png"); border-radius: 10px; }
+.btn-danger::before, .btn-danger::after { inset: -50% -12.5%; }
+.btn-danger:hover::before { transform: rotate(-0.8deg) scale(1.02); }
+.btn-danger:active::before { transform: scale(0.97); transition-duration: 90ms; }
+.btn-danger[data-state="confirm"] { animation: btn-zuck 260ms ease; }
+.btn-danger[data-state="confirm"]::before { transform: rotate(1.2deg) scale(1.04); }
+@keyframes btn-zuck { 20% { transform: translateX(-3px) rotate(-1deg); } 45% { transform: translateX(3px) rotate(0.8deg); } 70% { transform: translateX(-1px); } }
+
+/* Akzent / Hero: Stein im Doppeldruck, groß. Nur einmal pro Seite, gern mit Pfeil-Icon. */
+.btn-hero { --btn-shape: url("../assets/formen/stein-druck.png"); min-height: 72px; padding: 0 clamp(1.2em, 4vw, 2.2em); font-size: 1.125rem; white-space: normal; text-align: center; line-height: 1.2; }
+.btn-hero.btn-s { min-height: 56px; font-size: 1rem; }
+.btn-hero.btn-l { min-height: 88px; font-size: 1.3125rem; }
+.btn-hero::after { opacity: 0.28; transform: translate(8px, 6px) rotate(-2deg) scale(-1, 1); }
+.btn-hero:hover::before { transform: rotate(-1.5deg) scale(1.03); }
+.btn-hero:hover::after { transform: translate(11px, 9px) rotate(-3deg) scale(-1, 1); }
+.btn-hero:hover .icon { transform: translateX(4px); }
+.btn-hero:active::before { transform: translate(6px, 5px); transition-duration: 90ms; }
+
+/* Deaktiviert und reduzierte Bewegung */
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; transform: none; }
+.btn:disabled::before, .btn[aria-disabled="true"]::before { transform: none; }
+.btn:not(.btn-icon):not(.btn-hero):disabled::after, .btn:not(.btn-icon):not(.btn-hero)[aria-disabled="true"]::after { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .btn, .btn::before, .btn::after, .btn .icon { transition: none; animation: none; }
+}
+
+/* Links */
+.link { color: var(--color-accent-default); text-decoration: none; font-weight: 500; }
+.link:hover { color: var(--color-accent-hover); text-decoration: underline; text-underline-offset: 0.2em; }
+/* Textlink mit Pinsel-Unterstrich: Orange, der kurze Strich zieht sich beim Zeigen ganz unter das Wort.
+   Für einzelne, wichtige Links in Fließtext oder Navigation. */
+.link-pinsel { position: relative; color: var(--color-accent-default); text-decoration: none; font-weight: 500; }
+.link-pinsel::after {
+  content: "";
+  position: absolute;
+  left: -2px; right: -2px; bottom: -0.32em;
+  height: 0.32em;
+  background: var(--color-accent-default);
+  -webkit-mask: url("../assets/formen/form-linie.png") center / 100% 100% no-repeat;
+  mask: url("../assets/formen/form-linie.png") center / 100% 100% no-repeat;
+  transform-origin: left;
+  transform: scaleX(0.35);
+  opacity: 0.9;
+  transition: transform 260ms ease;
+}
+.link-pinsel:hover::after, .link-pinsel[aria-current="page"]::after { transform: scaleX(1); }
+
+/* Formularfelder */
+.field { display: grid; gap: var(--space-2); }
+.label { font-size: var(--type-label-size); font-weight: var(--type-label-weight); color: var(--color-text-secondary); }
+/* Eingabefeld: gezeichneter Rahmen statt glatter Linie. Die Rahmen sind
+   eingefärbte PNGs (Grau 500 bzw. 600, Fokus Orange, Fehler Rot), je Modus.
+   Der Fokus zeigt sich am gezeichneten Rahmen selbst (Orange wie der Fokus-Ring),
+   ohne zusätzlichen rechteckigen Ring. */
+.input {
+  font: inherit;
+  font-size: 1rem;
+  min-height: 48px;
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  border-radius: 0;
+  background: url("../assets/formen/feld-hell.png") center / 100% 100% no-repeat;
+  color: var(--color-text-primary);
+}
+.input::placeholder { color: var(--color-text-disabled); }
+.input:focus { background-image: url("../assets/formen/feld-hell-fokus.png"); }
+.input:focus, .input:focus-visible { outline: none; }
+.input[aria-invalid="true"] { background-image: url("../assets/formen/feld-hell-fehler.png"); }
+.input[aria-invalid="true"]:focus { background-image: url("../assets/formen/feld-hell-fokus.png"); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .input { background-image: url("../assets/formen/feld-dunkel.png"); }
+  :root:not([data-theme="light"]) .input:focus { background-image: url("../assets/formen/feld-dunkel-fokus.png"); }
+  :root:not([data-theme="light"]) .input[aria-invalid="true"] { background-image: url("../assets/formen/feld-dunkel-fehler.png"); }
+  :root:not([data-theme="light"]) .input[aria-invalid="true"]:focus { background-image: url("../assets/formen/feld-dunkel-fokus.png"); }
+}
+:root[data-theme="dark"] .input { background-image: url("../assets/formen/feld-dunkel.png"); }
+:root[data-theme="dark"] .input:focus { background-image: url("../assets/formen/feld-dunkel-fokus.png"); }
+:root[data-theme="dark"] .input[aria-invalid="true"] { background-image: url("../assets/formen/feld-dunkel-fehler.png"); }
+:root[data-theme="dark"] .input[aria-invalid="true"]:focus { background-image: url("../assets/formen/feld-dunkel-fokus.png"); }
+.hint { font-size: var(--type-small-size); color: var(--color-text-secondary); }
+.hint-error { color: var(--color-error-text); }
+
+/* Karten: klar und ruhig, ein Element darf angeschnitten hineinragen. */
+.card {
+  position: relative;
+  overflow: hidden;
+  padding: var(--space-8);
+  border-radius: var(--radius-lg);
+  background: var(--color-background-subtle);
+  color: var(--color-text-primary);
+}
+.card-raised { background: var(--color-background-raised); border: 1px solid var(--color-border-subtle); }
+.card > .element { position: absolute; right: -8%; bottom: -10%; width: 45%; pointer-events: none; }
+
+/* Bilder: ruhig, gerundet wie Karten, feste Formate. */
+.bild { display: block; width: 100%; height: auto; object-fit: cover; border-radius: var(--radius-lg); background: var(--color-background-subtle); }
+.bild-3x2 { aspect-ratio: 3 / 2; }
+.bild-4x5 { aspect-ratio: 4 / 5; }
+.bild-1x1 { aspect-ratio: 1 / 1; }
+.bild-16x9 { aspect-ratio: 16 / 9; }
+.bild-sw { filter: grayscale(1) contrast(1.04); }
+/* Ein Element ragt über die Bildkante, nie über das Motiv. */
+.bild-rahmen { position: relative; }
+.bild-rahmen > .element { position: absolute; right: -7%; bottom: -9%; width: 36%; pointer-events: none; }
+.bildunterschrift { margin-top: var(--space-3); font-size: var(--type-caption-size); color: var(--color-text-secondary); }
+
+/* Trenner: gerade oder als Pinselstrich */
+.divider { border: 0; border-top: 1px solid var(--color-border-subtle); margin-block: var(--stack); }
+.divider-pinsel {
+  border: 0;
+  height: 6px;
+  margin-block: var(--stack);
+  background: var(--color-text-primary);
+  -webkit-mask: url("../assets/formen/form-linie.png") center / 100% 100% no-repeat;
+  mask: url("../assets/formen/form-linie.png") center / 100% 100% no-repeat;
+}
+
+/* Tag */
+.tag {
+  display: inline-flex; align-items: center; gap: var(--space-1);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border-default);
+  font-size: var(--type-caption-size);
+  color: var(--color-text-secondary);
+}
+
+/* Navigation: eine Zeile oben (die Kachel-Navigation steht weiter unten).
+   Sie bleibt beim Scrollen sichtbar.
+   Passt die Zeile nicht mehr, fällt sie in ein Menü hinter einem Mond-Button.
+   .nav-schlicht  Standard. Kapitel in Grau, das aktive in Schwarz und halbfett, darunter der Mondpunkt.
+                  Beim Zeigen springt der Punkt unter das Wort. Mobil eine ruhige Liste.
+   Orange nur im Fokus-Ring. Aktiv über aria-current="true". Skript: dist/navigation.js.
+   Markup:
+   <header class="nav nav-schlicht" data-nav>
+     <div class="nav-bar">
+       <a class="nav-brand" href="#top">Name</a>
+       <nav class="nav-links" aria-label="Kapitel"><ul><li><a href="#kapitel">Kapitel</a></li>…</ul><span class="nav-marker" aria-hidden="true"></span></nav>
+       <span class="nav-current" aria-hidden="true"></span>
+       <button class="btn btn-icon btn-icon-outline btn-s nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Kapitel"><span class="icon icon-menue" aria-hidden="true"></span></button>
+     </div>
+     <nav class="nav-menu" id="nav-menu" aria-label="Kapitel"></nav>
+   </header>
+   Ohne Skript, und in Beispielen mit .nav-demo, stehen die Kapitel in einer waagrecht scrollbaren Zeile. */
+.nav {
+  --nav-h: 60px;
+  --nav-spring: cubic-bezier(.3, 1.5, .5, 1);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--color-background-canvas);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+html:has(.nav) { scroll-padding-top: 88px; }
+html:has(.nav.is-open) { overflow: hidden; }
+.nav-demo { position: relative; z-index: 1; }
+.nav ul { display: flex; list-style: none; margin: 0; padding: 0; }
+.nav li { flex: none; max-width: none; }
+.nav a:hover { text-decoration: none; }
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  height: var(--nav-h);
+  max-width: calc(var(--container-wide) + 2 * var(--page-margin));
+  margin-inline: auto;
+  padding-inline: var(--page-margin);
+}
+.nav .nav-brand { flex: none; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: var(--font-weight-semibold); letter-spacing: -0.01em; color: inherit; text-decoration: none; white-space: nowrap; }
+.nav-links { position: relative; flex: 0 1 auto; min-width: 0; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a { position: relative; display: block; text-decoration: none; white-space: nowrap; }
+.nav-marker { position: absolute; left: 0; top: 0; pointer-events: none; opacity: 0; }
+.nav-marker.is-on { opacity: 1; }
+.nav-current { display: none; }
+.nav-toggle { display: none; }
+.nav-toggle[aria-expanded="true"] .icon { --icon: url("../assets/icons/schliessen.svg"); }
+.nav-menu { display: none; }
+.nav.is-compact .nav-links { display: none; }
+.nav.is-compact .nav-toggle { display: inline-flex; margin-left: auto; }
+.nav.is-compact .nav-menu {
+  display: block;
+  position: fixed;
+  inset: var(--nav-h) 0 0;
+  overflow: auto;
+  padding: var(--space-3) var(--page-margin) var(--space-12);
+  visibility: hidden;
+}
+.nav.is-compact.is-open .nav-menu { visibility: visible; }
+.nav-menu ul { flex-direction: column; }
+.nav-menu a { position: relative; text-decoration: none; }
+
+/* Schlicht */
+.nav-schlicht {
+  background: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 300ms ease;
+}
+/* Der Unschärfe-Grund liegt auf einer eigenen Ebene, sonst hielte er das Menü (position: fixed) in der Leiste fest. */
+.nav-schlicht::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--color-background-canvas) 86%, transparent);
+  -webkit-backdrop-filter: saturate(1.6) blur(18px);
+  backdrop-filter: saturate(1.6) blur(18px);
+}
+.nav-schlicht.is-scrolled, .nav-schlicht.is-open { border-bottom-color: var(--color-border-subtle); }
+.nav-schlicht .nav-links a { display: grid; padding: 12px 9px 14px; font-size: var(--type-label-size); color: var(--color-text-secondary); transition: color 200ms ease; }
+.nav-schlicht .nav-links a::after { content: attr(data-t); height: 0; overflow: hidden; visibility: hidden; font-weight: var(--font-weight-semibold); }
+.nav-schlicht .nav-links a:hover, .nav-schlicht .nav-links a[aria-current] { color: var(--color-text-primary); }
+.nav-schlicht .nav-links a[aria-current] { font-weight: var(--font-weight-semibold); }
+.nav-schlicht .nav-marker {
+  top: auto; bottom: 4px;
+  width: 6px; height: 7px;
+  background: var(--color-text-primary);
+  -webkit-mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  transition: transform 400ms var(--nav-spring), opacity 200ms ease;
+}
+.nav-schlicht.is-compact .nav-bar { gap: var(--space-2); }
+.nav-schlicht.is-compact .nav-current { display: block; flex: 0 1 auto; margin-left: var(--space-2); font-size: var(--type-small-size); color: var(--color-text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nav-schlicht.is-compact .nav-current:empty { display: none; }
+.nav-schlicht.is-compact .nav-current::before {
+  content: ""; display: inline-block; width: 5px; height: 6px; margin: 0 9px 2px 0; vertical-align: middle;
+  background: var(--color-text-secondary);
+  -webkit-mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+}
+.nav-schlicht .nav-menu { background: var(--color-background-canvas); opacity: 0; transform: translateY(-8px); transition: opacity 250ms ease, transform 350ms var(--nav-spring), visibility 250ms; }
+.nav-schlicht.is-open .nav-menu { opacity: 1; transform: none; }
+.nav-schlicht .nav-menu a { display: block; padding: 13px 0 13px 22px; font-size: 24px; letter-spacing: -0.015em; color: var(--color-text-secondary); border-top: 1px solid var(--color-border-subtle); }
+.nav-schlicht .nav-menu li:first-child a { border-top: 0; }
+.nav-schlicht .nav-menu a[aria-current] { color: var(--color-text-primary); font-weight: var(--font-weight-semibold); }
+.nav-schlicht .nav-menu a[aria-current]::before {
+  content: ""; position: absolute; left: 2px; top: calc(50% - 4px); width: 7px; height: 8px;
+  background: var(--color-text-primary);
+  -webkit-mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+}
+
+/* Marke aus einem kleinen Stein, z. B. in der Menü-Kachel */
+.nav-mark {
+  flex: none; width: 31px; height: 26px;
+  background: currentColor;
+  -webkit-mask: url("../assets/elemente/steine-klein.png") center / 100% 100% no-repeat;
+  mask: url("../assets/elemente/steine-klein.png") center / 100% 100% no-repeat;
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav *, .nav *::before, .nav *::after { transition: none !important; }
+}
+
+/* Kachel-Navigation: senkrechte Liste in der Menü-Kachel des Kachel-Layouts (layout.css, .kacheln).
+   Für Startseiten und Portfolios; auf Unterseiten bleibt oben .nav-schlicht.
+   Kapitel in Grau, das aktive schwarz und halbfett, links davor der Mondpunkt. Bis sechs Kapitel in
+   H4-Größe, mehr Kapitel automatisch in Fließtextgröße. Beim Zeigen
+   rutscht der Punkt zum Kapitel unter dem Zeiger. Steht nicht oben fest und klappt nie ein.
+
+   <nav class="nav-kachel" data-nav data-nav-static aria-label="Inhalt">
+     <span class="nav-kachel-titel">Inhalt</span>
+     <div class="nav-links"><ul><li><a href="#start" aria-current="true">Start</a></li>…</ul><span class="nav-marker" aria-hidden="true"></span></div>
+   </nav>
+   Ohne data-nav-static folgt das aktive Kapitel dem Scrollen. Skript: dist/navigation.js. */
+.nav-kachel { --nav-spring: cubic-bezier(.3, 1.5, .5, 1); font-family: var(--font-sans); }
+.nav-kachel-titel { display: block; margin-bottom: var(--space-4); font-size: var(--type-caption-size); color: var(--color-text-secondary); }
+.nav-kachel .nav-links { position: relative; padding-left: 20px; }
+.nav-kachel ul { display: flex; flex-direction: column; list-style: none; margin: 0; padding: 0; }
+.nav-kachel li { max-width: none; }
+.nav-kachel .nav-links a {
+  display: inline-block;
+  padding: 2px 0;
+  font-size: var(--type-h4-size);
+  line-height: 1.25;
+  letter-spacing: var(--type-h4-tracking);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color 200ms ease;
+}
+.nav-kachel .nav-links a:hover, .nav-kachel .nav-links a[aria-current] { color: var(--color-text-primary); text-decoration: none; }
+.nav-kachel .nav-links a[aria-current] { font-weight: var(--font-weight-semibold); }
+.nav-kachel .nav-marker {
+  position: absolute; left: 0; top: 0;
+  width: 8px; height: 9px;
+  background: var(--color-text-primary);
+  -webkit-mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  mask: url("../assets/formen/punkt.png") center / contain no-repeat;
+  pointer-events: none;
+  opacity: 0;
+  transition: transform 400ms var(--nav-spring), opacity 200ms ease;
+}
+.nav-kachel .nav-marker.is-on { opacity: 1; }
+/* Mehr als sechs Kapitel: kleiner und enger, damit die Liste in die Kachel passt. */
+.nav-kachel .nav-links:has(li:nth-child(7)) a { padding: 1px 0; font-size: var(--type-body-size); line-height: 1.3; letter-spacing: var(--type-body-tracking); }
+@media (prefers-reduced-motion: reduce) {
+  .nav-kachel a, .nav-kachel .nav-marker { transition: none; }
+}

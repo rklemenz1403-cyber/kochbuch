@@ -1,0 +1,16 @@
+/* Auszug aus elemente.css des Style Guides */
+/* style-guide 0.11.0 – automatisch erzeugt aus tokens/. Nicht von Hand ändern. */
+/* Handgemachte Elemente: färben sich über currentColor, also auch im Dark Mode richtig.
+   Nutzung: <div class="element element-steine-turm" role="img" aria-label="…"></div> */
+.element {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  color: var(--color-text-primary);
+  background: currentColor;
+  -webkit-mask: var(--element) center / contain no-repeat;
+  mask: var(--element) center / contain no-repeat;
+}
+.element-steine-klein { --element: url("../assets/elemente/steine-klein.png"); }
+.element-steine-turm { --element: url("../assets/elemente/steine-turm.png"); }
+.element-bogen-schwung { --element: url("../assets/elemente/bogen-schwung.png"); }
