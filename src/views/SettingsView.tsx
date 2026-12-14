@@ -76,10 +76,10 @@ export default function SettingsView() {
             <li key={a}>
               <span>{a}</span>
               <div className="row">
-                <button className="icon-btn sm" onClick={() => moveArea(i, -1)} disabled={i === 0} aria-label="Nach oben"><Icon name="up" size={16} /></button>
-                <button className="icon-btn sm" onClick={() => moveArea(i, 1)} disabled={i === areas.length - 1} aria-label="Nach unten"><Icon name="down" size={16} /></button>
+                <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => moveArea(i, -1)} disabled={i === 0} aria-label="Nach oben"><Icon name="up" size={16} /></button>
+                <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => moveArea(i, 1)} disabled={i === areas.length - 1} aria-label="Nach unten"><Icon name="down" size={16} /></button>
                 {!DEFAULT_AREAS.includes(a) && (
-                  <button className="icon-btn sm" onClick={() => setSetting('areas', areas.filter((x) => x !== a))} aria-label="Entfernen"><Icon name="x" size={16} /></button>
+                  <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => setSetting('areas', areas.filter((x) => x !== a))} aria-label="Entfernen"><Icon name="x" size={16} /></button>
                 )}
               </div>
             </li>
@@ -88,7 +88,7 @@ export default function SettingsView() {
         <div className="row gap">
           <input className="grow" placeholder="Neuer Bereich, z. B. Drogerie" value={newArea} onChange={(e) => setNewArea(e.target.value)} />
           <button
-            className="btn"
+            className="btn btn-secondary"
             disabled={!newArea.trim() || areas.includes(newArea.trim())}
             onClick={() => {
               setSetting('areas', [...areas, newArea.trim()]);
@@ -107,8 +107,8 @@ export default function SettingsView() {
             <li key={t}>
               <span>{t} <small className="muted">· {n}</small></span>
               <div className="row">
-                <button className="icon-btn sm" onClick={() => renameTag(t)} aria-label="Umbenennen"><Icon name="edit" size={16} /></button>
-                <button className="icon-btn sm" onClick={() => deleteTag(t)} aria-label="Löschen"><Icon name="trash" size={16} /></button>
+                <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => renameTag(t)} aria-label="Umbenennen"><Icon name="edit" size={16} /></button>
+                <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => deleteTag(t)} aria-label="Löschen"><Icon name="trash" size={16} /></button>
               </div>
             </li>
           ))}
@@ -132,8 +132,8 @@ export default function SettingsView() {
         <h2>Sicherung</h2>
         <p className="muted small">Alle Rezepte, Fotos, Pläne und Einstellungen als Datei speichern – zum Sichern oder um sie auf ein anderes Gerät zu übertragen.</p>
         <div className="row gap wrap">
-          <button className="btn" onClick={backup}><Icon name="down" size={18} /> Sicherung herunterladen</button>
-          <button className="btn" onClick={() => fileRef.current?.click()}><Icon name="up" size={18} /> Sicherung laden</button>
+          <button className="btn btn-secondary" onClick={backup}><Icon name="down" size={18} /> Sicherung herunterladen</button>
+          <button className="btn btn-secondary" onClick={() => fileRef.current?.click()}><Icon name="up" size={18} /> Sicherung laden</button>
           <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => restore(e.target.files?.[0])} />
         </div>
       </section>

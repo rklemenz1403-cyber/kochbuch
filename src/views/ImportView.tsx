@@ -181,7 +181,7 @@ export default function ImportView() {
         <h2>Von einer Webseite</h2>
         <div className="row gap">
           <input className="grow" type="url" placeholder="https://…" value={url} onChange={(e) => setUrl(e.target.value)} />
-          <button className="btn primary" disabled={!/^https?:\/\//.test(url) || busy} onClick={fromUrl}>
+          <button className="btn btn-primary" disabled={!/^https?:\/\//.test(url) || busy} onClick={fromUrl}>
             {busy ? 'Lädt …' : 'Abrufen'}
           </button>
         </div>
@@ -196,7 +196,7 @@ export default function ImportView() {
         </p>
         <textarea rows={12} value={paste} onChange={(e) => setPaste(e.target.value)} placeholder={'Kartoffelsuppe\n\nZutaten\n1 kg Kartoffeln\n2 Zwiebeln\n\nZubereitung\nKartoffeln schälen …'} />
         <div className="row end">
-          <button className="btn primary" disabled={!paste.trim()} onClick={fromPaste}>
+          <button className="btn btn-primary" disabled={!paste.trim()} onClick={fromPaste}>
             <Icon name="check" size={18} /> Übernehmen
           </button>
         </div>

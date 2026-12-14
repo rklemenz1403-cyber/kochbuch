@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "styleguide": "node scripts/sync-styleguide.mjs"
   },
   "dependencies": {
     "dexie": "^4.0.11",

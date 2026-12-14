@@ -65,7 +65,7 @@ export default function RecipeList() {
         </div>
         <div className="head-actions">
           <div className="menu-wrap">
-            <button className="btn primary" onClick={() => setMenu(!menu)}>
+            <button className="btn btn-primary" onClick={() => setMenu(!menu)}>
               <Icon name="plus" size={18} /> Neues Rezept
             </button>
             {menu && (
@@ -91,7 +91,7 @@ export default function RecipeList() {
           onChange={(e) => setSetting('list.query', e.target.value)}
         />
         {query && (
-          <button className="icon-btn sm" onClick={() => setSetting('list.query', '')} aria-label="Suche leeren">
+          <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => setSetting('list.query', '')} aria-label="Suche leeren">
             <Icon name="x" size={16} />
           </button>
         )}

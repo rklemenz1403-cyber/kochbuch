@@ -20,18 +20,18 @@ export function WeekSwitch({ week, setWeek }: { week: string; setWeek: (w: strin
   const current = mondayOf(new Date());
   return (
     <div className="week-switch">
-      <button className="icon-btn" onClick={() => setWeek(addDays(week, -7))} aria-label="Vorige Woche">
+      <button className="btn btn-icon btn-icon-outline btn-s" onClick={() => setWeek(addDays(week, -7))} aria-label="Vorige Woche">
         <Icon name="left" />
       </button>
       <div className="week-label">
         <strong>KW {weekNumber(week)}</strong>
         <span>{fmtWeek(week)}</span>
       </div>
-      <button className="icon-btn" onClick={() => setWeek(addDays(week, 7))} aria-label="Nächste Woche">
+      <button className="btn btn-icon btn-icon-outline btn-s" onClick={() => setWeek(addDays(week, 7))} aria-label="Nächste Woche">
         <Icon name="right" />
       </button>
       {week !== current && (
-        <button className="btn sm ghost" onClick={() => setWeek(current)}>Heute</button>
+        <button className="btn btn-tertiary btn-s" onClick={() => setWeek(current)}>Heute</button>
       )}
     </div>
   );
@@ -80,7 +80,7 @@ export default function PlanView() {
           <p className="muted">{count ? `${count} ${count === 1 ? 'Gericht' : 'Gerichte'} geplant` : 'Noch nichts geplant'}</p>
         </div>
         <div className="head-actions">
-          <a className="btn primary" href="#/einkauf">
+          <a className="btn btn-primary" href="#/einkauf">
             <Icon name="cart" size={18} /> Einkaufsliste
           </a>
         </div>
@@ -174,7 +174,7 @@ function EntryRow({ e, r, week }: { e: PlanEntry; r?: Recipe; week: string }) {
         )}
       </div>
       <div className="menu-wrap">
-        <button className="icon-btn sm" onClick={() => setMenu(!menu)} aria-label="Optionen">
+        <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => setMenu(!menu)} aria-label="Optionen">
           <Icon name="more" size={18} />
         </button>
         {menu && (
@@ -250,7 +250,7 @@ function Picker({ date, recipes, onClose }: { date: string; recipes: Recipe[]; o
           }}
         />
         <button
-          className="btn"
+          className="btn btn-secondary"
           disabled={!free.trim()}
           onClick={async () => {
             await addToPlan(date, null, 1, free.trim());

@@ -50,13 +50,22 @@ const P: Record<string, ReactNode> = {
   chef: <><path d="M7 14.5V20h10v-5.5" /><path d="M7 14.5A4 4 0 0 1 6.2 7 5 5 0 0 1 12 3.8 5 5 0 0 1 17.8 7a4 4 0 0 1-.8 7.5z" /><path d="M7 17h10" /></>,
 };
 
-export function Icon({ name, size = 20, filled = false }: { name: keyof typeof P | string; size?: number; filled?: boolean }) {
+// Icons aus dem Style Guide (handgezeichnet). Die übrigen oben sind eigene Ergänzungen im selben
+// Strich (1,7, runde Enden, 24er-Raster), weil der Style Guide dafür noch kein Icon hat.
+const SG: Record<string, string> = {
+  search: 'suche', plus: 'plus', minus: 'minus', back: 'pfeil-links', left: 'pfeil-links', right: 'pfeil-rechts',
+  clock: 'uhr', heart: 'herz', calendar: 'kalender', x: 'schliessen', check: 'haken', share: 'teilen', pdf: 'download',
+};
+
+export function Icon({ name, size = 20 }: { name: keyof typeof P | string; size?: number; filled?: boolean }) {
+  if (SG[name]) return <span className={'icon icon-' + SG[name]} style={{ width: size, height: size }} aria-hidden="true" />;
   return (
     <svg
       width={size}
       height={size}
       viewBox="0 0 24 24"
-      fill={filled ? 'currentColor' : 'none'}
+      className="icon-svg"
+      fill="none"
       stroke="currentColor"
       strokeWidth={1.7}
       strokeLinecap="round"
@@ -103,7 +112,7 @@ export function Modal({ title, onClose, children, wide }: { title: string; onClo
       <div className={'modal' + (wide ? ' wide' : '')} role="dialog" aria-label={title}>
         <div className="modal-head">
           <h2>{title}</h2>
-          <button className="icon-btn" onClick={onClose} aria-label="Schließen">
+          <button className="btn btn-icon btn-icon-outline btn-s" onClick={onClose} aria-label="Schließen">
             <Icon name="x" />
           </button>
         </div>
@@ -136,14 +145,14 @@ export function ToastProvider({ children }: { children: ReactNode }) {
 export function Stepper({ value, onChange, min = 1, label }: { value: number; onChange: (n: number) => void; min?: number; label?: string }) {
   return (
     <div className="stepper">
-      <button className="icon-btn sm" onClick={() => onChange(Math.max(min, value - 1))} aria-label="Weniger">
+      <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => onChange(Math.max(min, value - 1))} aria-label="Weniger">
         <Icon name="minus" size={16} />
       </button>
       <span className="stepper-val">
         {value}
         {label && <small> {label}</small>}
       </span>
-      <button className="icon-btn sm" onClick={() => onChange(value + 1)} aria-label="Mehr">
+      <button className="btn btn-icon btn-icon-outline btn-xs" onClick={() => onChange(value + 1)} aria-label="Mehr">
         <Icon name="plus" size={16} />
       </button>
     </div>

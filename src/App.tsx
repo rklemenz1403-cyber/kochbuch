@@ -1,5 +1,5 @@
-import { useEffect } from 'react';
-import { Icon, useRoute } from './components';
+import { useEffect, useState } from 'react';
+import { useRoute } from './components';
 import ImportView from './views/ImportView';
 import PlanView from './views/PlanView';
 import RecipeDetail from './views/RecipeDetail';
@@ -9,10 +9,10 @@ import SettingsView from './views/SettingsView';
 import ShoppingView from './views/ShoppingView';
 
 const TABS = [
-  { path: '', label: 'Rezepte', icon: 'book' },
-  { path: 'plan', label: 'Wochenplan', icon: 'calendar' },
-  { path: 'einkauf', label: 'Einkauf', icon: 'cart' },
-  { path: 'einstellungen', label: 'Einstellungen', icon: 'settings' },
+  { path: '', label: 'Rezepte' },
+  { path: 'plan', label: 'Wochenplan' },
+  { path: 'einkauf', label: 'Einkauf' },
+  { path: 'einstellungen', label: 'Einstellungen' },
 ];
 
 export default function App() {
@@ -35,23 +35,90 @@ export default function App() {
 
   const active = head === 'rezept' || head === 'neu' || head === 'import' ? '' : head ?? '';
 
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const compact = useMedia('(max-width: 640px)');
+  useEffect(() => setOpen(false), [route.join('/')]);
+  useEffect(() => {
+    const on = () => setScrolled(scrollY > 4);
+    on();
+    addEventListener('scroll', on, { passive: true });
+    return () => removeEventListener('scroll', on);
+  }, []);
+  useEffect(() => {
+    if (!open) return;
+    const on = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
+    addEventListener('keydown', on);
+    return () => removeEventListener('keydown', on);
+  }, [open]);
+
+  const links = (
+    <ul>
+      {TABS.map((t) => (
+        <li key={t.path}>
+          <a href={'#/' + t.path} data-t={t.label} aria-current={active === t.path ? 'true' : undefined}>
+            {t.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+
   return (
     <div className="app">
-      <nav className="nav">
-        <a className="brand" href="#/">
-          <img className="brand-mark" src="icons/favicon.svg" alt="" />
-          Kochbuch
-        </a>
-        <div className="nav-links">
-          {TABS.map((t) => (
-            <a key={t.path} href={'#/' + t.path} className={'nav-link' + (active === t.path ? ' active' : '')}>
-              <Icon name={t.icon} size={22} />
-              <span>{t.label}</span>
-            </a>
-          ))}
+      <header
+        className={'nav nav-schlicht' + (compact ? ' is-compact' : '') + (open && compact ? ' is-open' : '') + (scrolled ? ' is-scrolled' : '')}
+      >
+        <div className="nav-bar">
+          <a className="nav-brand" href="#/">
+            <ChefMark />
+            Kochbuch
+          </a>
+          <nav className="nav-links" aria-label="Bereiche">{links}</nav>
+          <span className="nav-current" aria-hidden="true">{TABS.find((t) => t.path === active)?.label}</span>
+          <button
+            className="btn btn-icon btn-icon-outline btn-s nav-toggle"
+            type="button"
+            aria-controls="nav-menu"
+            aria-expanded={open}
+            aria-label="Bereiche"
+            onClick={() => setOpen(!open)}
+          >
+            <span className="icon icon-menue" aria-hidden="true" />
+          </button>
         </div>
-      </nav>
+        <nav className="nav-menu" id="nav-menu" aria-label="Bereiche" onClick={() => setOpen(false)}>
+          {links}
+        </nav>
+      </header>
       <main className="main">{view}</main>
     </div>
+  );
+}
+
+function useMedia(q: string) {
+  const [m, setM] = useState(() => matchMedia(q).matches);
+  useEffect(() => {
+    const mq = matchMedia(q);
+    const on = () => setM(mq.matches);
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, [q]);
+  return m;
+}
+
+/** Kochmütze als Marke, einfarbig in Textfarbe (wie das App-Icon, ohne Fläche) */
+function ChefMark() {
+  return (
+    <svg className="nav-chef" viewBox="96 88 320 320" aria-hidden="true">
+      <g fill="currentColor">
+        <circle cx="178" cy="220" r="72" />
+        <circle cx="256" cy="178" r="86" />
+        <circle cx="334" cy="220" r="72" />
+        <rect x="166" y="214" width="180" height="114" rx="10" />
+        <rect x="166" y="346" width="180" height="46" rx="14" />
+      </g>
+      <path d="M216 262v52M296 262v52" fill="none" stroke="var(--color-background-canvas)" strokeWidth="14" strokeLinecap="round" />
+    </svg>
   );
 }

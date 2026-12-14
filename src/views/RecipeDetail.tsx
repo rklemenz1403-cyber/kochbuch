@@ -34,7 +34,7 @@ export default function RecipeDetail({ id }: { id: string }) {
     return (
       <div className="page empty">
         <p>Rezept nicht gefunden.</p>
-        <a className="btn" href="#/">Zur Übersicht</a>
+        <a className="btn btn-secondary" href="#/">Zur Übersicht</a>
       </div>
     );
   }
@@ -103,21 +103,23 @@ function Detail({ r }: { r: Recipe }) {
   return (
     <article className="page detail">
       <div className="detail-top">
-        <button className="btn ghost" onClick={() => history.length > 1 ? history.back() : go('')}>
+        <button className="btn btn-tertiary" onClick={() => history.length > 1 ? history.back() : go('')}>
           <Icon name="back" size={18} /> Zurück
         </button>
         <div className="row gap">
           <button
-            className={'icon-btn' + (r.favorite ? ' fav' : '')}
+            className={'btn btn-s ' + (r.favorite ? 'btn-icon' : 'btn-icon btn-icon-outline')}
             onClick={() => db.recipes.update(r.id, { favorite: !r.favorite })}
             title={r.favorite ? 'Aus Favoriten entfernen' : 'Als Favorit merken'}
+            aria-label={r.favorite ? 'Aus Favoriten entfernen' : 'Als Favorit merken'}
+            aria-pressed={!!r.favorite}
           >
             <Icon name="heart" filled={r.favorite} />
           </button>
-          <a className="icon-btn" href={`#/rezept/${encodeURIComponent(r.id)}/bearbeiten`} title="Bearbeiten">
+          <a className="btn btn-icon btn-icon-outline btn-s" href={`#/rezept/${encodeURIComponent(r.id)}/bearbeiten`} title="Bearbeiten" aria-label="Rezept bearbeiten">
             <Icon name="edit" />
           </a>
-          <button className="icon-btn" onClick={remove} title="Löschen">
+          <button className="btn btn-icon btn-icon-outline btn-s" onClick={remove} title="Löschen" aria-label="Rezept löschen">
             <Icon name="trash" />
           </button>
         </div>
@@ -126,12 +128,12 @@ function Detail({ r }: { r: Recipe }) {
       <div className="detail-hero">
         {img ? <img src={img} alt={r.title} /> : <div className="placeholder"><Icon name="chef" size={48} /></div>}
         {prev && (
-          <button className="hero-nav left" onClick={() => open(prev)} title={`Zurück: ${prev.title}`} aria-label={`Vorheriges Rezept: ${prev.title}`}>
+          <button className="btn btn-icon hero-nav left" onClick={() => open(prev)} title={`Zurück: ${prev.title}`} aria-label={`Vorheriges Rezept: ${prev.title}`}>
             <Icon name="left" size={26} />
           </button>
         )}
         {next && (
-          <button className="hero-nav right" onClick={() => open(next)} title={`Weiter: ${next.title}`} aria-label={`Nächstes Rezept: ${next.title}`}>
+          <button className="btn btn-icon hero-nav right" onClick={() => open(next)} title={`Weiter: ${next.title}`} aria-label={`Nächstes Rezept: ${next.title}`}>
             <Icon name="right" size={26} />
           </button>
         )}
@@ -156,11 +158,11 @@ function Detail({ r }: { r: Recipe }) {
           <div><small>{r.servingsUnit === 'Portionen' ? 'Portionen' : 'Ergibt'}</small><strong>{r.servings} {r.servingsUnit === 'Portionen' ? '' : r.servingsUnit}</strong></div>
         </div>
         <div className="row gap wrap">
-          <button className="btn primary" onClick={() => setPlanOpen(true)}>
+          <button className="btn btn-primary" onClick={() => setPlanOpen(true)}>
             <Icon name="calendar" size={18} /> Zum Wochenplan
           </button>
           {'wakeLock' in navigator && (
-            <button className={'btn' + (awake ? ' on' : '')} onClick={() => setAwake(!awake)}>
+            <button className={'btn btn-secondary' + (awake ? ' on' : '')} onClick={() => setAwake(!awake)} aria-pressed={awake}>
               <Icon name="sun" size={18} /> {awake ? 'Bildschirm bleibt an' : 'Kochmodus'}
             </button>
           )}
@@ -171,7 +173,7 @@ function Detail({ r }: { r: Recipe }) {
         <section className="ingredients">
           <div className="row between">
             <h2>Zutaten</h2>
-            <button className="btn sm" onClick={copy}>
+            <button className="btn btn-secondary btn-s" onClick={copy}>
               <Icon name="copy" size={16} /> Kopieren
             </button>
           </div>

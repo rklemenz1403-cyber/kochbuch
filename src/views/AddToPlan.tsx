@@ -26,11 +26,11 @@ export default function AddToPlan({ recipe, servings: initial, onClose }: { reci
   return (
     <Modal title="Zum Wochenplan hinzufügen" onClose={onClose}>
       <div className="week-switch">
-        <button className="icon-btn" onClick={() => setWeek(addDays(week, -7))} aria-label="Vorige Woche">
+        <button className="btn btn-icon btn-icon-outline btn-s" onClick={() => setWeek(addDays(week, -7))} aria-label="Vorige Woche">
           <Icon name="left" />
         </button>
         <strong>{fmtWeek(week)}</strong>
-        <button className="icon-btn" onClick={() => setWeek(addDays(week, 7))} aria-label="Nächste Woche">
+        <button className="btn btn-icon btn-icon-outline btn-s" onClick={() => setWeek(addDays(week, 7))} aria-label="Nächste Woche">
           <Icon name="right" />
         </button>
       </div>

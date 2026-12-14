@@ -162,8 +162,8 @@ function Editor({ initial, isNew }: { initial: Partial<Recipe>; isNew: boolean }
       <header className="page-head">
         <h1>{isNew ? 'Neues Rezept' : 'Rezept bearbeiten'}</h1>
         <div className="head-actions">
-          <button className="btn ghost" onClick={() => (isNew ? go('') : history.back())}>Abbrechen</button>
-          <button className="btn primary" onClick={save}>
+          <button className="btn btn-tertiary" onClick={() => (isNew ? go('') : history.back())}>Abbrechen</button>
+          <button className="btn btn-primary" onClick={save}>
             <Icon name="check" size={18} /> Speichern
           </button>
         </div>
@@ -250,11 +250,11 @@ function Editor({ initial, isNew }: { initial: Partial<Recipe>; isNew: boolean }
             <div className="img-edit">
               {preview ? <img src={preview} alt="" /> : <div className="placeholder"><Icon name="image" size={32} /></div>}
               <div className="col gap">
-                <button className="btn sm" onClick={() => fileRef.current?.click()}>
+                <button className="btn btn-secondary btn-s" onClick={() => fileRef.current?.click()}>
                   <Icon name="image" size={16} /> {preview ? 'Foto ändern' : 'Foto wählen'}
                 </button>
                 {preview && (
-                  <button className="btn sm ghost" onClick={() => { setImage(null); setImageBlob(null); }}>
+                  <button className="btn btn-tertiary btn-s" onClick={() => { setImage(null); setImageBlob(null); }}>
                     Entfernen
                   </button>
                 )}

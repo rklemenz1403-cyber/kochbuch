@@ -68,14 +68,14 @@ export default function ShoppingView() {
           </p>
         </div>
         <div className="head-actions wrap">
-          <button className="btn primary" onClick={share} disabled={!open.length}>
+          <button className="btn btn-primary" onClick={share} disabled={!open.length}>
             <Icon name="share" size={18} /> Google Notizen
           </button>
-          <button className="btn" onClick={() => listToPdf(exportData(), `Einkaufsliste-KW${weekNumber(week)}.pdf`)} disabled={!open.length}>
+          <button className="btn btn-secondary" onClick={() => listToPdf(exportData(), `Einkaufsliste-KW${weekNumber(week)}.pdf`)} disabled={!open.length}>
             <Icon name="pdf" size={18} /> PDF
           </button>
           <button
-            className="btn"
+            className="btn btn-secondary"
             onClick={async () => {
               await copyText(listToText(exportData()));
               toast('Liste kopiert');
@@ -107,7 +107,7 @@ export default function ShoppingView() {
             <option key={a}>{a}</option>
           ))}
         </select>
-        <button className="btn" onClick={addExtra} disabled={!newText.trim()}>
+        <button className="btn btn-secondary" onClick={addExtra} disabled={!newText.trim()}>
           <Icon name="plus" size={18} />
         </button>
       </div>
@@ -153,7 +153,7 @@ function Line({ l, checked, onToggle, onEdit }: { l: ShopLine; checked: boolean;
         {l.sources.length > 0 && <span className="line-src">{l.sources.join(', ')}</span>}
       </div>
       {amt && <span className="line-amt">{amt}</span>}
-      <button className="icon-btn sm" onClick={onEdit} aria-label="Bereich ändern">
+      <button className="btn btn-icon btn-icon-outline btn-xs" onClick={onEdit} aria-label="Bereich ändern">
         <Icon name="more" size={18} />
       </button>
     </li>
@@ -173,7 +173,7 @@ function ItemEditor({ line, areas, onClose }: { line: ShopLine; areas: string[];
             </button>
           ))}
         </div>
-        <button className="btn danger" onClick={() => { db.extras.delete(line.extraId!); onClose(); }}>
+        <button className="btn btn-danger btn-s" onClick={() => { db.extras.delete(line.extraId!); onClose(); }}>
           <Icon name="trash" size={16} /> Entfernen
         </button>
       </Modal>
