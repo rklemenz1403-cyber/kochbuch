@@ -171,15 +171,15 @@ function Detail({ r }: { r: Recipe }) {
 
       <div className="detail-cols">
         <section className="ingredients">
-          <div className="row between">
+          <div className="ing-head">
             <h2>Zutaten</h2>
-            <button className="btn btn-secondary btn-s" onClick={copy}>
-              <Icon name="copy" size={16} /> Kopieren
+            <button className="btn btn-icon btn-icon-outline btn-s" onClick={copy} title="Zutaten kopieren" aria-label="Zutaten kopieren">
+              <Icon name="copy" size={18} />
             </button>
           </div>
-          <div className="row between serv">
-            <span className="muted">für</span>
-            <Stepper value={servings} onChange={setServings} label={r.servingsUnit} />
+          <div className="ing-serv">
+            <span className="type-label">{r.servingsUnit}</span>
+            <Stepper value={servings} onChange={setServings} />
           </div>
           {groupRows(r.ingredients).map((g, gi) => (
             <div key={gi} className="ing-group">

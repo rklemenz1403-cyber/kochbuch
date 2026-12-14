@@ -1,4 +1,4 @@
-/* style-guide 0.11.0 – automatisch erzeugt aus tokens/. Nicht von Hand ändern. */
+/* style-guide 0.11.1 – automatisch erzeugt aus tokens/. Nicht von Hand ändern. */
 /* Komponenten. Grundsatz: ruhig und klar. Buttons haben immer unruhige,
    handgemachte Kanten nach den Elementen, Eingabefelder einen gezeichneten Rahmen.
    Karten und Tags bleiben glatt. */
@@ -7,7 +7,7 @@
    .btn-primary     Stein, gefüllt, kippt beim Zeigen leicht. Einer pro Ansicht.
    .btn-secondary   derselbe Stein als gezeichnete Kontur.
    .btn-tertiary    nur Text mit Mondpunkt, für leise Aktionen.
-   .btn-icon        Mond mit Icon, gefüllt; .btn-icon-outline als Kontur. Immer mit aria-label.
+   .btn-icon        Mond mit Icon, gefüllt; .btn-icon-outline als Kontur, ohne Punkt. Immer mit aria-label.
    .btn-danger      Stein und Balken in Rot, fragt beim ersten Klick nach (data-confirm).
    .btn-hero        Stein im Doppeldruck, einer pro Seite.
    Größen: .btn-s, Standard M, .btn-l. Formen werden gestreckt, die Textzone bleibt voll deckend. */
@@ -84,21 +84,12 @@
 .btn-tertiary:hover::before { left: calc(50% + 0.3em); top: calc(100% - 0.5em); }
 .btn-tertiary:active::before { transform: scale(0.7); }
 
-/* Icon-Button: Mond, gefüllt oder als Kontur. Der Begleitpunkt wandert beim Zeigen um ihn herum. */
+/* Icon-Button: Mond, gefüllt oder als Kontur, ohne Begleitpunkt. Beim Zeigen dreht sich der Mond leicht. */
 .btn-icon { --btn-size: 48px; --btn-shape: url("../assets/formen/mond.png"); width: var(--btn-size); height: var(--btn-size); min-height: 0; padding: 0; flex: none; }
 .btn-icon.btn-s { --btn-size: 40px; }
 .btn-icon.btn-l { --btn-size: 56px; }
 .btn-icon .icon { width: 42%; height: 42%; }
-.btn-icon::after {
-  inset: auto;
-  left: -8%; top: -12%;
-  width: 13%; height: 16%;
-  opacity: 1;
-  -webkit-mask: url("../assets/formen/punkt.png") center / contain no-repeat;
-  mask: url("../assets/formen/punkt.png") center / contain no-repeat;
-  transition: left 420ms var(--btn-spring), top 420ms var(--btn-spring);
-}
-.btn-icon:hover::after { left: 96%; top: -4%; }
+.btn-icon::after { display: none; }
 .btn-icon:hover::before { transform: rotate(-6deg); }
 .btn-icon:active::before { transform: scale(0.92); transition-duration: 90ms; }
 .btn-icon-outline { --btn-ink: var(--color-text-primary); color: var(--color-text-primary); }

@@ -110,7 +110,7 @@ textarea { resize: vertical; line-height: 1.55; padding: var(--space-4); }
 select { appearance: none; padding-right: var(--space-8); }
 .field-col select, .add-extra select { background-size: 100% 100%; }
 
-.search { display: flex; align-items: center; gap: var(--space-3); padding-block: 0; color: var(--muted); }
+.search { display: flex; align-items: center; gap: var(--space-3); padding: 0 var(--space-4) 0 var(--space-6); color: var(--muted); }
 .search input { background: none !important; min-height: 46px; padding: 0; color: var(--text); }
 .search.sm { min-height: 42px; }
 .search.sm input { min-height: 40px; }
@@ -253,7 +253,13 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 0.18em; tex
 
 .detail-cols { display: grid; grid-template-columns: minmax(280px, 4fr) 7fr; gap: var(--space-16); align-items: start; }
 .ingredients { position: sticky; top: 84px; background: var(--surface-2); border-radius: var(--radius-lg); padding: var(--space-8); }
-.ingredients .serv { margin: var(--space-4) 0 var(--space-2); }
+.ing-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.ing-serv {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+  margin: var(--space-6) 0 var(--space-2); padding: var(--space-3) 0;
+  border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong);
+}
+.ing-serv .type-label { margin: 0; }
 .ing-group h3 { font-size: var(--type-label-size); color: var(--muted); margin: var(--space-6) 0 var(--space-1); }
 .ing-group ul { list-style: none; padding: 0; margin: 0; }
 .ing-group li {
